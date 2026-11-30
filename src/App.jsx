@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import { RECIPES } from "./data/recipes";
 import { searchFoods, scaleFood } from "./data/foods/index.js";
 
+import { Icon, IconTile } from "./components/Icon.jsx";
 import { PhotoReview } from "./components/PhotoReview.jsx";
 import { analyzePhoto } from "./lib/api.js";
 import { ACTIVITIES, calculateSheetGoals, roundedSheetGoals } from "./lib/energyGoals.js";
@@ -73,13 +74,13 @@ class ErrorBoundary extends React.Component {
       return React.createElement('div',{
         style:{padding:24,textAlign:'center',background:'#1e293b',borderRadius:12,margin:16,color:'#cbd5e1'}
       },
-        React.createElement('div',{style:{fontSize:36,marginBottom:12}},'😢'),
+        <Icon name="error" size={36}/>,
         React.createElement('div',{style:{fontSize:16,fontWeight:'bold',marginBottom:8}},'画面の表示に失敗しました'),
         React.createElement('div',{style:{fontSize:12,opacity:0.8,marginBottom:16}},this.state.error?this.state.error.message:'不明なエラー'),
         React.createElement('button',{
           onClick:function(){self.setState({hasError:false,error:null});},
           style:{background:'#22c55e',color:'#fff',border:'none',padding:'10px 24px',borderRadius:8,fontWeight:'bold',cursor:'pointer'}
-        },'🔄 もう一度開く')
+        },<><Icon name="retry"/> もう一度開く</>)
       );
     }
     return this.props.children;
@@ -394,7 +395,7 @@ function DetailChart(props){
 
 // ── Primitives ──
 function Cd(props){
-  return <div style={Object.assign({background:props.bg||N2,borderRadius:16,padding:16},props.style||{})}>{props.children}</div>;
+  return <div className={['mc-card',props.className].filter(Boolean).join(' ')} style={Object.assign({background:props.bg||N2,borderRadius:16,padding:16},props.style||{})}>{props.children}</div>;
 }
 function Btn(props){
   var color=props.color||G,outline=props.outline||false,sm=props.sm||false,full=props.full||false;
@@ -447,7 +448,7 @@ function Onboarding(props){
       {step>0&&<div style={{padding:'14px 20px 0'}}><div style={{display:'flex',gap:6}}>{[1,2,3].map(function(i){return <div key={i} style={{flex:1,height:4,borderRadius:2,background:step>=i?G:N3}}/>;})}</div></div>}
       {step===0&&(
         <div style={{textAlign:'center',padding:'60px 24px'}}>
-          <div style={{fontSize:72,marginBottom:16}}>🥗</div>
+          <IconTile name="leaf" size={42}/>
           <h1 style={{color:G,fontSize:32,fontWeight:900,margin:'0 0 8px'}}>MealCare</h1>
           <p style={{color:S,lineHeight:1.7,margin:'0 0 40px',fontSize:15}}>食事・栄養・体重管理を<br/>ひとつのアプリで。</p>
           <Btn onClick={function(){setStep(1);}} style={{width:'100%',padding:'15px',fontSize:16}}>はじめる →</Btn>
@@ -487,10 +488,10 @@ function Onboarding(props){
       {step===2&&(
         <div style={{padding:'24px 20px'}}>
           <h2 style={{color:'#fff',fontSize:20,fontWeight:800,marginBottom:16}}>目標を選択</h2>
-          {[{v:'diet',i:'🏃',t:'ダイエット',d:'体重を減らしたい'},{v:'muscle',i:'💪',t:'筋肉をつける',d:'筋肉量を増やしたい'},{v:'health',i:'🌿',t:'健康維持',d:'健康的な体を維持したい'},{v:'maintain',i:'⚖️',t:'体重維持',d:'現在の体重を維持したい'}].map(function(g){
+          {[{v:'diet',i:'diet',t:'ダイエット',d:'体重を減らしたい'},{v:'muscle',i:'muscle',t:'筋肉をつける',d:'筋肉量を増やしたい'},{v:'health',i:'leaf',t:'健康維持',d:'健康的な体を維持したい'},{v:'maintain',i:'weight',t:'体重維持',d:'現在の体重を維持したい'}].map(function(g){
             return (
               <div key={g.v} onClick={function(){upd('goal',g.v);}} style={{background:form.goal===g.v?G+'22':N2,border:'2px solid '+(form.goal===g.v?G:N3),borderRadius:14,padding:'14px 16px',marginBottom:10,cursor:'pointer',display:'flex',alignItems:'center',gap:12}}>
-                <span style={{fontSize:24}}>{g.i}</span>
+                <IconTile name={g.i} size={22}/>
                 <div><div style={{color:'#fff',fontWeight:700,fontSize:14}}>{g.t}</div><div style={{color:S,fontSize:12}}>{g.d}</div></div>
                 {form.goal===g.v&&<span style={{marginLeft:'auto',color:G,fontSize:18,fontWeight:800}}>✓</span>}
               </div>
@@ -534,7 +535,7 @@ function Onboarding(props){
           {errBox}
           <div style={{display:'flex',gap:10,marginTop:10}}>
             <Btn onClick={function(){setFormErr('');setStep(2);}} outline sm style={{flex:1}}>戻る</Btn>
-            <Btn onClick={submit} style={{flex:2,padding:'12px',fontSize:15}}>{initial?'保存する':'🎉 スタート！'}</Btn>
+            <Btn onClick={submit} style={{flex:2,padding:'12px',fontSize:15}}>{initial?'保存する':'スタート！'}</Btn>
           </div>
         </div>
       )}
@@ -544,21 +545,22 @@ function Onboarding(props){
 
 // ── BottomNav ──
 function BottomNav(props){
-  var tabs=[{id:'home',i:'🏠',l:'ホーム'},{id:'log',i:'✏️',l:'記録'},{id:'nutrition',i:'📊',l:'栄養'},{id:'weight',i:'⚖️',l:'体重'},{id:'coach',i:'👨‍💼',l:'コーチ'}];
-  return (
-    <div style={{position:'fixed',bottom:0,left:'50%',transform:'translateX(-50%)',width:'100%',maxWidth:480,background:N2,borderTop:'1px solid '+N3,display:'flex',zIndex:100}}>
-      {tabs.map(function(t){
-        return (
-          <button key={t.id} onClick={function(){props.onChange(t.id);}} style={{flex:1,background:'none',border:'none',cursor:'pointer',padding:'10px 0 8px',display:'flex',flexDirection:'column',alignItems:'center',gap:2}}>
-            <span style={{fontSize:20}}>{t.i}</span>
-            <span style={{fontSize:9,fontWeight:700,color:props.tab===t.id?G:S}}>{t.l}</span>
-            {props.tab===t.id&&<div style={{width:18,height:2,background:G,borderRadius:1,marginTop:1}}/>}
-          </button>
-        );
-      })}
-    </div>
-  );
+  const tabs = [
+    { id:'home', label:'ホーム' }, { id:'log', label:'記録' },
+    { id:'nutrition', label:'栄養' }, { id:'weight', label:'体重' }, { id:'coach', label:'コーチ' },
+  ];
+  return <nav className="mc-nav" aria-label="メインメニュー">
+    {tabs.map(({id,label}) => <button key={id} type="button" aria-current={props.tab===id?'page':undefined} onClick={()=>props.onChange(id)}>
+      <IconTile name={id} size={22}/>
+      <span>{label}</span>
+    </button>)}
+  </nav>;
 }
+
+const mealSections = [
+  { id:'breakfast', l:'朝食' }, { id:'lunch', l:'昼食' },
+  { id:'dinner', l:'夕食' }, { id:'snack', l:'間食' },
+];
 
 // ── Recommendation helpers ──
 function getCurrentScene(d){
@@ -621,12 +623,12 @@ function HomeScreen(props){
   function removeWater(){saveWater(Math.max(0,water-200));}
   var hour=new Date().getHours();
   var greeting=hour<11?'おはようございます':hour<17?'こんにちは':'こんばんは';
-  var mealSecs=[{id:'breakfast',l:'朝食',i:'🌅'},{id:'lunch',l:'昼食',i:'🌞'},{id:'dinner',l:'夕食',i:'🌙'},{id:'snack',l:'間食',i:'🍪'}];
+  var mealSecs=mealSections;
   return (
     <div style={{padding:'16px 16px 90px',overflowX:'hidden'}}>
       <div style={{marginBottom:16}}>
         <div style={{color:S,fontSize:12}}>{new Date().toLocaleDateString('ja-JP',{year:'numeric',month:'long',day:'numeric',weekday:'short'})}</div>
-        <div style={{color:'#fff',fontSize:20,fontWeight:800}}>👋 {greeting}、{getDisplayName(profile)}！</div>
+        <div style={{color:'#fff',fontSize:20,fontWeight:800}}>{greeting}、{getDisplayName(profile)}！</div>
       </div>
       <Cd style={{marginBottom:12}}>
         <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:12}}>
@@ -658,20 +660,20 @@ function HomeScreen(props){
           <div style={{color:S,fontSize:10,marginTop:2}}>/ 100点</div>
         </Cd>
         <Cd style={{display:'flex',flexDirection:'column',alignItems:'center',padding:14}}>
-          <div style={{fontSize:28,fontWeight:900,color:G}}>🔥{streak}</div>
+          <div style={{fontSize:28,fontWeight:900,color:G}}><Icon name="streak" size={22}/> {streak}</div>
           <div style={{color:S,fontSize:11,fontWeight:600}}>連続記録</div>
           <div style={{color:S,fontSize:10,marginTop:2}}>日間</div>
         </Cd>
       </div>
       <Cd style={{marginBottom:12}}>
         <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:10}}>
-          <div style={{color:'#fff',fontWeight:700}}>💧 水分摂取</div>
+          <div style={{color:'#fff',fontWeight:700}} className="mc-section-label"><Icon name="water"/> 水分摂取</div>
           <div style={{color:B,fontWeight:800,fontSize:16}}>{(water/1000).toFixed(2)} L</div>
         </div>
         <div style={{display:'flex',gap:4,alignItems:'center'}}>
-          <button onClick={removeWater} style={{background:N3,border:'none',borderRadius:8,color:'#fff',fontWeight:800,fontSize:16,width:32,height:32,cursor:'pointer',flexShrink:0}}>−</button>
+          <button aria-label="水分を200ml減らす" onClick={removeWater} style={{background:N3,border:'none',borderRadius:8,color:'#fff',fontWeight:800,fontSize:16,width:32,height:32,cursor:'pointer',flexShrink:0}}>−</button>
           {[0,1,2,3,4,5,6,7,8,9].map(function(i){return <div key={i} style={{flex:1,height:28,borderRadius:5,background:water>=(i+1)*200?B+'88':N3,border:'1px solid '+(water>=(i+1)*200?B:N3),transition:'all 0.3s'}}/>;} )}
-          <button onClick={addWater} style={{background:B,border:'none',borderRadius:8,color:'#fff',fontWeight:800,fontSize:16,width:32,height:32,cursor:'pointer',flexShrink:0}}>+</button>
+          <button aria-label="水分を200ml増やす" onClick={addWater} style={{background:B,border:'none',borderRadius:8,color:'#fff',fontWeight:800,fontSize:16,width:32,height:32,cursor:'pointer',flexShrink:0}}>+</button>
         </div>
         <div style={{color:S,fontSize:11,marginTop:6}}>目標: 2000ml　+200ml ずつ追加</div>
       </Cd>
@@ -680,15 +682,15 @@ function HomeScreen(props){
         if(!rec) return null;
         return (
           <div style={{marginTop:4,marginBottom:14}}>
-            <div style={{fontSize:14,color:S,fontWeight:'bold',marginBottom:8}}>🍳 今日のおすすめレシピ</div>
+            <div style={{fontSize:14,color:S,fontWeight:'bold',marginBottom:8}} className="mc-section-label"><Icon name="recipe"/> 今日のおすすめレシピ</div>
             <div style={{background:'linear-gradient(135deg,#1e293b 0%,#0f172a 100%)',borderRadius:16,padding:16,border:'1px solid '+N3}}>
               <div style={{fontSize:12,color:G,fontWeight:'bold'}}>{rec.scene.join('・')}</div>
               <div style={{fontSize:17,fontWeight:'bold',color:'#fff',marginTop:4}}>{rec.name}</div>
               <div style={{fontSize:12,color:S2,marginTop:8}}>{rec.desc}</div>
               <div style={{display:'flex',gap:12,marginTop:12,fontSize:12,color:S}}>
-                <span>⏱{rec.cookTimeMin}分</span>
-                <span>🔥{rec.cal}kcal</span>
-                <span>💪P{rec.p}g</span>
+                <span><Icon name="clock" size={13}/> {rec.cookTimeMin}分</span>
+                <span>{rec.cal} kcal</span>
+                <span>P {rec.p} g</span>
               </div>
             </div>
           </div>
@@ -699,16 +701,17 @@ function HomeScreen(props){
         var items=dm[ms.id]||[];
         var mm=getMacros(items);
         return (
-          <Cd key={ms.id} style={{marginBottom:8,cursor:'pointer'}} onClick={function(){setMealTab(ms.id);setTab('log');}}>
+          <Cd key={ms.id} className="mc-meal-row" style={{marginBottom:8,cursor:'pointer'}} onClick={function(){setMealTab(ms.id);setTab('log');}}>
             <div style={{display:'flex',alignItems:'center',justifyContent:'space-between'}}>
-              <div style={{display:'flex',alignItems:'center',gap:8}}>
-                <span style={{fontSize:20}}>{ms.i}</span>
+              <div className="mc-meal-leading">
+                <IconTile name={ms.id} size={23}/>
                 <div><div style={{color:'#fff',fontWeight:700,fontSize:14}}>{ms.l}</div><div style={{color:S,fontSize:11}}>{items.length} 品目</div></div>
               </div>
-              <div style={{textAlign:'right'}}>
+              <div className="mc-meal-total" style={{textAlign:'right'}}>
                 <div style={{color:G,fontWeight:800}}>{Math.round(mm.cal)} kcal</div>
                 <div style={{color:S,fontSize:11}}>P:{Math.round(mm.p)} F:{Math.round(mm.f)} C:{Math.round(mm.c)}</div>
               </div>
+              <Icon name="right" size={16} className="mc-meal-caret"/>
             </div>
             {items.length>0&&(
               <div style={{marginTop:8,paddingTop:8,borderTop:'1px solid '+N3,display:'flex',flexWrap:'wrap',gap:4}}>
@@ -729,13 +732,13 @@ function HomeScreen(props){
         </Cd>
       )}
       <Cd style={{marginTop:10,background:G+'18',border:'1px solid '+G+'44'}}>
-        <div style={{color:G,fontWeight:800,fontSize:13,marginBottom:4}}>💡 今日のワンポイント</div>
+        <div style={{color:G,fontWeight:800,fontSize:13,marginBottom:4}}><Icon name="tip"/> 今日のワンポイント</div>
         <div style={{color:S2,fontSize:13,lineHeight:1.6}}>
           {m.cal===0?'まずは1食だけでも記録してみましょう。最初から完璧じゃなくて大丈夫です。':score>=80?'いいバランスです。この調子で、無理なく続けていきましょう。':m.p<goals.p*0.7?'たんぱく質が少なめです。次の食事で卵・納豆・サラダチキンなどを1品足してみましょう。':'いいペースです。残りの食事で目標カロリーに近づけていきましょう。'}
         </div>
       </Cd>
       <Cd style={{marginTop:10,background:'#06C75518',border:'1px solid #06C75566'}}>
-        <div style={{color:'#06C755',fontWeight:800,fontSize:13,marginBottom:4}}>📤 今日の記録をコーチに報告</div>
+        <div style={{color:'#06C755',fontWeight:800,fontSize:13,marginBottom:4}}><Icon name="send"/> 今日の記録をコーチに報告</div>
         <div style={{color:S2,fontSize:12,lineHeight:1.6,marginBottom:10}}>食事内容をまとめた日報をLINEで送れます。送信前に内容を確認・追記できます。</div>
         <Btn onClick={function(){openLine(buildDailyReport(profile,meals,weights,today),'home_daily');}} full color="#06C755" style={{color:'#fff'}}>LINEで日報を送る</Btn>
       </Cd>
@@ -767,7 +770,7 @@ function RecipeSuggestion(props){
   function recordRecipe(r){
     var mealType=answer.scene;
     props.addFood({id:'r'+mkId(),n:r.name,cal:r.cal,p:r.p,f:r.f,c:r.c,s:'レシピ:'+r.id},mealType);
-    alert('✅ '+r.name+' を記録しました');
+    alert(r.name+' を記録しました');
     props.onClose();
   }
 
@@ -815,15 +818,14 @@ function RecipeSuggestion(props){
     return React.createElement('div',{style:{padding:16}},
       React.createElement('button',{onClick:goBack,style:{background:'none',border:'none',color:'#94a3b8',marginBottom:8}},'← 戻る'),
       React.createElement('div',{style:{fontSize:16,fontWeight:'bold',color:'#fff',marginBottom:12}},'あなたへのおすすめ 3選'),
-      suggestions.map(function(r,i){
-        var medals=['🥇','🥈','🥉'];
+      suggestions.map(function(r){
         return React.createElement('div',{
           key:r.id,
           onClick:function(){setSelectedRecipe(r);setStep(5);},
           style:{background:'#1e293b',padding:14,borderRadius:10,marginBottom:8,border:'1px solid #334155',cursor:'pointer'}
         },
-          React.createElement('div',{style:{fontSize:15,fontWeight:'bold',color:'#fff'}},medals[i]+' '+r.name),
-          React.createElement('div',{style:{fontSize:11,color:'#94a3b8',marginTop:4}},'⏱'+r.cookTimeMin+'分 🔥'+r.cal+'kcal 💪P'+r.p+'g 🧈F'+r.f+'g')
+          React.createElement('div',{style:{fontSize:15,fontWeight:'bold',color:'#fff'}},r.name),
+          React.createElement('div',{style:{fontSize:11,color:'#94a3b8',marginTop:4}},r.cookTimeMin+'分 · '+r.cal+' kcal · P '+r.p+' g · F '+r.f+' g')
         );
       })
     );
@@ -836,8 +838,8 @@ function RecipeSuggestion(props){
       React.createElement('div',{style:{fontSize:11,color:'#94a3b8',marginTop:2}},r.enName),
       React.createElement('div',{style:{fontSize:13,color:'#cbd5e1',marginTop:8}},r.desc),
       React.createElement('div',{style:{background:'#0f172a',padding:12,borderRadius:8,marginTop:12}},
-        React.createElement('div',{style:{color:'#22c55e',fontSize:14,fontWeight:'bold'}},'🔥 '+r.cal+'kcal'),
-        React.createElement('div',{style:{color:'#cbd5e1',fontSize:12,marginTop:4}},'💪P '+r.p+'g 🧈F '+r.f+'g 🍚C '+r.c+'g')
+        React.createElement('div',{style:{color:'#22c55e',fontSize:14,fontWeight:'bold'}},r.cal+' kcal'),
+        React.createElement('div',{style:{color:'#cbd5e1',fontSize:12,marginTop:4}},'P '+r.p+' g · F '+r.f+' g · C '+r.c+' g')
       ),
       React.createElement('div',{style:{fontSize:13,color:'#94a3b8',marginTop:16,marginBottom:8}},'─ 材料 ─'),
       r.ingredients.map(function(ing,i){
@@ -876,7 +878,7 @@ function LogScreen(props){
   const [photoNote, setPhotoNote] = useState('');
   const photoRequest = useRef(0);
   var dm=meals[day]||{breakfast:[],lunch:[],dinner:[],snack:[]};
-  var tabs=[{id:'breakfast',l:'朝食',i:'🌅'},{id:'lunch',l:'昼食',i:'🌞'},{id:'dinner',l:'夕食',i:'🌙'},{id:'snack',l:'間食',i:'🍪'}];
+  var tabs=mealSections;
   var items=dm[mealTab]||[];
   var mm=getMacros(items);
   var results=search.trim()?searchFoods(search,null,40):[];
@@ -1031,12 +1033,14 @@ function LogScreen(props){
   return (
     <div style={{padding:'12px 16px 90px',overflowX:'hidden'}}>
       <div style={{display:'flex',alignItems:'center',gap:8,marginBottom:12}}>
-        <button onClick={function(){changeDay(-1);}} style={{background:N3,border:'none',color:'#fff',borderRadius:8,padding:'6px 12px',cursor:'pointer',fontSize:16}}>‹</button>
+        <button aria-label="前の日" onClick={function(){changeDay(-1);}} style={{background:N3,border:'none',color:'#fff',borderRadius:8,padding:'6px 12px',cursor:'pointer',fontSize:16}}><Icon name="left"/> </button>
         <div style={{flex:1,textAlign:'center',color:'#fff',fontWeight:700,fontSize:14}}>{day===todayStr()?'今日':fmtDate(day)}</div>
-        <button onClick={function(){changeDay(1);}} disabled={day>=todayStr()} style={{background:N3,border:'none',color:'#fff',borderRadius:8,padding:'6px 12px',cursor:'pointer',fontSize:16}}>›</button>
+        <button aria-label="次の日" onClick={function(){changeDay(1);}} disabled={day>=todayStr()} style={{background:N3,border:'none',color:'#fff',borderRadius:8,padding:'6px 12px',cursor:'pointer',fontSize:16}}><Icon name="right"/> </button>
       </div>
-      <div style={{display:'flex',gap:6,marginBottom:14,overflowX:'auto',paddingBottom:2}}>
-        {tabs.map(function(t){return <button key={t.id} onClick={function(){setMealTab(t.id);}} style={{background:mealTab===t.id?G:N2,color:mealTab===t.id?'#000':'#fff',border:'none',borderRadius:10,padding:'7px 14px',cursor:'pointer',fontWeight:700,fontSize:12,whiteSpace:'nowrap'}}>{t.i} {t.l}</button>;} )}
+      <div className="mc-meal-tabs" role="group" aria-label="食事の種類">
+        {tabs.map(t=><button key={t.id} className="mc-meal-tab" data-icon={t.id} aria-pressed={mealTab===t.id} onClick={()=>setMealTab(t.id)}>
+          <Icon name={t.id} size={17}/><span>{t.l}</span>
+        </button>)}
       </div>
       <Cd style={{marginBottom:12}}>
         <div style={{display:'flex',justifyContent:'space-between',alignItems:'center'}}>
@@ -1046,7 +1050,7 @@ function LogScreen(props){
         <div style={{color:S,fontSize:12,marginTop:4}}>P:{mm.p.toFixed(1)}g　F:{mm.f.toFixed(1)}g　C:{mm.c.toFixed(1)}g</div>
       </Cd>
       {items.length===0?(
-        <div style={{textAlign:'center',padding:'30px 0',color:S}}><div style={{fontSize:40,marginBottom:8}}>🍽️</div><div style={{fontSize:14}}>まだ記録がありません</div></div>
+        <div style={{textAlign:'center',padding:'30px 0',color:S}}><Icon name="food" size={36}/><div style={{fontSize:14}}>まだ記録がありません</div></div>
       ):items.map(function(it){
         return (
           <Cd key={it.uid||it.id} style={{marginBottom:8,padding:12}}>
@@ -1062,35 +1066,35 @@ function LogScreen(props){
               </div>
               <div style={{display:'flex',alignItems:'center',gap:10}}>
                 <div style={{color:G,fontWeight:800,fontSize:14}}>{Math.round(it.cal*(it.qty||1))} kcal</div>
-                <button onClick={function(){removeFood(it.uid);}} style={{background:'none',border:'none',color:R,cursor:'pointer',fontSize:16,padding:'0 4px'}}>✕</button>
+                <button aria-label={it.n+'を削除'} onClick={function(){removeFood(it.uid);}} style={{background:'none',border:'none',color:R,cursor:'pointer',fontSize:16,padding:'0 4px'}}><Icon name="close"/> </button>
               </div>
             </div>
           </Cd>
         );
       })}
-      <Btn onClick={function(){setShowAdd(true);}} full style={{marginTop:8,padding:'12px'}}>＋ 食品を追加</Btn>
+      <Btn onClick={function(){setShowAdd(true);}} full style={{marginTop:8,padding:'12px'}}><Icon name="plus"/> 食品を追加</Btn>
       {showAdd&&(
         <div onClick={function(e){if(e.target===e.currentTarget)closeAdd();}} style={{position:'fixed',inset:0,background:'rgba(0,0,0,0.7)',zIndex:200,display:'flex',alignItems:'flex-end',justifyContent:'center'}}>
           <div style={{background:N2,borderRadius:'20px 20px 0 0',padding:'20px',width:'100%',maxWidth:480,maxHeight:'80vh',overflow:'auto'}}>
             <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',marginBottom:14}}>
               <div style={{color:'#fff',fontWeight:800,fontSize:16}}>食品を追加</div>
-              <button aria-label="閉じる" onClick={closeAdd} style={{background:'none',border:'none',color:S,cursor:'pointer',fontSize:20}}>✕</button>
+              <button aria-label="食品追加を閉じる" onClick={closeAdd} style={{background:'none',border:'none',color:S,cursor:'pointer',fontSize:20}}><Icon name="close"/> </button>
             </div>
-            <div style={{display:'flex',gap:6,marginBottom:14,flexWrap:'wrap'}}>
-              {[{id:'photo',l:'📸 写真AI'},{id:'search',l:'🔍 検索'},{id:'manual',l:'✏️ 手入力'},{id:'recipe',l:'🍳 レシピ提案'}].map(function(mv){
-                return <button key={mv.id} onClick={function(){
+            <div className="mc-tool-tabs" role="group" aria-label="食品の追加方法">
+              {[{id:'photo',l:'写真AI'},{id:'search',l:'検索'},{id:'manual',l:'手入力'},{id:'recipe',l:'レシピ提案'}].map(function(mv){
+                return <button key={mv.id} className="mc-tool-tab" aria-pressed={mode===mv.id} onClick={function(){
                   if(mv.id===mode)return;
                   photoRequest.current++;
                   setMode(mv.id);setPhotoPreview('');setPhotoNote('');setImgResults([]);
                   setImgConfirm(null);setImgError('');setImgAnalyzing(false);
-                }} style={{flex:1,background:mode===mv.id?G:N3,color:mode===mv.id?'#000':'#fff',border:'none',borderRadius:10,padding:'8px',cursor:'pointer',fontWeight:700,fontSize:11}}>{mv.l}</button>;
+                }}><Icon name={mv.id} size={15}/>{mv.l}</button>;
               })}
             </div>
             {(imgAnalyzing||imgError||imgResults.length>0)&&(
               <div style={{marginBottom:12}}>
                 {imgAnalyzing&&(
                   <div style={{textAlign:'center',padding:20}}>
-                    <div style={{fontSize:32,marginBottom:8}}>🤖</div>
+                    <Icon name="ai" size={29}/>
                     <div style={{color:G,fontWeight:700,fontSize:14}}>AIが分析中...</div>
                     <div style={{color:S,fontSize:12,marginTop:4}}>量と栄養素を計算しています（10〜40秒ほど）</div>
                   </div>
@@ -1106,7 +1110,7 @@ function LogScreen(props){
                 {imgResults.length>0&&imgConfirm==='pending'&&(
                   <div>
                     <div style={{background:B+'18',border:'1px solid '+B+'44',borderRadius:12,padding:14,marginBottom:12,textAlign:'left'}}>
-                      <div style={{color:B,fontWeight:800,fontSize:14,marginBottom:4}}>🤖 この内容で合っていますか？</div>
+                      <div style={{color:B,fontWeight:800,fontSize:14,marginBottom:4}}><Icon name="ai"/> この内容で合っていますか？</div>
                       <div style={{color:S,fontSize:11,marginBottom:8}}>量（g）を直すとカロリーも自動で計算し直します</div>
                       {imgResults.map(function(f,i){
                         return (
@@ -1114,7 +1118,7 @@ function LogScreen(props){
                             <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',gap:8}}>
                               <div style={{color:'#fff',fontSize:13,fontWeight:700,flex:1}}>{f.n}</div>
                               <div style={{color:G,fontWeight:800,fontSize:13}}>{f.cal} kcal</div>
-                              <button aria-label={f.n+'を外す'} onClick={function(){removeResult(i);}} style={{background:'none',border:'none',color:S,cursor:'pointer',fontSize:14}}>✕</button>
+                              <button aria-label={f.n+'を外す'} onClick={function(){removeResult(i);}} style={{background:'none',border:'none',color:S,cursor:'pointer',fontSize:14}}><Icon name="close"/> </button>
                             </div>
                             <div style={{display:'flex',alignItems:'center',gap:6,marginTop:4}}>
                               <input aria-label={f.n+'の量（g）'} type="number" inputMode="numeric" value={f.g||''} onChange={function(e){setResultGrams(i,e.target.value);}} style={{width:70,background:N,border:'1px solid '+N3,borderRadius:6,padding:'4px 6px',color:'#fff',fontSize:12}}/>
@@ -1131,10 +1135,10 @@ function LogScreen(props){
                       <button onClick={function(){
                         imgResults.forEach(function(f){var it=cleanAI(f);rememberFood(it);addFood(it,null,true);});
                         closeAdd();
-                      }} style={{flex:2,background:G,border:'none',borderRadius:10,color:'#000',padding:'11px',cursor:'pointer',fontWeight:700,fontSize:13}}>✅ 全て追加する</button>
+                      }} style={{flex:2,background:G,border:'none',borderRadius:10,color:'#000',padding:'11px',cursor:'pointer',fontWeight:700,fontSize:13}}><Icon name="check"/> 全て追加する</button>
                       <button onClick={function(){setImgConfirm('select');}} style={{flex:1,background:N3,border:'none',borderRadius:10,color:'#fff',padding:'11px',cursor:'pointer',fontWeight:700,fontSize:12}}>選んで追加</button>
                     </div>
-                    <button onClick={function(){setImgResults([]);setImgConfirm(null);}} style={{width:'100%',background:'none',border:'1px solid '+N3,borderRadius:10,color:S,padding:'8px',cursor:'pointer',fontSize:12}}>✕ やり直す</button>
+                    <button onClick={function(){setImgResults([]);setImgConfirm(null);}} style={{width:'100%',background:'none',border:'1px solid '+N3,borderRadius:10,color:S,padding:'8px',cursor:'pointer',fontSize:12}}><Icon name="retry"/> やり直す</button>
                   </div>
                 )}
                 {imgResults.length>0&&imgConfirm==='select'&&(
@@ -1160,10 +1164,10 @@ function LogScreen(props){
               <div>
                 <input id="mc-file-input" type="file" accept="image/*" style={{display:'none'}} onChange={handleFileChange}/>
                 <div style={{background:N,borderRadius:12,border:'2px dashed '+N3,padding:20,textAlign:'center',marginBottom:12}}>
-                  <div style={{fontSize:40,marginBottom:8}}>📸</div>
+                  <Icon name="photo" size={36}/>
                   <div style={{color:S2,fontSize:13,marginBottom:12}}>食事の写真をアップロードすると<br/>AIが料理と栄養を推定し、食事ログ画像を作ります</div>
                   <input value={hint} onChange={function(e){setHint(e.target.value);}} placeholder="補足（任意）例：ご飯は大盛り、ドレッシングあり" style={Object.assign({},inpS,{marginBottom:12})}/>
-                  <button onClick={function(){document.getElementById('mc-file-input').click();}} style={{background:G,border:'none',borderRadius:10,color:'#000',padding:'10px 20px',cursor:'pointer',fontWeight:700,fontSize:13}}>📷 写真を選択 / 撮影</button>
+                  <button onClick={function(){document.getElementById('mc-file-input').click();}} style={{background:G,border:'none',borderRadius:10,color:'#000',padding:'10px 20px',cursor:'pointer',fontWeight:700,fontSize:13}}><Icon name="photo"/> 写真を選択 / 撮影</button>
                   <div style={{color:S,fontSize:11,marginTop:12,lineHeight:1.6,textAlign:'left'}}>選んだ写真と補足をOpenAIに送信します。写真からの栄養推定は目安です。</div>
                 </div>
               </div>
@@ -1184,7 +1188,7 @@ function LogScreen(props){
                 {search.trim()&&(
                   <div style={{background:PU+'18',border:'1px solid '+PU+'55',borderRadius:12,padding:12,marginTop:8,textAlign:'left'}}>
                     <div style={{color:S2,fontSize:12,marginBottom:8}}>{results.length===0?'見つかりませんでした。':'ぴったりのものがない？'}AIが「{search.trim()}」のカロリーを推定します。</div>
-                    <button onClick={estimateByText} style={{width:'100%',background:PU,border:'none',borderRadius:10,color:'#fff',padding:'10px',cursor:'pointer',fontWeight:700,fontSize:13}}>🤖 AIで推定する</button>
+                    <button onClick={estimateByText} style={{width:'100%',background:PU,border:'none',borderRadius:10,color:'#fff',padding:'10px',cursor:'pointer',fontWeight:700,fontSize:13}}><Icon name="ai"/> AIで推定する</button>
                   </div>
                 )}
               </div>
@@ -1249,7 +1253,7 @@ function NutritionScreen(props){
   var tip=week.recorded===0?'まだ今週の記録がありません。1日1食からでも記録してみましょう。':avgF>goals.f*1.15?'今週は脂質が多めです。揚げ物を減らしてみましょう。':avgP<goals.p*0.8?'タンパク質が不足気味です。肉・魚・卵を意識しましょう。':'バランスよく食べられています！この調子を維持しましょう。';
   return (
     <div style={{padding:'16px 16px 90px'}}>
-      <div style={{color:'#fff',fontSize:18,fontWeight:800,marginBottom:14}}>📊 栄養分析</div>
+      <div style={{color:'#fff',fontSize:18,fontWeight:800,marginBottom:14}}><Icon name="nutrition"/> 栄養分析</div>
       <Cd style={{marginBottom:12}}>
         <div style={{color:'#fff',fontWeight:700,marginBottom:12}}>今日のPFCバランス</div>
         <div style={{display:'flex',alignItems:'center',gap:16}}>
@@ -1279,7 +1283,7 @@ function NutritionScreen(props){
           })}
         </div>
       </Cd>
-      <Cd style={{background:G+'18',border:'1px solid '+G+'44'}}><div style={{color:G,fontWeight:700,marginBottom:4}}>📈 今週のまとめ</div><div style={{color:S2,fontSize:13,lineHeight:1.6}}>{tip}</div></Cd>
+      <Cd style={{background:G+'18',border:'1px solid '+G+'44'}}><div style={{color:G,fontWeight:700,marginBottom:4}}><Icon name="trend"/> 今週のまとめ</div><div style={{color:S2,fontSize:13,lineHeight:1.6}}>{tip}</div></Cd>
     </div>
   );
 }
@@ -1317,7 +1321,7 @@ function WeightScreen(props){
   var change=latest&&first?Math.round((latest.weight-first.weight)*10)/10:null;
   return (
     <div style={{padding:'16px 16px 90px'}}>
-      <div style={{color:'#fff',fontSize:18,fontWeight:800,marginBottom:14}}>⚖️ 体重管理</div>
+      <div style={{color:'#fff',fontSize:18,fontWeight:800,marginBottom:14}}><Icon name="weight"/> 体重管理</div>
       <Cd style={{marginBottom:12}}>
         <div style={{color:'#fff',fontWeight:700,marginBottom:12}}>体重を記録</div>
         <div style={{display:'flex',gap:8,marginBottom:8}}>
@@ -1343,7 +1347,7 @@ function WeightScreen(props){
                 <div key={e.date} style={{display:'flex',justifyContent:'space-between',alignItems:'center',padding:'6px 0',borderBottom:'1px solid '+N3}}>
                   <span style={{color:S,fontSize:12}}>{fmtDate(e.date)}</span>
                   <span style={{color:'#fff',fontSize:13,fontWeight:700}}>{e.weight} kg{e.fat?<span style={{color:S,fontWeight:400}}> / {e.fat}%</span>:null}</span>
-                  <button aria-label="この記録を削除" onClick={function(){if(window.confirm(fmtDate(e.date)+' の記録を削除しますか？'))setWeights(weights.filter(function(x){return x.date!==e.date;}));}} style={{background:'none',border:'none',color:R,cursor:'pointer',fontSize:14}}>✕</button>
+                  <button aria-label="この記録を削除" onClick={function(){if(window.confirm(fmtDate(e.date)+' の記録を削除しますか？'))setWeights(weights.filter(function(x){return x.date!==e.date;}));}} style={{background:'none',border:'none',color:R,cursor:'pointer',fontSize:14}}><Icon name="close"/> </button>
                 </div>
               );
             })}
@@ -1377,7 +1381,7 @@ function LineConsultSection(){
     <div style={{marginTop:24}}>
       <div style={{fontSize:14,color:S,marginBottom:8,fontWeight:'bold'}}>個別相談</div>
       <div style={{background:'linear-gradient(135deg,#06C755 0%,#04a047 100%)',borderRadius:16,padding:20,color:'#fff',boxShadow:'0 4px 12px rgba(6,199,85,0.3)'}}>
-        <div style={{fontSize:18,fontWeight:'bold',marginBottom:8}}>💬 shoと直接話す</div>
+        <div style={{fontSize:18,fontWeight:'bold',marginBottom:8}}><Icon name="coach"/> shoと直接話す</div>
         <div style={{fontSize:13,lineHeight:1.6,opacity:0.95,marginBottom:16}}>まだ友だち追加していない方は、先に公式LINEを追加してください。日報・週報・相談はすべてこのLINEに届きます。</div>
         <button onClick={function(){openLine(null,'coach_add');}} style={{width:'100%',background:'#fff',color:'#06C755',border:'none',padding:'14px',borderRadius:10,fontSize:15,fontWeight:'bold',cursor:'pointer'}}>公式LINEを友だち追加 →</button>
         <div style={{fontSize:11,opacity:0.85,marginTop:12,lineHeight:1.5,whiteSpace:'pre-line'}}>{'※ AIではなくsho本人が返信します\n※ 返信まで1〜2日いただく場合があります'}</div>
@@ -1443,10 +1447,10 @@ function CoachScreen(props){
   var doneCount=missions.filter(function(m){return m.done;}).length;
   return (
     <div style={{padding:'12px 16px 90px'}}>
-      <div style={{color:'#fff',fontSize:18,fontWeight:800,marginBottom:12}}>👨‍💼 コーチ</div>
+      <div style={{color:'#fff',fontSize:18,fontWeight:800,marginBottom:12}}><Icon name="coach"/> コーチ</div>
       <div style={{display:'flex',gap:6,marginBottom:14}}>
-        {[{id:'report',l:'📋 レポート'},{id:'consult',l:'💬 相談'},{id:'missions',l:'🎯 ミッション'}].map(function(sv){
-          return <button key={sv.id} onClick={function(){setSub(sv.id);}} style={{flex:1,background:sub===sv.id?G:N2,color:sub===sv.id?'#000':'#fff',border:'none',borderRadius:10,padding:'8px 4px',cursor:'pointer',fontWeight:700,fontSize:11,whiteSpace:'nowrap'}}>{sv.l}</button>;
+        {[{id:'report',l:'レポート',icon:'report'},{id:'consult',l:'相談',icon:'coach'},{id:'missions',l:'ミッション',icon:'target'}].map(function(sv){
+          return <button key={sv.id} onClick={function(){setSub(sv.id);}} style={{flex:1,background:sub===sv.id?G:N2,color:sub===sv.id?'#000':'#fff',border:'none',borderRadius:10,padding:'8px 4px',cursor:'pointer',fontWeight:700,fontSize:11,whiteSpace:'nowrap'}}><Icon name={sv.icon} size={15}/> {sv.l}</button>;
         })}
       </div>
       {sub==='report'&&(
@@ -1468,7 +1472,7 @@ function CoachScreen(props){
             </div>
           </Cd>
           <Cd style={{background:'#06C75518',border:'1px solid #06C75566'}}>
-            <div style={{color:'#06C755',fontWeight:800,fontSize:13,marginBottom:8}}>📤 週報をコーチに送る</div>
+            <div style={{color:'#06C755',fontWeight:800,fontSize:13,marginBottom:8}}><Icon name="send"/> 週報をコーチに送る</div>
             <pre style={{textAlign:'left',background:N,borderRadius:8,padding:10,color:S2,fontSize:11,lineHeight:1.6,whiteSpace:'pre-wrap',margin:'0 0 10px',fontFamily:'inherit'}}>{weeklyText}</pre>
             <Btn onClick={function(){openLine(weeklyText,'coach_weekly');}} full color="#06C755" style={{color:'#fff'}}>LINEで週報を送る</Btn>
             <div style={{color:S,fontSize:11,marginTop:8,lineHeight:1.5}}>LINEが開き、上の内容が入力欄に入ります。ひとこと添えて送信してください。</div>
@@ -1506,10 +1510,10 @@ function CoachScreen(props){
               })}
               <Btn onClick={addMission} sm style={{flexShrink:0}}>追加</Btn>
             </div>
-            <button onClick={suggestMissions} style={{width:'100%',marginTop:10,background:'none',border:'1px dashed '+N3,borderRadius:10,color:S2,padding:'8px',cursor:'pointer',fontSize:12}}>📊 今週の記録からミッションを提案してもらう</button>
+            <button onClick={suggestMissions} style={{width:'100%',marginTop:10,background:'none',border:'1px dashed '+N3,borderRadius:10,color:S2,padding:'8px',cursor:'pointer',fontSize:12}}><Icon name="ai"/> 今週の記録からミッションを提案してもらう</button>
             {autoMsg&&<div style={{color:G,fontSize:12,marginTop:8,fontWeight:700}}>{autoMsg}</div>}
           </Cd>
-          {missions.length===0&&<div style={{textAlign:'center',padding:'30px 0',color:S}}><div style={{fontSize:36,marginBottom:8}}>🎯</div><div>ミッションはまだありません</div></div>}
+          {missions.length===0&&<div style={{textAlign:'center',padding:'30px 0',color:S}}><Icon name="target" size={34}/><div>ミッションはまだありません</div></div>}
           {['high','mid','low'].map(function(pr){
             var group=missions.filter(function(ms){return (ms.priority||'mid')===pr;});
             if(group.length===0) return null;
@@ -1521,7 +1525,7 @@ function CoachScreen(props){
                 </div>
                 {group.map(function(ms){
                   return (
-                    <Cd key={ms.id} style={{marginBottom:8,padding:12}}>
+                    <Cd key={ms.id} className="mc-meal-row" style={{marginBottom:8,padding:12}}>
                       <div style={{display:'flex',alignItems:'center',gap:12}}>
                         <button aria-label={ms.done?'未達成に戻す':'達成にする'} onClick={function(){
                           setMissions(function(m){return m.map(function(mi){return mi.id===ms.id?Object.assign({},mi,{done:!mi.done}):mi;});});
@@ -1530,9 +1534,9 @@ function CoachScreen(props){
                         </button>
                         <div style={{flex:1}}>
                           <div style={{color:ms.done?S:S2,fontSize:13,textDecoration:ms.done?'line-through':'none'}}>{ms.text}</div>
-                          {ms.auto&&<span style={{color:PU,fontSize:10}}>📊 記録から提案</span>}
+                          {ms.auto&&<span style={{color:PU,fontSize:10}}><Icon name="ai"/> 記録から提案</span>}
                         </div>
-                        <button aria-label="ミッションを削除" onClick={function(){setMissions(function(m){return m.filter(function(mi){return mi.id!==ms.id;});});}} style={{background:'none',border:'none',color:S,cursor:'pointer',fontSize:14,padding:'0 2px'}}>🗑</button>
+                        <button aria-label="ミッションを削除" onClick={function(){setMissions(function(m){return m.filter(function(mi){return mi.id!==ms.id;});});}} style={{background:'none',border:'none',color:S,cursor:'pointer',fontSize:14,padding:'0 2px'}}><Icon name="trash"/> </button>
                       </div>
                     </Cd>
                   );
@@ -1618,21 +1622,21 @@ function ExportScreen(props){
     <div style={{position:'fixed',inset:0,background:N,zIndex:300,overflow:'auto',maxWidth:480,margin:'0 auto'}}>
       <div style={{padding:'16px 16px 100px'}}>
         <div style={{display:'flex',alignItems:'center',gap:10,marginBottom:16}}>
-          <button onClick={onClose} style={{background:N3,border:'none',color:'#fff',borderRadius:8,padding:'6px 12px',cursor:'pointer',fontSize:14}}>← 戻る</button>
-          <div style={{color:'#fff',fontSize:18,fontWeight:800}}>📤 Sheetsエクスポート</div>
+          <button onClick={onClose} style={{background:N3,border:'none',color:'#fff',borderRadius:8,padding:'6px 12px',cursor:'pointer',fontSize:14}}><Icon name="back"/> 戻る</button>
+          <div style={{color:'#fff',fontSize:18,fontWeight:800}}><Icon name="export"/> Sheetsエクスポート</div>
         </div>
         <Cd bg={N2} style={{marginBottom:14,padding:14}}>
-          <div style={{color:G,fontWeight:700,fontSize:13,marginBottom:8}}>📋 Google Sheetsへの手順</div>
+          <div style={{color:G,fontWeight:700,fontSize:13,marginBottom:8}}><Icon name="report"/> Google Sheetsへの手順</div>
           {['① 「タブ区切りでコピー」を押す','② Sheetsを開いてA1をクリック','③ Ctrl+V（⌘+V）で貼り付け'].map(function(s,i){return <div key={i} style={{color:S2,fontSize:12,lineHeight:1.8}}>{s}</div>;})}
         </Cd>
         <div style={{display:'flex',gap:6,marginBottom:12}}>
-          {[{id:'meals',l:'🍽️ 食事'},{id:'weight',l:'⚖️ 体重'},{id:'nutrition',l:'📊 栄養'}].map(function(t){
-            return <button key={t.id} onClick={function(){setType(t.id);}} style={{flex:1,background:type===t.id?G:N2,color:type===t.id?'#000':'#fff',border:'none',borderRadius:10,padding:'8px 4px',cursor:'pointer',fontWeight:700,fontSize:11}}>{t.l}</button>;
+          {[{id:'meals',l:'食事',icon:'food'},{id:'weight',l:'体重',icon:'weight'},{id:'nutrition',l:'栄養',icon:'nutrition'}].map(function(t){
+            return <button key={t.id} onClick={function(){setType(t.id);}} style={{flex:1,background:type===t.id?G:N2,color:type===t.id?'#000':'#fff',border:'none',borderRadius:10,padding:'8px 4px',cursor:'pointer',fontWeight:700,fontSize:11}}><Icon name={t.icon} size={15}/> {t.l}</button>;
           })}
         </div>
         <div style={{display:'flex',gap:8,marginBottom:14}}>
-          <button onClick={copyTSV} style={{flex:2,background:copied?G:B,color:'#fff',border:'none',borderRadius:10,padding:'11px',cursor:'pointer',fontWeight:700,fontSize:13}}>{copied?'✓ コピー完了！':'📋 タブ区切りでコピー'}</button>
-          <button onClick={download} style={{flex:1,background:N2,color:'#fff',border:'1px solid '+N3,borderRadius:10,padding:'11px',cursor:'pointer',fontWeight:700,fontSize:12}}>⬇ CSV</button>
+          <button onClick={copyTSV} style={{flex:2,background:copied?G:B,color:'#fff',border:'none',borderRadius:10,padding:'11px',cursor:'pointer',fontWeight:700,fontSize:13}}><Icon name={copied?'check':'copy'}/> {copied?'コピー完了！':'タブ区切りでコピー'}</button>
+          <button onClick={download} style={{flex:1,background:N2,color:'#fff',border:'1px solid '+N3,borderRadius:10,padding:'11px',cursor:'pointer',fontWeight:700,fontSize:12}}><Icon name="export"/> CSV</button>
         </div>
         <div style={{color:S,fontSize:12,marginBottom:6}}>{dataRows.length} 件のデータ</div>
         <div style={{overflowX:'auto',borderRadius:12,border:'1px solid '+N3}}>
@@ -1672,8 +1676,8 @@ export default function App(){
       {showExport&&<ExportScreen meals={meals} weights={weights} profile={profile} onClose={function(){setShowExport(false);}}/>}
       <div style={{paddingTop:8}}>
         <div style={{display:'flex',justifyContent:'flex-end',gap:6,padding:'6px 16px 4px'}}>
-          <button onClick={function(){setEditingProfile(true);}} style={{background:N2,border:'1px solid '+N3,borderRadius:8,color:S2,fontSize:11,fontWeight:700,padding:'6px 10px',cursor:'pointer'}}>⚙️ プロフィール・目標</button>
-          <button onClick={function(){setShowExport(true);}} style={{background:N2,border:'1px solid '+N3,borderRadius:8,color:S2,fontSize:11,fontWeight:700,padding:'6px 10px',cursor:'pointer'}}>📤 データ出力</button>
+          <button onClick={function(){setEditingProfile(true);}} style={{background:N2,border:'1px solid '+N3,borderRadius:8,color:S2,fontSize:11,fontWeight:700,padding:'6px 10px',cursor:'pointer'}}><Icon name="profile"/> プロフィール・目標</button>
+          <button onClick={function(){setShowExport(true);}} style={{background:N2,border:'1px solid '+N3,borderRadius:8,color:S2,fontSize:11,fontWeight:700,padding:'6px 10px',cursor:'pointer'}}><Icon name="export"/> データ出力</button>
         </div>
         {tab==='home'&&<ErrorBoundary screen="home"><HomeScreen profile={profile} meals={meals} weights={weights} setTab={setTab} setMealTab={setMealTab}/></ErrorBoundary>}
         {tab==='log'&&<ErrorBoundary screen="log"><LogScreen meals={meals} setMeals={setMeals} mealTab={mealTab} setMealTab={setMealTab}/></ErrorBoundary>}
