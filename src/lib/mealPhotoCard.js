@@ -167,7 +167,7 @@ function drawTitle(ctx, box, mealLabel) {
   ctx.shadowColor = '#24190e';
   ctx.shadowBlur = 7;
   sketchFrame(ctx, { x: 0, y: 0, w: box.w, h: box.h });
-  lettering(ctx, `${mealLabel || '食事'}のログ  ♡`, 16, 44, 39, box.w - 30);
+  lettering(ctx, `${mealLabel || '食事'}のログ`, 16, 44, 39, box.w - 30);
   ctx.beginPath();
   ctx.setLineDash([9, 7]);
   ctx.moveTo(16, 55);
@@ -267,7 +267,9 @@ export function drawMealPhotoCard(canvas, photo, foods, mealLabel) {
       y: area.y + area.h * food.annotation.targetY / 100,
     },
   }));
-  const titleOptions = [24, 396, 738].map(x => ({ x, y: 23, w: 310, h: 65 }));
+  const titleWidth = 244;
+  const titleOptions = [24, (width - titleWidth) / 2, width - titleWidth - 32]
+    .map(x => ({ x, y: 23, w: titleWidth, h: 65 }));
   const titleScore = box => textureScore(box)
     + dishes.reduce((sum, dish) => sum + overlap(box, dish.box) / 60, 0);
   const title = titleOptions.sort((a, b) => titleScore(a) - titleScore(b))[0];
