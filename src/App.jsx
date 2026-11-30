@@ -4,6 +4,7 @@ import { searchFoods, scaleFood } from "./data/foods/index.js";
 
 import { PhotoReview } from "./components/PhotoReview.jsx";
 import { analyzePhoto } from "./lib/api.js";
+import { ACTIVITIES, calculateSheetGoals, roundedSheetGoals } from "./lib/energyGoals.js";
 import "./photo-review.css";
 
 function suggestRecipes(answer){
@@ -412,7 +413,7 @@ function Onboarding(props){
   var initial=props.initial;
   var [step,setStep]=useState(initial?1:0);
   var [form,setForm]=useState(function(){
-    var base={name:'',age:'',gender:'male',height:'',weight:'',goal:'diet',targetWeight:'',targetCal:''};
+    var base={name:'',age:'',gender:'male',height:'',weight:'',goal:'diet',targetWeight:'',targetCal:'',activityLevel:'',monthlyLoss:'1'};
     if(!initial) return base;
     var f=Object.assign(base,initial);
     delete f.goals;
@@ -420,23 +421,23 @@ function Onboarding(props){
   });
   var [formErr,setFormErr]=useState('');
   function upd(k,v){setForm(function(f){var nf=Object.assign({},f);nf[k]=v;return nf;});}
-  var auto=calcGoals(form);
+  const estimate = step === 3 ? calculateSheetGoals(form) : null;
+  const goals = estimate?.goals ? roundedSheetGoals(estimate.goals) : null;
+  const kcal = value => Math.round(value).toLocaleString('ja-JP');
   function inRange(v,min,max){var n=parseFloat(v);return !isNaN(n)&&n>=min&&n<=max;}
   function nextFromBasics(){
     if(!form.name.trim()) return setFormErr('お名前を入力してください（コーチへの報告に使います）');
-    if(!inRange(form.age,10,100)) return setFormErr('年齢は10〜100の範囲で入力してください');
+    if(!Number.isInteger(Number(form.age)) || !inRange(form.age,18,100)) return setFormErr('自動計算の対象は18〜100歳です。年齢を整数で入力してください。');
     if(!inRange(form.height,100,230)) return setFormErr('身長は100〜230cmの範囲で入力してください');
     if(!inRange(form.weight,25,250)) return setFormErr('体重は25〜250kgの範囲で入力してください');
+    if(!ACTIVITIES.some(level=>level.id===form.activityLevel)) return setFormErr('活動量を選んでください。');
     setFormErr('');setStep(2);
   }
   function submit(){
     if(form.targetWeight!==''&&!inRange(form.targetWeight,25,250)) return setFormErr('目標体重は25〜250kgの範囲で入力してください');
-    if(form.targetCal!==''&&!inRange(form.targetCal,800,6000)) return setFormErr('目標カロリーは800〜6000kcalの範囲で入力してください');
+    if (!goals) return setFormErr(estimate?.error || '目標を計算できませんでした。');
     setFormErr('');
-    var g=calcGoals(form);
-    var goals={cal:form.targetCal?+form.targetCal:g.cal,p:g.p,f:g.f,c:g.c};
-    var pf=Object.assign({},form,{name:form.name.trim()});
-    pf.goals=goals;
+    var pf=Object.assign({},form,{name:form.name.trim(),goals});
     props.onDone(pf);
   }
   var errBox=formErr?<div style={{background:'#fee2e2',color:'#991b1b',padding:'8px 12px',borderRadius:8,fontSize:13,marginTop:10}}>{formErr}</div>:null;
@@ -469,6 +470,12 @@ function Onboarding(props){
               <div><label style={{color:S,fontSize:12,fontWeight:600,display:'block',marginBottom:5}}>身長(cm)</label><input style={inpS} type="number" value={form.height} onChange={function(e){upd('height',e.target.value);}}/></div>
               <div><label style={{color:S,fontSize:12,fontWeight:600,display:'block',marginBottom:5}}>体重(kg)</label><input style={inpS} type="number" value={form.weight} onChange={function(e){upd('weight',e.target.value);}}/></div>
             </div>
+            <label style={{color:S,fontSize:12,fontWeight:600,display:'block'}}>活動量
+              <select style={{...inpS,marginTop:5}} value={form.activityLevel} onChange={e=>upd('activityLevel',e.target.value)}>
+                <option value="">選択してください</option>
+                {ACTIVITIES.map(level=><option key={level.id} value={level.id}>{level.label}</option>)}
+              </select>
+            </label>
             {errBox}
             <div style={{display:'flex',gap:10,marginTop:4}}>
               <Btn onClick={function(){setFormErr('');if(initial)props.onCancel();else setStep(0);}} outline sm style={{flex:1}}>{initial?'キャンセル':'戻る'}</Btn>
@@ -498,17 +505,32 @@ function Onboarding(props){
       {step===3&&(
         <div style={{padding:'24px 20px'}}>
           <h2 style={{color:'#fff',fontSize:20,fontWeight:800,marginBottom:18}}>目標カロリー確認</h2>
+          {form.goal==='diet'&&<label style={{display:'block',marginBottom:12,color:S,fontSize:12,fontWeight:600}}>1か月の減量目標（kg）
+            <input style={{...inpS,marginTop:5}} type="number" min="0" step="0.1" value={form.monthlyLoss} onChange={e=>upd('monthlyLoss',e.target.value)}/>
+          </label>}
+          <label style={{display:'block',marginBottom:12,color:S,fontSize:12,fontWeight:600}}>目標体重（kg・任意）
+            <input style={{...inpS,marginTop:5}} type="number" value={form.targetWeight} onChange={e=>upd('targetWeight',e.target.value)}/>
+          </label>
+          <label style={{display:'block',marginBottom:12,color:S,fontSize:12,fontWeight:600}}>目標カロリーの手入力（任意）
+            <input style={{...inpS,marginTop:5}} type="number" min="1" max="6000" value={form.targetCal} onChange={e=>upd('targetCal',e.target.value)} placeholder="空欄なら自動計算"/>
+          </label>
           <Cd bg={N2} style={{marginBottom:18}}>
-            <div style={{color:S,fontSize:12,fontWeight:600,marginBottom:4}}>自動計算された目標</div>
-            <div style={{color:G,fontSize:30,fontWeight:900}}>{auto.cal}<span style={{fontSize:16,color:S,fontWeight:400}}> kcal/日</span></div>
-            <div style={{display:'grid',gridTemplateColumns:'repeat(3,1fr)',gap:8,marginTop:12,paddingTop:12,borderTop:'1px solid '+N3}}>
-              {[{l:'タンパク質',v:auto.p+'g',c:B},{l:'脂質',v:auto.f+'g',c:Y},{l:'炭水化物',v:auto.c+'g',c:G}].map(function(n){
-                return <div key={n.l} style={{textAlign:'center'}}><div style={{color:n.c,fontWeight:800,fontSize:16}}>{n.v}</div><div style={{color:S,fontSize:10}}>{n.l}</div></div>;
-              })}
-            </div>
+            {estimate?.maintenance!=null&&<div style={{color:S2,fontSize:12,lineHeight:1.8,marginBottom:8}}>
+              <div>推定基礎代謝 {kcal(estimate.resting)} kcal × 活動量 {estimate.factor}</div>
+              <div>維持の目安 {kcal(estimate.maintenance)} kcal/日</div>
+              {estimate.adjustment!==0&&!estimate.manual&&<div>{estimate.adjustment<0?'減量分':'筋肉をつけるための加算'} {estimate.adjustment<0?'−':'＋'}{kcal(Math.abs(estimate.adjustment))} kcal/日</div>}
+            </div>}
+            {goals?<><div style={{color:S,fontSize:12,fontWeight:600,marginBottom:4}}>{estimate.manual?'手入力の目標':'目標摂取カロリーの目安'}</div>
+              <div style={{color:G,fontSize:30,fontWeight:900}}>{kcal(goals.cal)}<span style={{fontSize:16,color:S,fontWeight:400}}> kcal/日</span></div>
+              <div style={{display:'grid',gridTemplateColumns:'repeat(3,1fr)',gap:8,marginTop:12,borderTop:'1px solid '+N3,paddingTop:12}}>
+                {[{l:'タンパク質',v:goals.p,c:B},{l:'脂質',v:goals.f,c:Y},{l:'炭水化物',v:goals.c,c:G}].map(n=><div key={n.l} style={{textAlign:'center'}}>
+                  <div style={{color:n.c,fontSize:19,fontWeight:800}}>{n.v} g</div>
+                  <div style={{color:S,fontSize:10}}>{n.l}</div>
+                </div>)}
+              </div>
+              <p style={{color:S,fontSize:11,lineHeight:1.6,marginBottom:0}}>食事管理シートに基づく推定です。体重の推移や体調を見て調整してください。</p>
+            </>:<p role="alert" style={{color:'#fca5a5',fontSize:13,margin:0}}>{estimate?.error}</p>}
           </Cd>
-          <div style={{marginBottom:12}}><label style={{color:S,fontSize:12,fontWeight:600,display:'block',marginBottom:5}}>目標体重(kg)</label><input style={inpS} type="number" value={form.targetWeight} onChange={function(e){upd('targetWeight',e.target.value);}}/></div>
-          <div style={{marginBottom:18}}><label style={{color:S,fontSize:12,fontWeight:600,display:'block',marginBottom:5}}>カロリー調整（空欄で自動計算）</label><input style={inpS} type="number" value={form.targetCal} onChange={function(e){upd('targetCal',e.target.value);}} placeholder={String(auto.cal)}/></div>
           {errBox}
           <div style={{display:'flex',gap:10,marginTop:10}}>
             <Btn onClick={function(){setFormErr('');setStep(2);}} outline sm style={{flex:1}}>戻る</Btn>
