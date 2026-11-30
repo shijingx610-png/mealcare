@@ -1,6 +1,10 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { RECIPES } from "./data/recipes";
 import { searchFoods, scaleFood } from "./data/foods/index.js";
+
+import { PhotoReview } from "./components/PhotoReview.jsx";
+import { analyzePhoto } from "./lib/api.js";
+import "./photo-review.css";
 
 function suggestRecipes(answer){
   var scored=RECIPES.map(function(r){
@@ -846,6 +850,9 @@ function LogScreen(props){
   var [imgAnalyzing,setImgAnalyzing]=useState(false);
   var [imgResults,setImgResults]=useState([]);
   var [imgError,setImgError]=useState('');
+  const [photoPreview, setPhotoPreview] = useState('');
+  const [photoNote, setPhotoNote] = useState('');
+  const photoRequest = useRef(0);
   var dm=meals[day]||{breakfast:[],lunch:[],dinner:[],snack:[]};
   var tabs=[{id:'breakfast',l:'朝食',i:'🌅'},{id:'lunch',l:'昼食',i:'🌞'},{id:'dinner',l:'夕食',i:'🌙'},{id:'snack',l:'間食',i:'🍪'}];
   var items=dm[mealTab]||[];
@@ -876,10 +883,15 @@ function LogScreen(props){
   function estimateByText(){
     var q=search.trim();
     if(!q) return;
+    const request = ++photoRequest.current;
     setImgAnalyzing(true);setImgResults([]);setImgError('');setImgConfirm(null);setImgAdded({});
     callFoodAI({text:q},function(parsed){
+      if (request !== photoRequest.current) return;
       setImgResults(parsed);setImgConfirm('pending');setImgAnalyzing(false);
-    },function(msg){setImgError(msg);setImgAnalyzing(false);});
+    },function(msg){
+      if (request !== photoRequest.current) return;
+      setImgError(msg);setImgAnalyzing(false);
+    });
   }
   function setResultGrams(i,v){
     setImgResults(function(list){
@@ -915,6 +927,10 @@ function LogScreen(props){
     closeAdd();
   }
   function closeAdd(){
+    photoRequest.current++;
+    setPhotoPreview('');
+    setPhotoNote('');
+    setImgAnalyzing(false);
     setShowAdd(false);setSearch('');setPicked(null);setImgResults([]);setImgConfirm(null);setImgError('');
   }
   function changeQty(u,delta){
@@ -953,7 +969,14 @@ function LogScreen(props){
   var [imgConfirm,setImgConfirm]=useState(null);
   var [imgAdded,setImgAdded]=useState({});
 
-  function handleFileChange(e){
+  function addPhotoFoods(foods) {
+    const entries = foods.map(food => ({ ...food, id: 'ai' + mkId(), uid: mkId() }));
+    entries.forEach(rememberFood);
+    updateMeal(mealTab, list => list.concat(entries));
+    closeAdd();
+  }
+
+  async function handleFileChange(e){
     if(!e.target.files||!e.target.files[0]) return;
     var file=e.target.files[0];
     e.target.value='';// 同じ写真を選び直しても onChange が発火するように
@@ -962,20 +985,26 @@ function LogScreen(props){
     setImgError('');
     setImgConfirm(null);
     setImgAdded({});
-    prepareImage(file).then(function(img){
-      callFoodAI({base64:img.base64,mediaType:img.mediaType,hint:hint.trim()},function(parsed){
-        setImgResults(parsed);
-        setImgConfirm('pending');
-        setImgAnalyzing(false);
-      },function(msg){
-        setImgError(msg);
-        setImgAnalyzing(false);
-      });
-    }).catch(function(){
-      setImgError('この画像は読み込めませんでした。JPEG / PNG の写真でお試しください。');
-      setImgAnalyzing(false);
-    });
+    const request = ++photoRequest.current;
+    setPhotoPreview('');
+    setPhotoNote('');
+    try {
+      const img = await prepareImage(file);
+      if (request !== photoRequest.current) return;
+      const result = await analyzePhoto({ ...img, hint: hint.trim(), mealLabel: curTab.l });
+      if (request !== photoRequest.current) return;
+      setPhotoPreview(`data:${img.mediaType};base64,${img.base64}`);
+      setPhotoNote(result.note);
+      setImgResults(result.items);
+    } catch (error) {
+      if (request === photoRequest.current) setImgError(error.message === 'decode failed'
+        ? '写真を読み込めませんでした。JPEGかPNGでお試しください。'
+        : error.message);
+    } finally {
+      if (request === photoRequest.current) setImgAnalyzing(false);
+    }
   }
+
   var curTab=tabs.find(function(t){return t.id===mealTab;})||tabs[0];
   return (
     <div style={{padding:'12px 16px 90px',overflowX:'hidden'}}>
@@ -1027,7 +1056,12 @@ function LogScreen(props){
             </div>
             <div style={{display:'flex',gap:6,marginBottom:14,flexWrap:'wrap'}}>
               {[{id:'photo',l:'📸 写真AI'},{id:'search',l:'🔍 検索'},{id:'manual',l:'✏️ 手入力'},{id:'recipe',l:'🍳 レシピ提案'}].map(function(mv){
-                return <button key={mv.id} onClick={function(){setMode(mv.id);}} style={{flex:1,background:mode===mv.id?G:N3,color:mode===mv.id?'#000':'#fff',border:'none',borderRadius:10,padding:'8px',cursor:'pointer',fontWeight:700,fontSize:11}}>{mv.l}</button>;
+                return <button key={mv.id} onClick={function(){
+                  if(mv.id===mode)return;
+                  photoRequest.current++;
+                  setMode(mv.id);setPhotoPreview('');setPhotoNote('');setImgResults([]);
+                  setImgConfirm(null);setImgError('');setImgAnalyzing(false);
+                }} style={{flex:1,background:mode===mv.id?G:N3,color:mode===mv.id?'#000':'#fff',border:'none',borderRadius:10,padding:'8px',cursor:'pointer',fontWeight:700,fontSize:11}}>{mv.l}</button>;
               })}
             </div>
             {(imgAnalyzing||imgError||imgResults.length>0)&&(
@@ -1040,6 +1074,13 @@ function LogScreen(props){
                   </div>
                 )}
                 {imgError&&<div style={{background:R+'22',border:'1px solid '+R+'44',borderRadius:10,padding:12,color:R,fontSize:13,textAlign:'center',marginBottom:10}}>{imgError}</div>}
+                {mode==='photo'&&photoPreview&&imgResults.length>0&&(
+                  <>
+                  <button className="photo-card-download" onClick={()=>{setPhotoPreview('');setPhotoNote('');setImgResults([]);}}>別の写真を解析</button>
+                  <PhotoReview items={imgResults} onChange={setImgResults} onAdd={addPhotoFoods}
+                    note={photoNote} preview={photoPreview} mealLabel={curTab.l}/>
+                  </>
+                )}
                 {imgResults.length>0&&imgConfirm==='pending'&&(
                   <div>
                     <div style={{background:B+'18',border:'1px solid '+B+'44',borderRadius:12,padding:14,marginBottom:12,textAlign:'left'}}>
@@ -1098,10 +1139,10 @@ function LogScreen(props){
                 <input id="mc-file-input" type="file" accept="image/*" style={{display:'none'}} onChange={handleFileChange}/>
                 <div style={{background:N,borderRadius:12,border:'2px dashed '+N3,padding:20,textAlign:'center',marginBottom:12}}>
                   <div style={{fontSize:40,marginBottom:8}}>📸</div>
-                  <div style={{color:S2,fontSize:13,marginBottom:12}}>食事の写真をアップロードすると<br/>AIが食品とカロリーを推定します</div>
+                  <div style={{color:S2,fontSize:13,marginBottom:12}}>食事の写真をアップロードすると<br/>AIが料理と栄養を推定し、食事ログ画像を作ります</div>
                   <input value={hint} onChange={function(e){setHint(e.target.value);}} placeholder="補足（任意）例：ご飯は大盛り、ドレッシングあり" style={Object.assign({},inpS,{marginBottom:12})}/>
                   <button onClick={function(){document.getElementById('mc-file-input').click();}} style={{background:G,border:'none',borderRadius:10,color:'#000',padding:'10px 20px',cursor:'pointer',fontWeight:700,fontSize:13}}>📷 写真を選択 / 撮影</button>
-                  <div style={{color:S,fontSize:11,marginTop:12,lineHeight:1.6,textAlign:'left'}}>精度を上げるコツ：真上から料理全体を撮る／お皿や箸を一緒に写す／量や味付けは補足に書く</div>
+                  <div style={{color:S,fontSize:11,marginTop:12,lineHeight:1.6,textAlign:'left'}}>選んだ写真と補足をOpenAIに送信します。写真からの栄養推定は目安です。</div>
                 </div>
               </div>
             )}
