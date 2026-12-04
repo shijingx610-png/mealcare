@@ -1,7 +1,10 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useMemo, useRef } from "react";
 import { RECIPES } from "./data/recipes";
 import { searchFoods, scaleFood } from "./data/foods/index.js";
 
+import { GroupPanel } from "./components/GroupPanel.jsx";
+import { groupRequest, groupDraft, storeGroupDraft, currentInvite } from "./lib/groups.js";
+import { useGroupSync } from "./lib/useGroupSync.js";
 import { Icon, IconTile } from "./components/Icon.jsx";
 import { PhotoReview } from "./components/PhotoReview.jsx";
 import { analyzePhoto } from "./lib/api.js";
@@ -609,8 +612,8 @@ function getTodayRecommendation(profile,meals){
 // ── HomeScreen ──
 function HomeScreen(props){
   var profile=props.profile,meals=props.meals,weights=props.weights,setTab=props.setTab,setMealTab=props.setMealTab;
-  var [water,setWater]=useState(function(){return loadJSON('mc2_water',{})[todayStr()]||0;});
   var today=todayStr();
+  var water=props.water[today]||0;
   var dm=meals[today]||{breakfast:[],lunch:[],dinner:[],snack:[]};
   var m=getDayMacros(dm);
   var goals=calcGoals(profile);
@@ -618,7 +621,7 @@ function HomeScreen(props){
   var streak=calcStreak(meals);
   var lw=weights.length>0?weights[weights.length-1]:null;
   var bmi=lw&&profile?Math.round(lw.weight/Math.pow(parseFloat(profile.height)/100,2)*10)/10:null;
-  function saveWater(nw){setWater(nw);var d=loadJSON('mc2_water',{});d[today]=nw;saveJSON('mc2_water',d);}
+  function saveWater(nw){props.setWater(days=>({...days,[today]:nw}));}
   function addWater(){saveWater(water+200);}
   function removeWater(){saveWater(Math.max(0,water-200));}
   var hour=new Date().getHours();
@@ -885,12 +888,13 @@ function LogScreen(props){
   var [picked,setPicked]=useState(null);
   var [pickGrams,setPickGrams]=useState('');
   var [hint,setHint]=useState('');
-  var [recent,setRecent]=useState(function(){return loadJSON('mc2_recent_foods',[]);});
+  const recentKey = props.memberId ? 'mc2_recent_foods:'+props.memberId : 'mc2_recent_foods';
+  var [recent,setRecent]=useState(function(){return loadJSON(recentKey,[]);});
   function rememberFood(food){
     var entry={n:food.n,s:food.s,g:food.g,cal:food.cal,p:food.p,f:food.f,c:food.c};
     setRecent(function(r){
       var nr=[entry].concat(r.filter(function(x){return !(x.n===entry.n&&x.s===entry.s);})).slice(0,20);
-      saveJSON('mc2_recent_foods',nr);
+      saveJSON(recentKey,nr);
       return nr;
     });
   }
@@ -1405,14 +1409,16 @@ var CONSULT_TEMPLATES=[
 function CoachScreen(props){
   var meals=props.meals,weights=props.weights,profile=props.profile;
   var [sub,setSub]=useState('report');
-  var [missions,setMissions]=useState(function(){return loadJSON('mc2_missions',DEFAULT_MISSIONS);});
-  var [draft,setDraft]=useState(function(){return loadJSON('mc2_consult_draft','');});
+  const scope = props.memberId ? ':'+props.memberId : '';
+  const missionsKey = 'mc2_missions'+scope, consultationKey = 'mc2_consult_draft'+scope;
+  var [missions,setMissions]=useState(function(){return loadJSON(missionsKey,DEFAULT_MISSIONS);});
+  var [draft,setDraft]=useState(function(){return loadJSON(consultationKey,'');});
   var [attachReport,setAttachReport]=useState(true);
   var [newMissionText,setNewMissionText]=useState('');
   var [newPriority,setNewPriority]=useState('mid');
   var [autoMsg,setAutoMsg]=useState('');
-  useEffect(function(){saveJSON('mc2_missions',missions);},[missions]);
-  useEffect(function(){saveJSON('mc2_consult_draft',draft);},[draft]);
+  useEffect(function(){saveJSON(missionsKey,missions);},[missions,missionsKey]);
+  useEffect(function(){saveJSON(consultationKey,draft);},[draft,consultationKey]);
   var week=summarizeWeek(profile,meals,weights);
   var goals=week.goals,avgCal=week.avgCal,avgP=week.avgP,avgF=week.avgF,recorded=week.recorded,wChange=week.wChange,avgScore=week.avgScore;
   var weeklyText=buildWeeklyReport(profile,meals,weights,missions);
@@ -1656,34 +1662,135 @@ function ExportScreen(props){
 }
 
 // ── Main App ──
-export default function App(){
-  // 旧キー（mc_*）からの移行は state を読む前に済ませる
-  useState(migrateLocalStorage);
-  var [profile,setProfile]=useState(function(){return loadJSON('mc2_profile',null);});
-  var [meals,setMeals]=useState(function(){var m=loadJSON('mc2_meals',{});return m&&typeof m==='object'?m:{};});
-  var [weights,setWeights]=useState(function(){var w=loadJSON('mc2_weights',[]);return Array.isArray(w)?w:[];});
-  var [tab,setTab]=useState('home');
-  var [mealTab,setMealTab]=useState('breakfast');
-  var [showExport,setShowExport]=useState(false);
-  var [editingProfile,setEditingProfile]=useState(false);
-  useEffect(function(){if(profile)saveJSON('mc2_profile',profile);},[profile]);
-  useEffect(function(){saveJSON('mc2_meals',meals);},[meals]);
-  useEffect(function(){saveJSON('mc2_weights',weights);},[weights]);
-  if(!profile) return <Onboarding onDone={function(pf){setProfile(pf);setTab('home');}}/>;
-  if(editingProfile) return <Onboarding initial={profile} onCancel={function(){setEditingProfile(false);}} onDone={function(pf){setProfile(pf);setEditingProfile(false);}}/>;
+function localRecordData() {
+  migrateLocalStorage();
+  const meals = loadJSON('mc2_meals', {});
+  const weights = loadJSON('mc2_weights', []);
+  const water = loadJSON('mc2_water', {});
+  return {
+    profile:loadJSON('mc2_profile',null),
+    meals:meals && typeof meals==='object' && !Array.isArray(meals) ? meals : {},
+    weights:Array.isArray(weights) ? weights : [],
+    water:water && typeof water==='object' && !Array.isArray(water) ? water : {},
+  };
+}
+
+export default function App() {
+  const [session,setSession] = useState({ loading:true,account:null,enabled:false });
+  const [invite,setInvite] = useState(currentInvite);
+  const [groupOpen,setGroupOpen] = useState(()=>Boolean(invite));
+  const [generation,setGeneration] = useState(0);
+  const [error,setError] = useState('');
+
+  useEffect(() => {
+    let cancelled = false;
+    groupRequest('session').then(result=>{
+      if (!cancelled) setSession({ ...result,loading:false });
+    }).catch(()=>{
+      if (!cancelled) setSession({ loading:false,enabled:false,account:null });
+    });
+    return () => { cancelled=true; };
+  }, []);
+
+  useEffect(() => {
+    function fromLink() {
+      const code = currentInvite();
+      if (!code) return;
+      setInvite(code);
+      setGroupOpen(true);
+    }
+    window.addEventListener('hashchange',fromLink);
+    return () => window.removeEventListener('hashchange',fromLink);
+  }, []);
+
+  function signedIn(account) {
+    if (invite) {
+      const url = new URL(window.location.href);
+      url.hash = '';
+      window.history.replaceState(null,'',url);
+      setInvite('');
+    }
+    setSession({ enabled:true,loading:false,account });
+    setGroupOpen(false);
+  }
+  function signOut() {
+    if (session.account?.role==='member') storeGroupDraft(session.account.id,null);
+    setSession({ enabled:session.enabled,loading:false,account:null });
+    setGroupOpen(false);
+  }
+  function shareAlias(alias) {
+    setSession(current=>({...current,account:{...current.account,alias}}));
+  }
+  async function reloadRecords() {
+    if (!window.confirm('現在の未同期の変更を破棄し、サーバーの最新記録に戻しますか？')) return;
+    try {
+      const next=await groupRequest('session');
+      if (next.account?.id!==session.account?.id) throw new Error('ログインが切れています。');
+      storeGroupDraft(next.account.id,null);
+      setError('');
+      setSession({...next,loading:false});
+      setGeneration(value=>value+1);
+    } catch (failure) { setError(failure.message); }
+  }
+
+  if (session.loading) return <p role="status" style={{padding:24}}>MealCareを開いています…</p>;
+  if (session.account?.role==='coach') return <GroupPanel key={session.account.id} account={session.account} onSignOut={signOut}/>;
+  return <MemberApp key={(session.account?.id || 'local')+':'+generation} member={session.account} groupOpen={groupOpen}
+    enabled={session.enabled} invite={invite} onOpen={()=>setGroupOpen(true)} onClose={()=>setGroupOpen(false)}
+    onSignedIn={signedIn} onSignOut={signOut} onAccountChange={shareAlias} onReload={reloadRecords} error={error}/>;
+}
+
+function MemberApp({member,groupOpen,enabled,invite,onOpen,onClose,onSignedIn,onSignOut,onAccountChange,onReload,error}){
+  const [initial] = useState(() => {
+    if (!member) return { data:localRecordData(),version:0 };
+    return groupDraft(member.id) || { data:member.data,version:member.version };
+  });
+  const [profile,setProfile] = useState(initial.data.profile);
+  const [meals,setMeals] = useState(initial.data.meals);
+  const [weights,setWeights] = useState(initial.data.weights);
+  const [water,setWater] = useState(initial.data.water);
+  const [tab,setTab] = useState('home');
+  const [mealTab,setMealTab] = useState('breakfast');
+  const [showExport,setShowExport] = useState(false);
+  const [editingProfile,setEditingProfile] = useState(false);
+  const records = useMemo(()=>({profile,meals,weights,water}),[profile,meals,weights,water]);
+  const sync = useGroupSync(member,records,initial.version);
+  useEffect(()=>{
+    if (member) return;
+    if (profile) saveJSON('mc2_profile',profile);
+    saveJSON('mc2_meals',meals);
+    saveJSON('mc2_weights',weights);
+    saveJSON('mc2_water',water);
+  },[member,profile,meals,weights,water]);
+  const group = groupOpen && <GroupPanel account={member} localRecords={records} records={records}
+    {...{enabled,invite,sync,onClose,onSignedIn,onSignOut,onAccountChange,onReload}}/>;
+  const groupButton = <button className="group-entry" type="button" onClick={onOpen}>
+    <Icon name="coach"/> {member ? 'コミュニティ' : 'グループ'}
+  </button>;
+  if(!profile || editingProfile) return <>
+    {group}
+    {!editingProfile&&<div style={{maxWidth:480,margin:'0 auto',padding:'8px 16px 0',textAlign:'right'}}>{groupButton}</div>}
+    <Onboarding initial={editingProfile ? profile : undefined} onCancel={()=>setEditingProfile(false)}
+      onDone={value=>{setProfile(value);setEditingProfile(false);setTab('home');}}/>
+  </>;
   return (
     <div style={{background:N,minHeight:'100vh',maxWidth:480,margin:'0 auto',fontFamily:'-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif',color:'#fff',overflowX:'hidden',width:'100%',boxSizing:'border-box'}}>
-      {showExport&&<ExportScreen meals={meals} weights={weights} profile={profile} onClose={function(){setShowExport(false);}}/>}
+      {showExport&&<ExportScreen meals={meals} weights={weights} profile={profile} onClose={()=>setShowExport(false)}/>}
+      {group}
       <div style={{paddingTop:8}}>
-        <div style={{display:'flex',justifyContent:'flex-end',gap:6,padding:'6px 16px 4px'}}>
-          <button onClick={function(){setEditingProfile(true);}} style={{background:N2,border:'1px solid '+N3,borderRadius:8,color:S2,fontSize:11,fontWeight:700,padding:'6px 10px',cursor:'pointer'}}><Icon name="profile"/> プロフィール・目標</button>
-          <button onClick={function(){setShowExport(true);}} style={{background:N2,border:'1px solid '+N3,borderRadius:8,color:S2,fontSize:11,fontWeight:700,padding:'6px 10px',cursor:'pointer'}}><Icon name="export"/> データ出力</button>
+        <div style={{display:'flex',justifyContent:'flex-end',flexWrap:'wrap',gap:6,padding:'6px 16px 4px'}}>
+          {groupButton}
+          <button type="button" className="group-entry" onClick={()=>setEditingProfile(true)}><Icon name="profile"/> プロフィール・目標</button>
+          <button type="button" className="group-entry" onClick={()=>setShowExport(true)}><Icon name="export"/> データ出力</button>
         </div>
-        {tab==='home'&&<ErrorBoundary screen="home"><HomeScreen profile={profile} meals={meals} weights={weights} setTab={setTab} setMealTab={setMealTab}/></ErrorBoundary>}
-        {tab==='log'&&<ErrorBoundary screen="log"><LogScreen meals={meals} setMeals={setMeals} mealTab={mealTab} setMealTab={setMealTab}/></ErrorBoundary>}
-        {tab==='nutrition'&&<ErrorBoundary screen="nutrition"><NutritionScreen meals={meals} profile={profile}/></ErrorBoundary>}
-        {tab==='weight'&&<ErrorBoundary screen="weight"><WeightScreen weights={weights} setWeights={setWeights} profile={profile}/></ErrorBoundary>}
-        {tab==='coach'&&<ErrorBoundary screen="coach"><CoachScreen meals={meals} weights={weights} profile={profile}/></ErrorBoundary>}
+        {member&&<div className="group-status" data-error={Boolean(sync.error || error)} role={sync.error || error?'alert':'status'}>
+          {error || (sync.error ? '同期できていません。コミュニティから確認できます。' : sync.dirty?'コーチへ同期中…':'コーチと同期済み')}
+        </div>}
+        {tab==='home'&&<ErrorBoundary screen="home"><HomeScreen {...{profile,meals,weights,water,setWater,setTab,setMealTab}}/></ErrorBoundary>}
+        {tab==='log'&&<ErrorBoundary screen="log"><LogScreen {...{meals,setMeals,mealTab,setMealTab}} memberId={member?.id}/></ErrorBoundary>}
+        {tab==='nutrition'&&<ErrorBoundary screen="nutrition"><NutritionScreen {...{meals,profile}}/></ErrorBoundary>}
+        {tab==='weight'&&<ErrorBoundary screen="weight"><WeightScreen {...{weights,setWeights,profile}}/></ErrorBoundary>}
+        {tab==='coach'&&<ErrorBoundary screen="coach"><CoachScreen {...{meals,weights,profile}} memberId={member?.id}/></ErrorBoundary>}
       </div>
       <BottomNav tab={tab} onChange={setTab}/>
     </div>
