@@ -1,0 +1,611 @@
+{
+  "id": "2026-11-30",
+  "createdAt": "2026-11-30T01:30:23.652Z",
+  "dateLabel": "11月30日（月）",
+  "durationMin": 10,
+  "estimatedMinutes": 10.5,
+  "generator": "template",
+  "title": "11月30日（月） 「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。11月30日（月）のテックニュースをお届けします。今日の見出しは5本です。1つ目、「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで。2つ目、プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方。3つ目、AIチャット経由のサイト訪問、1位は「ChatGPT」ではなかった 日本と世界で調査。4つ目、MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表。5つ目、老舗レンタルサーバ「ロリポップ！」に不正アクセス 平文保存のパスワード約12万件など流出。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで",
+      "body": "1本目。はてなブックマーク テクノロジーから、「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで。日本経済新聞社は11月27日、マーケティングに利用しているプレイドのCXサービス「KARTE」（カルテ）が不正アクセスを受けた問題で、日経の会員制サービス「日経ID」利用者の個人情報539万9986件が外部に漏えいしたことを確認したと発表した。 対象は、日経電子版の有料会員と無料会員に加え、新聞宅配や専門メディアの購...このニュースはITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。国内の動きは、実際に面接で話題に出しやすいという実用的な利点があります。",
+      "refs": [
+        {
+          "title": "「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで",
+          "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-11-29T23:35:58.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+      "body": "2本目。ITmedia AI+から、プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方。2025年末を境にコーディングエージェントの実用性は大きく高まり、コードのほとんどをAIで生成する企業が増えた。若手エンジニアの採用を減らす企業もあり、エンジニアの仕事がなくなるのではと不安を覚える人もいるだろう。だが、アメリカのソフトウェア開発の求人数はClaude Codeの公開時点と比べて15％増加しているという。AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+          "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-11-29T22:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "AIチャット経由のサイト訪問、1位は「ChatGPT」ではなかった 日本と世界で調査",
+      "body": "3本目。CNET Japanから、AIチャット経由のサイト訪問、1位は「ChatGPT」ではなかった 日本と世界で調査。ウェブ解析会社Statcounterの国内集計によると、2026年10月に日本でAIチャットから外部サイトへのアクセスを最も多く生んだのは、Googleの「Gemini」だった。Gemini経由が45.62％を占め、2位のOpenAIの「ChatGPT」（34.94％）を上回った。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "AIチャット経由のサイト訪問、1位は「ChatGPT」ではなかった 日本と世界で調査",
+          "url": "https://japan.cnet.com/article/35255561/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-11-29T21:10:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+      "body": "4本目。Publickeyから、MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表。Linux Foundation傘下でMCP（Model Context Protocol）の仕様策定を行っている「Agentic AI Foundation（AAIF）」は、今後のMCP仕様のアップデートを3月と9月の半年ごとに行うことを...このニュースははてなブックマーク テクノロジーでも同時に取り上げられています。それだけ注目度が高い話題です。プロダクトの変化は、ユーザーの不満がどこにあったかを教えてくれます。",
+      "refs": [
+        {
+          "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+          "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+          "sourceName": "Publickey",
+          "publishedAt": "2026-11-29T15:08:08.000Z",
+          "alsoReportedBy": [
+            "はてなブックマーク テクノロジー"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "老舗レンタルサーバ「ロリポップ！」に不正アクセス 平文保存のパスワード約12万件など流出",
+      "body": "5本目。ITmedia NEWSから、老舗レンタルサーバ「ロリポップ！」に不正アクセス 平文保存のパスワード約12万件など流出。同社のデータ分析基盤を経由し、データが外部に持ち出されたという。セキュリティの話題は、企業がSaaSを選ぶときの判断基準に直結します。大手の動きは、業界全体のルールが変わる合図になることがあります。",
+      "refs": [
+        {
+          "title": "老舗レンタルサーバ「ロリポップ！」に不正アクセス 平文保存のパスワード約12万件など流出",
+          "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003538/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-11-29T22:47:37.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。AIエージェント、読み方はエーアイエージェント。質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。次に、シード、シリーズA・B・C、読み方はシード、シリーズエー。スタートアップの資金調達の段階です。シードは製品を作り始める頃、シリーズAはPMFが見え始めた頃、BやCは営業や採用で一気に広げる段階を指します。段階ごとに社内の整い具合が全く違います。「整っていない環境を面白がれるか」は自己分析の材料になります。次に、バーンレート、ランウェイ、読み方はバーンレート、ランウェイ。バーンレートは月にいくら現金が減るか、ランウェイはその調子であと何か月もつかです。ランウェイ12か月を切ると、次の資金調達が現実的な課題になります。転職先を選ぶときに、直近の調達時期を見てランウェイを逆算する、という視点は持っておいて損がありません。最後に、ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。志望動機は「業界が伸びているから」だけだと弱くなります。どのニュースを見て何を面白いと思ったのか、具体的な一本があると説得力が変わります。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。はてなブックマーク テクノロジーから、スペースX、稼ぎの実態は「設備貸し」 衛星通信でAI投資の資金捻出 - 日本経済新聞。米スペースXが宇宙から人工知能（AI）の会社に変貌している。ITmedia AI+から、参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み。ITmedia AI+から、「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く。はてなブックマーク テクノロジーから、OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある。CNET Japanから、学生が最もよく使う生成AI、「ChatGPT一強」続く GeminiやClaudeの利用率は？TechCrunchから、Whatever you do with AI, don’t use it to secretly record your dates。TechCrunchから、India’s Astrobase raises $75M to build SpaceX-style reusable rockets。Hacker News フロントページから、Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit。TechCrunchから、Rocket, an Indian rival to Lovable and Replit, is shutting down。SaaStrから、Jason’s Takes on This Week’s 20VC: Agents Are the New Buyer, 2021 Marks Are Worth 2x, and Seed Startups Can’t Pay $600K Engineers。Hacker News フロントページから、Claude and I found a dwarf planet candidate。Hacker News フロントページから、Anthropic has made a major breakthrough in theoretical cryptanalysis。以上です。",
+      "refs": [
+        {
+          "title": "スペースX、稼ぎの実態は「設備貸し」 衛星通信でAI投資の資金捻出 - 日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOGN151DK0V11C26A1000000/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-11-29T21:34:12.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-11-29T21:30:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-11-30T00:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
+          "url": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-11-29T21:56:53.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "学生が最もよく使う生成AI、「ChatGPT一強」続く GeminiやClaudeの利用率は？",
+          "url": "https://japan.cnet.com/article/35255560/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-11-29T21:20:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-11-29T21:29:31.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-11-30T00:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+          "url": "https://github.com/oxydizer/rediwm",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-11-29T23:12:16.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-11-29T15:36:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Jason’s Takes on This Week’s 20VC: Agents Are the New Buyer, 2021 Marks Are Worth 2x, and Seed Startups Can’t Pay $600K Engineers",
+          "url": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-agents-are-the-new-buyer-2021-marks-are-worth-2x-and-seed-startups-cant-pay-600k-engineers/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-11-29T15:00:37.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Claude and I found a dwarf planet candidate",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-11-29T23:39:37.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-11-29T19:54:02.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで",
+        "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-11-29T23:35:58.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+        "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-11-29T22:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "AIチャット経由のサイト訪問、1位は「ChatGPT」ではなかった 日本と世界で調査",
+        "url": "https://japan.cnet.com/article/35255561/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-11-29T21:10:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+        "url": "https://www.publickey1.jp/blog/26/mcp39.html",
+        "sourceName": "Publickey",
+        "publishedAt": "2026-11-29T15:08:08.000Z",
+        "alsoReportedBy": [
+          "はてなブックマーク テクノロジー"
+        ]
+      },
+      {
+        "title": "老舗レンタルサーバ「ロリポップ！」に不正アクセス 平文保存のパスワード約12万件など流出",
+        "url": "https://www.itmedia.co.jp/news/article/2611/30/2000003538/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-11-29T22:47:37.000Z",
+        "alsoReportedBy": []
+      }
+    ],
+    "roundup": [
+      {
+        "title": "スペースX、稼ぎの実態は「設備貸し」 衛星通信でAI投資の資金捻出 - 日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOGN151DK0V11C26A1000000/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-11-29T21:34:12.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+        "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-11-29T21:30:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "「Fit to Standardの限界」とは何か？ AI時代におけるERPの役割を矢野経済研究所に聞く",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/2611/25/news008.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある",
+        "url": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-11-29T21:56:53.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "学生が最もよく使う生成AI、「ChatGPT一強」続く GeminiやClaudeの利用率は？",
+        "url": "https://japan.cnet.com/article/35255560/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-11-29T21:20:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-11-29T21:29:31.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+        "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+        "url": "https://github.com/oxydizer/rediwm",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-11-29T23:12:16.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+        "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-11-29T15:36:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Jason’s Takes on This Week’s 20VC: Agents Are the New Buyer, 2021 Marks Are Worth 2x, and Seed Startups Can’t Pay $600K Engineers",
+        "url": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-agents-are-the-new-buyer-2021-marks-are-worth-2x-and-seed-startups-cant-pay-600k-engineers/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-11-29T15:00:37.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Claude and I found a dwarf planet candidate",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-11-29T23:39:37.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-11-29T19:54:02.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "ai-agent",
+      "term": "AIエージェント",
+      "reading": "エーアイエージェント",
+      "category": "AI",
+      "level": 2,
+      "definition": "質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。",
+      "interview": "2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。"
+    },
+    {
+      "id": "series",
+      "term": "シード / シリーズA・B・C",
+      "reading": "シード、シリーズエー",
+      "category": "スタートアップ",
+      "level": 1,
+      "definition": "スタートアップの資金調達の段階です。シードは製品を作り始める頃、シリーズAはPMFが見え始めた頃、BやCは営業や採用で一気に広げる段階を指します。",
+      "interview": "段階ごとに社内の整い具合が全く違います。「整っていない環境を面白がれるか」は自己分析の材料になります。"
+    },
+    {
+      "id": "burn-runway",
+      "term": "バーンレート / ランウェイ",
+      "reading": "バーンレート、ランウェイ",
+      "category": "スタートアップ",
+      "level": 2,
+      "definition": "バーンレートは月にいくら現金が減るか、ランウェイはその調子であと何か月もつかです。ランウェイ12か月を切ると、次の資金調達が現実的な課題になります。",
+      "interview": "転職先を選ぶときに、直近の調達時期を見てランウェイを逆算する、という視点は持っておいて損がありません。"
+    },
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 500
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 158
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 690
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 725
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 564
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 389
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 2114
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 707
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 631
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 453
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 833
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 717
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 10,
+    "fetched": 205,
+    "unique": 198,
+    "eligible": 67
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": [
+    {
+      "segmentId": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "startSec": 0,
+      "endSec": 53.08
+    },
+    {
+      "segmentId": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "「日経ID」ユーザー情報539万件流出 「KARTE」への不正アクセスで",
+      "startSec": 53.08,
+      "endSec": 110.39
+    },
+    {
+      "segmentId": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "プログラミングの楽しみは失われた？ Claude Codeで変わるエンジニアの役割と生き残り方",
+      "startSec": 110.39,
+      "endSec": 153.5
+    },
+    {
+      "segmentId": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "AIチャット経由のサイト訪問、1位は「ChatGPT」ではなかった 日本と世界で調査",
+      "startSec": 153.5,
+      "endSec": 198.53
+    },
+    {
+      "segmentId": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+      "startSec": 198.53,
+      "endSec": 238.26
+    },
+    {
+      "segmentId": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "老舗レンタルサーバ「ロリポップ！」に不正アクセス 平文保存のパスワード約12万件など流出",
+      "startSec": 238.26,
+      "endSec": 264.59
+    },
+    {
+      "segmentId": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "startSec": 264.59,
+      "endSec": 384.26
+    },
+    {
+      "segmentId": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "startSec": 384.26,
+      "endSec": 397.54
+    },
+    {
+      "segmentId": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "startSec": 397.54,
+      "endSec": 530.98
+    },
+    {
+      "segmentId": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "startSec": 530.98,
+      "endSec": 541.45
+    }
+  ],
+  "audio": {
+    "file": "audio.wav",
+    "contentType": "audio/wav",
+    "bytes": 25989676,
+    "durationSec": 541.45
+  }
+}

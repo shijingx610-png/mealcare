@@ -1,0 +1,602 @@
+{
+  "id": "2026-12-05",
+  "createdAt": "2026-12-05T01:58:17.980Z",
+  "dateLabel": "12月5日（土）",
+  "durationMin": 10,
+  "estimatedMinutes": 9.7,
+  "generator": "template",
+  "title": "12月5日（土） ClaudeがApple Watchでの音声対話に対応 全プランで利用可 ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月5日（土）のテックニュースをお届けします。今日の見出しは5本です。1つ目、ClaudeがApple Watchでの音声対話に対応 全プランで利用可。2つ目、数学専攻の大学院生ら「進路変更を検討」8割、AI発展で MIT調べ - 日本経済新聞。3つ目、YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも。4つ目、Chrome、HTTPSの安全基準を厳格化 一部サイトで全画面警告へ。5つ目、OpenAI’s annualized revenue reportedly hovers at $50B。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "body": "1本目。ITmedia AI+から、ClaudeがApple Watchでの音声対話に対応 全プランで利用可。AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-04T22:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で MIT調べ - 日本経済新聞",
+      "body": "2本目。はてなブックマーク テクノロジーから、数学専攻の大学院生ら「進路変更を検討」8割、AI発展で MIT調べ - 日本経済新聞。米マサチューセッツ工科大学の研究グループは世界約60機関で数学を研究する大学院生やポストドクター（博士研究員）を対象に実施したアンケート結果をまとめた。回答した約270人の約8割が人工知能（AI）の登場によって、進路を変えたり変更を検討したりしていると回答した。同大数学科博士課程に在籍するアナ・ブランデ...AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で MIT調べ - 日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-04T23:26:59.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+      "body": "3本目。ITmedia NEWSから、YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも。Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。新機能のニュースは、競合がどこを脅威だと思っているかの裏返しでもあります。",
+      "refs": [
+        {
+          "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+          "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-05T00:29:59.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "Chrome、HTTPSの安全基準を厳格化 一部サイトで全画面警告へ",
+      "body": "4本目。CNET Japanから、Chrome、HTTPSの安全基準を厳格化 一部サイトで全画面警告へ。Googleは12月3日（現地時間）、2027年3月15日から、ウェブブラウザー「Chrome」で一部のHTTPSサイトを開いた利用者に全画面の警告を表示する方針を発表した。対象は、サイトの身元を保証する認証局のうち、少なくとも1つが「ECDSA P-256」という種類の鍵を使っているサイトだ。プロダクトの変化は、ユーザーの不満がどこにあったかを教えてくれます。",
+      "refs": [
+        {
+          "title": "Chrome、HTTPSの安全基準を厳格化 一部サイトで全画面警告へ",
+          "url": "https://japan.cnet.com/article/35255878/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-04T23:25:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "body": "5本目。TechCrunchから、OpenAI’s annualized revenue reportedly hovers at $50B。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。事業の話は、数字の背景にある意思決定を想像すると理解が深まります。英語の記事です。見出しだけ先に押さえておいて、日本語の続報が出たら詳しく確認するのがおすすめです。",
+      "refs": [
+        {
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-05T00:14:47.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。次に、MRR、読み方はエムアールアール。月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。次に、チャーンレート、読み方はチャーンレート。解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。最後に、LTV、読み方はエルティーブイ。顧客生涯価値。1人の顧客が取引を始めてから終わるまでに、合計でいくら払ってくれるかの見込み額です。LTVは「長く使ってもらえるか」の裏返し。プロダクトの良さを金額に翻訳した数字だと考えると腹落ちします。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。求人票を見るときは、事業フェーズを先に確認してみてください。資金調達直後なのか、黒字化を目指している段階なのかで、求められる動き方がまるで違います。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。TechCrunchから、In new SEC filing, Nvidia faults its own bosses as Huang probe continues。Hacker News フロントページから、OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false。TechCrunchから、TSMC adds $100B to Arizona factory because everyone is thirsty for chips。ITmedia AI+から、自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ。Hacker News フロントページから、Claude still falls for old jailbreak exploits。Hacker News フロントページから、My OpenAI Dot made a discovery without me asking。ITmedia AI+から、AWSとOpenAIが協力してFDEを展開へ。はてなブックマーク テクノロジーから、病院の待合室で、女性のスマホから「早く◯◯しないと～」と派手な警告音…怪しいアプリを削除しても再インストールが始まる→「うちの親も」他人事ではないスマホのトラブル。SaaStrから、An AI SDR Vendor Sent Me 3 AI SDR Emails in 6 Days. Here Are 8 Things Wrong With Them.はてなブックマーク テクノロジーから、ダイソー、商品の店舗取り寄せ停止 不正アクセスで顧客情報26万件漏洩 - 日本経済新聞。OpenAI Newsから、Expanding AI access for California’s public servants。CNET Japanから、LinkedInにあふれるAI生成投稿、運営側はどう見ているのか。以上です。",
+      "refs": [
+        {
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-05T01:29:08.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+          "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-05T01:08:51.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-04T22:07:35.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-04T01:41:06.000Z",
+          "alsoReportedBy": [
+            "Publickey",
+            "ITmedia NEWS"
+          ]
+        },
+        {
+          "title": "Claude still falls for old jailbreak exploits",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-04T18:03:19.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "url": "https://echo.ls/dots-cwc/",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-05T00:32:42.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "AWSとOpenAIが協力してFDEを展開へ",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-04T05:08:28.000Z",
+          "alsoReportedBy": [
+            "Publickey",
+            "ITmedia NEWS"
+          ]
+        },
+        {
+          "title": "病院の待合室で、女性のスマホから「早く◯◯しないと～」と派手な警告音…怪しいアプリを削除しても再インストールが始まる→「うちの親も」他人事ではないスマホのトラブル",
+          "url": "https://togetter.com/li/2778803",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-04T22:33:54.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "An AI SDR Vendor Sent Me 3 AI SDR Emails in 6 Days. Here Are 8 Things Wrong With Them.",
+          "url": "https://www.saastr.com/an-ai-sdr-vendor-sent-me-3-ai-sdr-emails-in-6-days-here-are-8-things-wrong-with-them/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-04T15:00:18.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "ダイソー、商品の店舗取り寄せ停止 不正アクセスで顧客情報26万件漏洩 - 日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC04BY20U6A201C2000000/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-04T14:33:32.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "sourceName": "OpenAI News",
+          "publishedAt": "2026-12-04T16:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "LinkedInにあふれるAI生成投稿、運営側はどう見ているのか",
+          "url": "https://japan.cnet.com/article/35255875/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-04T22:20:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+        "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-04T22:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で MIT調べ - 日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-04T23:26:59.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+        "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-05T00:29:59.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Chrome、HTTPSの安全基準を厳格化 一部サイトで全画面警告へ",
+        "url": "https://japan.cnet.com/article/35255878/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-04T23:25:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-05T00:14:47.000Z",
+        "alsoReportedBy": []
+      }
+    ],
+    "roundup": [
+      {
+        "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-05T01:29:08.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+        "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-05T01:08:51.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-04T22:07:35.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
+        "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-04T01:41:06.000Z",
+        "alsoReportedBy": [
+          "Publickey",
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "Claude still falls for old jailbreak exploits",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-04T18:03:19.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-05T00:32:42.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "AWSとOpenAIが協力してFDEを展開へ",
+        "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-04T05:08:28.000Z",
+        "alsoReportedBy": [
+          "Publickey",
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "病院の待合室で、女性のスマホから「早く◯◯しないと～」と派手な警告音…怪しいアプリを削除しても再インストールが始まる→「うちの親も」他人事ではないスマホのトラブル",
+        "url": "https://togetter.com/li/2778803",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-04T22:33:54.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "An AI SDR Vendor Sent Me 3 AI SDR Emails in 6 Days. Here Are 8 Things Wrong With Them.",
+        "url": "https://www.saastr.com/an-ai-sdr-vendor-sent-me-3-ai-sdr-emails-in-6-days-here-are-8-things-wrong-with-them/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-04T15:00:18.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "ダイソー、商品の店舗取り寄せ停止 不正アクセスで顧客情報26万件漏洩 - 日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOUC04BY20U6A201C2000000/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-04T14:33:32.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Expanding AI access for California’s public servants",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "sourceName": "OpenAI News",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "LinkedInにあふれるAI生成投稿、運営側はどう見ているのか",
+        "url": "https://japan.cnet.com/article/35255875/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-04T22:20:00.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    },
+    {
+      "id": "mrr",
+      "term": "MRR",
+      "reading": "エムアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。",
+      "interview": "ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。"
+    },
+    {
+      "id": "churn",
+      "term": "チャーンレート",
+      "reading": "チャーンレート",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。",
+      "interview": "「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。"
+    },
+    {
+      "id": "ltv",
+      "term": "LTV",
+      "reading": "エルティーブイ",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "顧客生涯価値。1人の顧客が取引を始めてから終わるまでに、合計でいくら払ってくれるかの見込み額です。",
+      "interview": "LTVは「長く使ってもらえるか」の裏返し。プロダクトの良さを金額に翻訳した数字だと考えると腹落ちします。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 494
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 154
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 368
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 283
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 453
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 298
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1313
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://thebridge.jp/feed",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 235
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 221
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 233
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 590
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 250
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 11,
+    "fetched": 225,
+    "unique": 214,
+    "eligible": 124
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": [
+    {
+      "segmentId": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "startSec": 0,
+      "endSec": 51.77
+    },
+    {
+      "segmentId": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "startSec": 51.77,
+      "endSec": 79.15
+    },
+    {
+      "segmentId": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で MIT調べ - 日本経済新聞",
+      "startSec": 79.15,
+      "endSec": 129.6
+    },
+    {
+      "segmentId": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+      "startSec": 129.6,
+      "endSec": 171.99
+    },
+    {
+      "segmentId": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "Chrome、HTTPSの安全基準を厳格化 一部サイトで全画面警告へ",
+      "startSec": 171.99,
+      "endSec": 213.87
+    },
+    {
+      "segmentId": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "startSec": 213.87,
+      "endSec": 245.4
+    },
+    {
+      "segmentId": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "startSec": 245.4,
+      "endSec": 352.98
+    },
+    {
+      "segmentId": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "startSec": 352.98,
+      "endSec": 367.17
+    },
+    {
+      "segmentId": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "startSec": 367.17,
+      "endSec": 489.11
+    },
+    {
+      "segmentId": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "startSec": 489.11,
+      "endSec": 499.58
+    }
+  ],
+  "audio": {
+    "file": "audio.wav",
+    "contentType": "audio/wav",
+    "bytes": 23980076,
+    "durationSec": 499.58
+  }
+}

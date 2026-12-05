@@ -1,0 +1,628 @@
+{
+  "id": "2026-12-01",
+  "createdAt": "2026-12-01T09:01:42.612Z",
+  "dateLabel": "12月1日（火）",
+  "durationMin": 10,
+  "estimatedMinutes": 10.6,
+  "generator": "template",
+  "title": "12月1日（火） AI時代のプロダクトセキュリティを、自ら設計する。 kickflowが1人目の専任セキュリティエンジニアに託す挑戦 | ハイクラス向けのIT転職サービスFindy – AI分析と人の両面からより良いマッチングへ ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月1日（火）のテックニュースをお届けします。今日の見出しは5本です。1つ目、AI時代のプロダクトセキュリティを、自ら設計する。 kickflowが1人目の専任セキュリティエンジニアに託す挑戦 | ハイクラス向けのIT転職サービスFindy – AI分析と人の両面からより良いマッチングへ。2つ目、［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証。3つ目、Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など。4つ目、元アップル技術者らのCPU新興NUVACORE、約320億円を調達へ Armも出資。5つ目、夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める SUUMOの打開策は“理想の家生成AI”。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "AI時代のプロダクトセキュリティを、自ら設計する。 kickflowが1人目の専任セキュリティエンジニアに託す挑戦 | ハイクラス向けのIT転職サービスFindy – AI分析と人の両面からより良いマッチングへ",
+      "body": "1本目。はてなブックマーク テクノロジーから、AI時代のプロダクトセキュリティを、自ら設計する。 kickflowが1人目の専任セキュリティエンジニアに託す挑戦 | ハイクラス向けのIT転職サービスFindy – AI分析と人の両面からより良いマッチングへ。ソフトウェアエンジニア・エンジニアリングマネージャーとして複数のメガベンチャーやスタートアップにて、Webアプリケーション・モバイルアプリの開発やエンジニア組織のマネジメントに従事。2020年2月に株式会社kickflowを共同創業。デザイナーやプロダクトマネジメント組織の立ち上げや全体のマネジメントを担当。 エ...スタートアップの動きは、業界がこれから向かう方向の先行指標になります。",
+      "refs": [
+        {
+          "title": "AI時代のプロダクトセキュリティを、自ら設計する。 kickflowが1人目の専任セキュリティエンジニアに託す挑戦 | ハイクラス向けのIT転職サービスFindy – AI分析と人の両面からより良いマッチングへ",
+          "url": "https://findy-code.io/pick-up/interviews/kickflow-engineer02",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-01T07:33:43.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+      "body": "2本目。Publickeyから、［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証。Amazon Web Servicesは、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、AIエージェントと数学的な論理の検証を用いて、非常に稀にしか発生しないようなバグであっても発見し修正する...AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+          "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+          "sourceName": "Publickey",
+          "publishedAt": "2026-12-01T06:09:38.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
+      "body": "3本目。ITmedia AI+から、Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など。Appleは、対話型AIアシスタント「Siri AI」の回答にニュースコンテンツを活用するため、世界各国の報道機関と商業契約を締結したと発表した。AP通信やCNN、BBC、朝鮮日報などが初期の提携先となり、回答には参照元へのリンクが表示される。日本の報道機関は現時点で含まれないが、今後提携を拡大する方針だ。このニュースはITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-11-30T23:31:38.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "元アップル技術者らのCPU新興NUVACORE、約320億円を調達へ Armも出資",
+      "body": "4本目。CNET Japanから、元アップル技術者らのCPU新興NUVACORE、約320億円を調達へ Armも出資。元アップル技術者らが共同設立したAIデータセンター向けCPU新興企業NUVACOREは、2億ドル（約320億円）超のシリーズA資金調達ラウンドを最終調整していると発表した。調達額そのものより、何に使うと言っているかを聞くと、その会社がいま何に困っているかが分かります。",
+      "refs": [
+        {
+          "title": "元アップル技術者らのCPU新興NUVACORE、約320億円を調達へ Armも出資",
+          "url": "https://japan.cnet.com/article/35255640/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-01T03:02:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める SUUMOの打開策は“理想の家生成AI”",
+      "body": "5本目。ITmedia NEWSから、夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める SUUMOの打開策は“理想の家生成AI”。リクルートが、生成AIで理想の住まいを約3分で描く無料アプリを提供開始。先行体験では、家づくりに対する夫婦間の温度差が縮まった事例もあった。開発者にサービスの狙いや技術面での工夫を聞いた。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める SUUMOの打開策は“理想の家生成AI”",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003587/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-01T02:51:53.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。AIエージェント、読み方はエーアイエージェント。質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。次に、SaaS、PaaS、IaaS、読み方はサース、パース、イアース。クラウドの提供範囲の違いです。SaaSは完成したソフトをそのまま使う形、PaaSはアプリを作る土台まで借りる形、IaaSはサーバーそのものを借りる形を指します。料理に例えるなら、SaaSは出来上がった定食、PaaSはキッチン付きの部屋、IaaSは更地です。次に、シード、シリーズA・B・C、読み方はシード、シリーズエー。スタートアップの資金調達の段階です。シードは製品を作り始める頃、シリーズAはPMFが見え始めた頃、BやCは営業や採用で一気に広げる段階を指します。段階ごとに社内の整い具合が全く違います。「整っていない環境を面白がれるか」は自己分析の材料になります。最後に、ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。知らない用語が出てきたら、その場で調べるより一度メモして夜にまとめて潰すほうが続きます。完璧に理解しようとしないことが、続けるコツです。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。TechCrunchから、AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst。ITmedia AI+から、Google、検索履歴のAI学習利用を拒否可能に 履歴保存は維持。ITmedia AI+から、日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減。TechCrunchから、India leads Soket’s $27M round after VCs balked at its AI model ambitions。はてなブックマーク テクノロジーから、RSA暗号、破られていませんでした。はてなブックマーク テクノロジーから、マルチプロダクト SaaS における認証基盤の立ち上げ 〜人と AI エージェントが混在する環境で基盤が担う責務〜。CNET Japanから、「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」。CNET Japanから、オックスフォードの「今年の言葉」はAI製プロパガンダを指す「スロパガンダ」。TechCrunchから、Eight Sleep offers free replacements after update disables some of its older devices。Publickeyから、［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表。ITmedia NEWSから、日本版DBS、システム開発し直し 改修断念、本格稼働は1年程度後ろ倒し 脆弱性受け。ITmedia NEWSから、国費1480億円の“日本版スターリンク”始動 主導・楽天が挑む2年4カ月の大勝負。以上です。",
+      "refs": [
+        {
+          "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-01T08:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Google、検索履歴のAI学習利用を拒否可能に 履歴保存は維持",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-11-30T22:52:34.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        },
+        {
+          "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-01T07:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-01T08:30:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "RSA暗号、破られていませんでした",
+          "url": "https://japan.cnet.com/article/35255620/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-11-30T23:38:10.000Z",
+          "alsoReportedBy": [
+            "CNET Japan"
+          ]
+        },
+        {
+          "title": "マルチプロダクト SaaS における認証基盤の立ち上げ 〜人と AI エージェントが混在する環境で基盤が担う責務〜",
+          "url": "https://speakerdeck.com/dada4386/loglass-multi-product-auth-platform-ai-agent",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-01T04:36:02.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」",
+          "url": "https://japan.cnet.com/article/35255636/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-01T01:57:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "オックスフォードの「今年の言葉」はAI製プロパガンダを指す「スロパガンダ」",
+          "url": "https://japan.cnet.com/article/35255656/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-01T07:10:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Eight Sleep offers free replacements after update disables some of its older devices",
+          "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-01T06:54:40.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表",
+          "url": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
+          "sourceName": "Publickey",
+          "publishedAt": "2026-11-30T15:38:48.000Z",
+          "alsoReportedBy": [
+            "はてなブックマーク テクノロジー"
+          ]
+        },
+        {
+          "title": "日本版DBS、システム開発し直し 改修断念、本格稼働は1年程度後ろ倒し 脆弱性受け",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-01T02:15:38.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "国費1480億円の“日本版スターリンク”始動 主導・楽天が挑む2年4カ月の大勝負",
+          "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003451/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-01T01:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "AI時代のプロダクトセキュリティを、自ら設計する。 kickflowが1人目の専任セキュリティエンジニアに託す挑戦 | ハイクラス向けのIT転職サービスFindy – AI分析と人の両面からより良いマッチングへ",
+        "url": "https://findy-code.io/pick-up/interviews/kickflow-engineer02",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-01T07:33:43.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+        "url": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
+        "sourceName": "Publickey",
+        "publishedAt": "2026-12-01T06:09:38.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
+        "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-11-30T23:31:38.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "元アップル技術者らのCPU新興NUVACORE、約320億円を調達へ Armも出資",
+        "url": "https://japan.cnet.com/article/35255640/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-01T03:02:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める SUUMOの打開策は“理想の家生成AI”",
+        "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003587/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-01T02:51:53.000Z",
+        "alsoReportedBy": []
+      }
+    ],
+    "roundup": [
+      {
+        "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-01T08:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Google、検索履歴のAI学習利用を拒否可能に 履歴保存は維持",
+        "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-11-30T22:52:34.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+        "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-01T07:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+        "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-01T08:30:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "RSA暗号、破られていませんでした",
+        "url": "https://japan.cnet.com/article/35255620/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-11-30T23:38:10.000Z",
+        "alsoReportedBy": [
+          "CNET Japan"
+        ]
+      },
+      {
+        "title": "マルチプロダクト SaaS における認証基盤の立ち上げ 〜人と AI エージェントが混在する環境で基盤が担う責務〜",
+        "url": "https://speakerdeck.com/dada4386/loglass-multi-product-auth-platform-ai-agent",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-01T04:36:02.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」",
+        "url": "https://japan.cnet.com/article/35255636/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-01T01:57:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "オックスフォードの「今年の言葉」はAI製プロパガンダを指す「スロパガンダ」",
+        "url": "https://japan.cnet.com/article/35255656/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-01T07:10:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Eight Sleep offers free replacements after update disables some of its older devices",
+        "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-01T06:54:40.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表",
+        "url": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
+        "sourceName": "Publickey",
+        "publishedAt": "2026-11-30T15:38:48.000Z",
+        "alsoReportedBy": [
+          "はてなブックマーク テクノロジー"
+        ]
+      },
+      {
+        "title": "日本版DBS、システム開発し直し 改修断念、本格稼働は1年程度後ろ倒し 脆弱性受け",
+        "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003586/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-01T02:15:38.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "国費1480億円の“日本版スターリンク”始動 主導・楽天が挑む2年4カ月の大勝負",
+        "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003451/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-01T01:00:00.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "ai-agent",
+      "term": "AIエージェント",
+      "reading": "エーアイエージェント",
+      "category": "AI",
+      "level": 2,
+      "definition": "質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。",
+      "interview": "2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。"
+    },
+    {
+      "id": "saas-paas-iaas",
+      "term": "SaaS / PaaS / IaaS",
+      "reading": "サース、パース、イアース",
+      "category": "クラウド",
+      "level": 1,
+      "definition": "クラウドの提供範囲の違いです。SaaSは完成したソフトをそのまま使う形、PaaSはアプリを作る土台まで借りる形、IaaSはサーバーそのものを借りる形を指します。",
+      "interview": "料理に例えるなら、SaaSは出来上がった定食、PaaSはキッチン付きの部屋、IaaSは更地です。"
+    },
+    {
+      "id": "series",
+      "term": "シード / シリーズA・B・C",
+      "reading": "シード、シリーズエー",
+      "category": "スタートアップ",
+      "level": 1,
+      "definition": "スタートアップの資金調達の段階です。シードは製品を作り始める頃、シリーズAはPMFが見え始めた頃、BやCは営業や採用で一気に広げる段階を指します。",
+      "interview": "段階ごとに社内の整い具合が全く違います。「整っていない環境を面白がれるか」は自己分析の材料になります。"
+    },
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 618
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 179
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 649
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 783
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 700
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 315
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1478
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 710
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 401
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 424
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": false,
+      "error": "fetch failed",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://hnrss.org/frontpage",
+          "error": "fetch failed"
+        },
+        {
+          "url": "https://news.ycombinator.com/rss",
+          "error": "HTTP 419"
+        }
+      ],
+      "elapsedMs": 10834
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 613
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 9,
+    "fetched": 185,
+    "unique": 174,
+    "eligible": 106
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": [
+    {
+      "segmentId": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "startSec": 0,
+      "endSec": 72.22
+    },
+    {
+      "segmentId": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "AI時代のプロダクトセキュリティを、自ら設計する。 kickflowが1人目の専任セキュリティエンジニアに託す挑戦 | ハイクラス向けのIT転職サービスFindy – AI分析と人の両面からより良いマッチングへ",
+      "startSec": 72.22,
+      "endSec": 121.33
+    },
+    {
+      "segmentId": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証",
+      "startSec": 121.33,
+      "endSec": 166.08
+    },
+    {
+      "segmentId": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
+      "startSec": 166.08,
+      "endSec": 222.15
+    },
+    {
+      "segmentId": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "元アップル技術者らのCPU新興NUVACORE、約320億円を調達へ Armも出資",
+      "startSec": 222.15,
+      "endSec": 258.33
+    },
+    {
+      "segmentId": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める SUUMOの打開策は“理想の家生成AI”",
+      "startSec": 258.33,
+      "endSec": 297.42
+    },
+    {
+      "segmentId": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "startSec": 297.42,
+      "endSec": 418.82
+    },
+    {
+      "segmentId": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "startSec": 418.82,
+      "endSec": 431.16
+    },
+    {
+      "segmentId": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "startSec": 431.16,
+      "endSec": 554.05
+    },
+    {
+      "segmentId": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "startSec": 554.05,
+      "endSec": 564.52
+    }
+  ],
+  "audio": {
+    "file": "audio.wav",
+    "contentType": "audio/wav",
+    "bytes": 27097132,
+    "durationSec": 564.52
+  }
+}
