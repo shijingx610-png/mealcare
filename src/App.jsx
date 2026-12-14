@@ -9,7 +9,10 @@ import { Icon, IconTile } from "./components/Icon.jsx";
 import { PhotoReview } from "./components/PhotoReview.jsx";
 import { analyzePhoto } from "./lib/api.js";
 import { ACTIVITIES, calculateSheetGoals, roundedSheetGoals } from "./lib/energyGoals.js";
+import { updateMealItems, removeMealItem, restoreMealItem } from "./lib/mealRecords.js";
 import "./photo-review.css";
+
+const MEAL_UNDO_MS = 10_000;
 
 function suggestRecipes(answer){
   var scored=RECIPES.map(function(r){
@@ -939,12 +942,7 @@ function LogScreen(props){
   function changeDay(delta){setDay(shiftDate(day,delta));}
   // meals は関数型で更新する（写真の「全て追加」のように連続で呼ばれても取りこぼさない）
   function updateMeal(key,fn){
-    setMeals(function(m){
-      var cur=m[day]||{breakfast:[],lunch:[],dinner:[],snack:[]};
-      var ndm=Object.assign({},cur);
-      ndm[key]=fn(cur[key]||[]);
-      var nm=Object.assign({},m);nm[day]=ndm;return nm;
-    });
+    setMeals(m => updateMealItems(m, day, key, fn));
   }
   function addFood(food,targetMeal,keepOpen){
     var sceneMap={'朝':'breakfast','昼':'lunch','夕':'dinner','間食':'snack'};
@@ -990,9 +988,6 @@ function LogScreen(props){
     setErr('');
     addFood({id:'m'+mkId(),n:name,cal:cal,p:p,f:f,c:c,s:'手入力'});
     setManual({n:'',cal:'',p:'',f:'',c:''});
-  }
-  function removeFood(u){
-    updateMeal(mealTab,function(list){return list.filter(function(it){return it.uid!==u;});});
   }
   var [imgConfirm,setImgConfirm]=useState(null);
   var [imgAdded,setImgAdded]=useState({});
@@ -1055,7 +1050,7 @@ function LogScreen(props){
       </Cd>
       {items.length===0?(
         <div style={{textAlign:'center',padding:'30px 0',color:S}}><Icon name="food" size={36}/><div style={{fontSize:14}}>まだ記録がありません</div></div>
-      ):items.map(function(it){
+      ):items.map(function(it,index){
         return (
           <Cd key={it.uid||it.id} style={{marginBottom:8,padding:12}}>
             <div style={{display:'flex',alignItems:'center',justifyContent:'space-between'}}>
@@ -1070,7 +1065,7 @@ function LogScreen(props){
               </div>
               <div style={{display:'flex',alignItems:'center',gap:10}}>
                 <div style={{color:G,fontWeight:800,fontSize:14}}>{Math.round(it.cal*(it.qty||1))} kcal</div>
-                <button aria-label={it.n+'を削除'} onClick={function(){removeFood(it.uid);}} style={{background:'none',border:'none',color:R,cursor:'pointer',fontSize:16,padding:'0 4px'}}><Icon name="close"/> </button>
+                <button type="button" aria-label={it.n+'を削除'} onClick={()=>props.onDeleteMealItem({day,meal:mealTab,item:it,index})} style={{background:'none',border:'none',color:R,cursor:'pointer',fontSize:16,padding:'0 4px'}}><Icon name="close"/> </button>
               </div>
             </div>
           </Cd>
@@ -1753,8 +1748,34 @@ function MemberApp({member,groupOpen,enabled,invite,onOpen,onClose,onSignedIn,on
   const [mealTab,setMealTab] = useState('breakfast');
   const [showExport,setShowExport] = useState(false);
   const [editingProfile,setEditingProfile] = useState(false);
+  const [mealDeletions,setMealDeletions] = useState([]);
+  const lastMealDeletion = mealDeletions.at(-1);
   const records = useMemo(()=>({profile,meals,weights,water}),[profile,meals,weights,water]);
   const sync = useGroupSync(member,records,initial.version);
+  useEffect(() => {
+    if (mealDeletions.length === 0) return;
+    const timer = setTimeout(() => {
+      const now = performance.now();
+      setMealDeletions(current => current.filter(deletion => deletion.expiresAt > now));
+    }, Math.ceil(Math.max(0, mealDeletions[0].expiresAt - performance.now())));
+    return () => clearTimeout(timer);
+  }, [mealDeletions]);
+
+  function deleteMealItem(selection) {
+    const now = performance.now();
+    const deletion = { ...selection, expiresAt: now + MEAL_UNDO_MS };
+    setMeals(current => removeMealItem(current, deletion));
+    setMealDeletions(current => [...current.filter(entry => entry.expiresAt > now), deletion]);
+  }
+
+  function undoMealDeletion() {
+    const now = performance.now();
+    if (lastMealDeletion.expiresAt > now) {
+      setMeals(current => restoreMealItem(current, lastMealDeletion));
+    }
+    setMealDeletions(current => current.filter(entry => entry !== lastMealDeletion && entry.expiresAt > now));
+  }
+
   useEffect(()=>{
     if (member) return;
     if (profile) saveJSON('mc2_profile',profile);
@@ -1787,10 +1808,14 @@ function MemberApp({member,groupOpen,enabled,invite,onOpen,onClose,onSignedIn,on
           {error || (sync.error ? '同期できていません。コミュニティから確認できます。' : sync.dirty?'コーチへ同期中…':'コーチと同期済み')}
         </div>}
         {tab==='home'&&<ErrorBoundary screen="home"><HomeScreen {...{profile,meals,weights,water,setWater,setTab,setMealTab}}/></ErrorBoundary>}
-        {tab==='log'&&<ErrorBoundary screen="log"><LogScreen {...{meals,setMeals,mealTab,setMealTab}} memberId={member?.id}/></ErrorBoundary>}
+        {tab==='log'&&<ErrorBoundary screen="log"><LogScreen {...{meals,setMeals,mealTab,setMealTab}} memberId={member?.id} onDeleteMealItem={deleteMealItem}/></ErrorBoundary>}
         {tab==='nutrition'&&<ErrorBoundary screen="nutrition"><NutritionScreen {...{meals,profile}}/></ErrorBoundary>}
         {tab==='weight'&&<ErrorBoundary screen="weight"><WeightScreen {...{weights,setWeights,profile}}/></ErrorBoundary>}
         {tab==='coach'&&<ErrorBoundary screen="coach"><CoachScreen {...{meals,weights,profile}} memberId={member?.id}/></ErrorBoundary>}
+      </div>
+      <div className={lastMealDeletion ? 'mc-meal-undo' : undefined}>
+        <span role="status">{lastMealDeletion && `${lastMealDeletion.item.n}を削除しました`}</span>
+        {lastMealDeletion&&<button type="button" onClick={undoMealDeletion}>元に戻す</button>}
       </div>
       <BottomNav tab={tab} onChange={setTab}/>
     </div>

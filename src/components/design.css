@@ -88,6 +88,40 @@
 .mc-nav button[aria-current="page"] { background: #244738; color: var(--icon-active); }
 .mc-nav button[aria-current="page"] .mc-icon-tile { color: var(--icon-active); }
 .mc-nav .mc-icon-tile { width: 39px; height: 30px; color: inherit; }
+.mc-meal-undo {
+  position: fixed;
+  z-index: 110;
+  left: 50%;
+  bottom: calc(max(10px, env(safe-area-inset-bottom)) + 76px);
+  transform: translateX(-50%);
+  width: calc(100% - 24px);
+  max-width: 456px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px 4px 14px;
+  color: #f1f5f9;
+  background: var(--nav-surface);
+  border: 1px solid #40536b;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px #050b1780;
+  font-size: 13px;
+}
+.mc-meal-undo span { overflow-wrap: anywhere; }
+.mc-meal-undo button {
+  min-height: 44px;
+  padding: 0 10px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 8px;
+  color: #a7f3c2;
+  background: #244738;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
 .mc-meal-row { box-shadow: inset 0 0 0 1px #52617670; border-radius: 13px !important; }
 .mc-meal-leading .mc-icon-tile { border: 1px solid #52617670; border-radius: 50%; }
 
