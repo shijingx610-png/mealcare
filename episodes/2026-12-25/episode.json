@@ -1,0 +1,526 @@
+{
+  "id": "2026-12-25",
+  "createdAt": "2026-12-25T23:30:21.564Z",
+  "dateLabel": "12月25日（金）",
+  "durationMin": 10,
+  "estimatedMinutes": 10.4,
+  "generator": "template",
+  "title": "12月25日（金） NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？ ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月25日（金）のテックニュースをお届けします。今日の見出しは5本です。1つ目、NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？。2つ目、客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」。3つ目、ChatGPTとCodex、文章で効果音やBGMを生成 動画などに追加。4つ目、“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証。5つ目、在庫管理AIのハイクリ、約5,000万円を調達しアパレル向け資金提供サービスを開始。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+      "body": "1本目。ITmedia AI+から、NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。国内の動きは、実際に面接で話題に出しやすいという実用的な利点があります。",
+      "refs": [
+        {
+          "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-25T22:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」",
+      "body": "2本目。はてなブックマーク テクノロジーから、客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」。あゆゆん♪ @ayu_littlewing 冗談みたいな話だけど昔、出版社相手にシステムの仕事した時 客「ソースコードというのは『何文字』あるんですか？」 エ「20万文字くらいですかね？」 客「ではうちのライター単価は0.5円/文字なのでこのシステムの適正価格は10万円ですね」 って1千万円のシステムで言われたw (数字はフィク...日本市場特有の事情は、海外事例をそのまま持ち込めない理由として語られがちです。",
+      "refs": [
+        {
+          "title": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」",
+          "url": "https://togetter.com/li/2789654",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-25T20:03:09.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "ChatGPTとCodex、文章で効果音やBGMを生成 動画などに追加",
+      "body": "3本目。CNET Japanから、ChatGPTとCodex、文章で効果音やBGMを生成 動画などに追加。米OpenAIは12月23日、ChatGPTとCodex向けに音の生成機能「Sound」の提供を始めたと発表した。作りたい音を文章で指示すれば、動画やゲームに使う効果音やBGM、環境音、セリフ、ナレーションなどを生成できる。複数の音を重ねることも可能だ。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "ChatGPTとCodex、文章で効果音やBGMを生成 動画などに追加",
+          "url": "https://japan.cnet.com/article/35257039/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-25T21:42:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
+      "body": "4本目。ITmedia NEWSから、“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証。米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触…事故のニュースは、裏返すと「何を備えていれば防げたか」の教材になります。",
+      "refs": [
+        {
+          "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-25T09:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "在庫管理AIのハイクリ、約5,000万円を調達しアパレル向け資金提供サービスを開始",
+      "body": "5本目。THE BRIDGEから、在庫管理AIのハイクリ、約5,000万円を調達しアパレル向け資金提供サービスを開始。アパレル向けの在庫管理 AI「ベストリー」を手がけるハイクリは24日、アパレル企業に成長資金を提供するサービス「Vestory Capital（ベストリー キャピタル）」を始めたと発表した。ブランドの将来の売上の一部を買 […]。国内の動きは、実際に面接で話題に出しやすいという実用的な利点があります。",
+      "refs": [
+        {
+          "title": "在庫管理AIのハイクリ、約5,000万円を調達しアパレル向け資金提供サービスを開始",
+          "url": "https://thebridge.jp/2026/12/hicrea-vestory-capital-launch",
+          "sourceName": "THE BRIDGE",
+          "publishedAt": "2026-12-24T23:23:40.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。AIエージェント、読み方はエーアイエージェント。質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。次に、DX、読み方はディーエックス。デジタル技術で事業のやり方そのものを作り変えることです。紙をPDFにするのは電子化で、業務の流れごと作り直して初めてDXと呼びます。言葉が広く使われすぎて意味が薄れています。「具体的に何がどう変わったか」まで聞ける人が信頼されます。次に、トークン、読み方はトークン。AIが文章を扱うときの最小単位です。日本語ならおおむね1文字が1トークン前後。AIの利用料金はこのトークン数で決まります。AI企業の原価構造はトークン単価。値下げのニュースが業界に効く理由がここにあります。最後に、ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。知らない用語が出てきたら、その場で調べるより一度メモして夜にまとめて潰すほうが続きます。完璧に理解しようとしないことが、続けるコツです。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。TechCrunchから、2026 was the year AI pace-quitting became a thing。ITmedia AI+から、人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由。Hacker News フロントページから、Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails。SaaStrから、What Do the Fastest-Growing B2B Companies Spend on Sales & Marketing Today? 17-23% of Revenue at the Top, 25-40% for Everyone Else。Hacker News フロントページから、How Google builds a data center supply chain AI platform with ADK and MCP。Hacker News フロントページから、Jev 1.16。はてなブックマーク テクノロジーから、マイナポータル不正アクセス 約30万人分 情報漏えいか | NHKニュース。SaaStrから、When the #2 Loses Badly: Commerce.com (Formerly BigCommerce) Sells for $380M. Shopify Ends the Year at $220B+.CNET Japanから、ゆうちょ銀行で個人情報流出 国際送金サービスに不正アクセス、再開未定。CNET Japanから、厚さは髪の毛の10分の1以下 肌に貼っても蒸れにくいディスプレイ、東大が開発。ITmedia AI+から、Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者。はてなブックマーク テクノロジーから、【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット。平素より「楽天ウォレット」をご利用いただき、誠にありがとうございます。以上です。",
+      "refs": [
+        {
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-25T23:25:29.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-25T23:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-25T19:58:31.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "What Do the Fastest-Growing B2B Companies Spend on Sales & Marketing Today? 17-23% of Revenue at the Top, 25-40% for Everyone Else",
+          "url": "https://www.saastr.com/what-do-the-fastest-growing-b2b-companies-spend-on-sales-marketing-today-17-23-of-revenue-at-the-top-25-40-for-everyone-else/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-25T15:00:01.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-25T17:35:19.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Jev 1.16",
+          "url": "https://typesafe.ai/blog/jev-1-16",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-25T19:15:02.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか | NHKニュース",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-25T04:41:36.000Z",
+          "alsoReportedBy": [
+            "はてなブックマーク テクノロジー",
+            "ITmedia NEWS",
+            "CNET Japan"
+          ]
+        },
+        {
+          "title": "When the #2 Loses Badly: Commerce.com (Formerly BigCommerce) Sells for $380M. Shopify Ends the Year at $220B+.",
+          "url": "https://www.saastr.com/when-the-2-loses-badly-commerce-com-formerly-bigcommerce-sells-for-380m-shopify-ends-the-year-at-220b/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-25T13:00:29.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "ゆうちょ銀行で個人情報流出 国際送金サービスに不正アクセス、再開未定",
+          "url": "https://japan.cnet.com/article/35257038/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-25T20:57:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "厚さは髪の毛の10分の1以下 肌に貼っても蒸れにくいディスプレイ、東大が開発",
+          "url": "https://japan.cnet.com/article/35257041/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-25T22:13:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-25T01:38:45.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        },
+        {
+          "title": "【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット",
+          "url": "https://www.rakuten-wallet.co.jp/news/2026/122404/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-25T08:58:27.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-25T22:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」",
+        "url": "https://togetter.com/li/2789654",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-25T20:03:09.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "ChatGPTとCodex、文章で効果音やBGMを生成 動画などに追加",
+        "url": "https://japan.cnet.com/article/35257039/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-25T21:42:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
+        "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-25T09:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "在庫管理AIのハイクリ、約5,000万円を調達しアパレル向け資金提供サービスを開始",
+        "url": "https://thebridge.jp/2026/12/hicrea-vestory-capital-launch",
+        "sourceName": "THE BRIDGE",
+        "publishedAt": "2026-12-24T23:23:40.000Z",
+        "alsoReportedBy": []
+      }
+    ],
+    "roundup": [
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-25T23:25:29.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-25T23:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-25T19:58:31.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "What Do the Fastest-Growing B2B Companies Spend on Sales & Marketing Today? 17-23% of Revenue at the Top, 25-40% for Everyone Else",
+        "url": "https://www.saastr.com/what-do-the-fastest-growing-b2b-companies-spend-on-sales-marketing-today-17-23-of-revenue-at-the-top-25-40-for-everyone-else/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-25T15:00:01.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+        "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-25T17:35:19.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Jev 1.16",
+        "url": "https://typesafe.ai/blog/jev-1-16",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-25T19:15:02.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか | NHKニュース",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-25T04:41:36.000Z",
+        "alsoReportedBy": [
+          "はてなブックマーク テクノロジー",
+          "ITmedia NEWS",
+          "CNET Japan"
+        ]
+      },
+      {
+        "title": "When the #2 Loses Badly: Commerce.com (Formerly BigCommerce) Sells for $380M. Shopify Ends the Year at $220B+.",
+        "url": "https://www.saastr.com/when-the-2-loses-badly-commerce-com-formerly-bigcommerce-sells-for-380m-shopify-ends-the-year-at-220b/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-25T13:00:29.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "ゆうちょ銀行で個人情報流出 国際送金サービスに不正アクセス、再開未定",
+        "url": "https://japan.cnet.com/article/35257038/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-25T20:57:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "厚さは髪の毛の10分の1以下 肌に貼っても蒸れにくいディスプレイ、東大が開発",
+        "url": "https://japan.cnet.com/article/35257041/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-25T22:13:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+        "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-25T01:38:45.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット",
+        "url": "https://www.rakuten-wallet.co.jp/news/2026/122404/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-25T08:58:27.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "ai-agent",
+      "term": "AIエージェント",
+      "reading": "エーアイエージェント",
+      "category": "AI",
+      "level": 2,
+      "definition": "質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。",
+      "interview": "2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。"
+    },
+    {
+      "id": "dx",
+      "term": "DX",
+      "reading": "ディーエックス",
+      "category": "国内IT",
+      "level": 1,
+      "definition": "デジタル技術で事業のやり方そのものを作り変えることです。紙をPDFにするのは電子化で、業務の流れごと作り直して初めてDXと呼びます。",
+      "interview": "言葉が広く使われすぎて意味が薄れています。「具体的に何がどう変わったか」まで聞ける人が信頼されます。"
+    },
+    {
+      "id": "token",
+      "term": "トークン",
+      "reading": "トークン",
+      "category": "AI",
+      "level": 2,
+      "definition": "AIが文章を扱うときの最小単位です。日本語ならおおむね1文字が1トークン前後。AIの利用料金はこのトークン数で決まります。",
+      "interview": "AI企業の原価構造はトークン単価。値下げのニュースが業界に効く理由がここにあります。"
+    },
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 512
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 136
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 504
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 461
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 482
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 382
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1371
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://thebridge.jp/feed",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 353
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 349
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 351
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 858
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 440
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 11,
+    "fetched": 225,
+    "unique": 216,
+    "eligible": 104
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": null,
+  "audio": null
+}

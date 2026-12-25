@@ -1,0 +1,603 @@
+{
+  "id": "2026-12-20",
+  "createdAt": "2026-12-20T22:38:00.447Z",
+  "dateLabel": "12月20日（日）",
+  "durationMin": 10,
+  "estimatedMinutes": 10.2,
+  "generator": "template",
+  "title": "12月20日（日） 「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月20日（日）のテックニュースをお届けします。今日の見出しは5本です。1つ目、「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ。2つ目、Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性。3つ目、モップを洗って乾かすロボット掃除機が5万9800円 ロボロック、楽天で9万円引き。4つ目、「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？。5つ目、日本語を正しく読む音声合成って何が難しいの？｜Tomoki Koriyama。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+      "body": "1本目。ITmedia AI+から、「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ。「Google Workspace」の開発AI統合やOpenAI「GPT-6.3 Astra」「Skydive」の発表、「Microsoft 365 Copilot」の拡張機能など、情シスやIT担当者が押さえるべき12月11?17日のニュースをピックアップ。重要度順に要点を整理する。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-20T22:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+      "body": "2本目。ITmedia NEWSから、Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性。Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性がある。プロダクトの変化は、ユーザーの不満がどこにあったかを教えてくれます。",
+      "refs": [
+        {
+          "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+          "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-20T22:25:27.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "モップを洗って乾かすロボット掃除機が5万9800円 ロボロック、楽天で9万円引き",
+      "body": "3本目。CNET Japanから、モップを洗って乾かすロボット掃除機が5万9800円 ロボロック、楽天で9万円引き。楽天市場のロボロック公式ストアで、水拭き用のモップを自動で洗って乾かすロボット掃除機「Roborock Qrevo L」が5万9800円で販売されている。メーカー希望小売価格の14万9800円を9万円下回る。国内の動きは、実際に面接で話題に出しやすいという実用的な利点があります。",
+      "refs": [
+        {
+          "title": "モップを洗って乾かすロボット掃除機が5万9800円 ロボロック、楽天で9万円引き",
+          "url": "https://japan.cnet.com/article/35256662/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-20T21:35:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+      "body": "4本目。Publickeyから、「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する...エンジニアが盛り上がる話題を知っておくと、社内で話が通じやすくなります。",
+      "refs": [
+        {
+          "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+          "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+          "sourceName": "Publickey",
+          "publishedAt": "2026-12-20T15:34:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "日本語を正しく読む音声合成って何が難しいの？｜Tomoki Koriyama",
+      "body": "5本目。はてなブックマーク テクノロジーから、日本語を正しく読む音声合成って何が難しいの？｜Tomoki Koriyama。はじめにこんにちは！サイバーエージェント AI Labの郡山です。 私は音声チームで音声を生成する音声合成の研究をしています。 現在のインターネットはテキストよりも動画が中心になってきていて、もはや動画の主要素である音声の処理は切っても切り離せない存在です。サイバーエージェントではweb広告だけでなく電話応...国内の動きは、実際に面接で話題に出しやすいという実用的な利点があります。",
+      "refs": [
+        {
+          "title": "日本語を正しく読む音声合成って何が難しいの？｜Tomoki Koriyama",
+          "url": "https://note.com/hyama5/n/n59d13682c031",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-20T07:37:23.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。AIエージェント、読み方はエーアイエージェント。質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。次に、ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。次に、MRR、読み方はエムアールアール。月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。最後に、チャーンレート、読み方はチャーンレート。解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。職務経歴書は、前職の業務をそのまま書くより「どの課題を、どう測って、どう改善したか」に翻訳すると、業界が違っても伝わります。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。SaaStrから、Jason’s Takes on This Week’s 20VC: Catching Up by Q3 Is Too Late, Agents Already Picked Their Tools, and What 0% Growth Does to a Team。SaaStrから、Your Biggest 2027 Competitor May Be Your Customer’s Own Agent。TechCrunchから、‘Dune’ director says ‘there’s no AI in the film’。TechCrunchから、US Senate passes new chip export controls。CNET Japanから、防御用AI「原価で提供を」--マイクロソフトのナデラCEOが緊急提言 人類史の「火の利用」に例え。CNET Japanから、Ankerの充電器がセール 65Wが2990円、30Wモデルは1990円 楽天市場で25日まで。TechCrunchから、a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld。Hacker News フロントページから、3FS: High Performance Distributed Filesystem。Hacker News フロントページから、I Got a Live Feed of Everyone's Gemini Chat Titles。Hacker News フロントページから、Iskierka – programming language for synthetic data generation。ITmedia NEWSから、ファミマのネットプリントから印刷情報36万件漏えいか アプリ関連サーバに不正アクセス。Publickeyから、IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘。以上です。",
+      "refs": [
+        {
+          "title": "Jason’s Takes on This Week’s 20VC: Catching Up by Q3 Is Too Late, Agents Already Picked Their Tools, and What 0% Growth Does to a Team",
+          "url": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-catching-up-by-q3-is-too-late-agents-already-picked-their-tools-and-what-0-growth-does-to-a-team/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-20T17:00:54.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Your Biggest 2027 Competitor May Be Your Customer’s Own Agent",
+          "url": "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-20T15:00:10.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-20T21:48:42.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-20T21:05:06.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "防御用AI「原価で提供を」--マイクロソフトのナデラCEOが緊急提言 人類史の「火の利用」に例え",
+          "url": "https://japan.cnet.com/article/35256679/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-20T22:15:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Ankerの充電器がセール 65Wが2990円、30Wモデルは1990円 楽天市場で25日まで",
+          "url": "https://japan.cnet.com/article/35256660/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-20T21:43:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-20T16:10:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "3FS: High Performance Distributed Filesystem",
+          "url": "https://github.com/deepseek-ai/3fs",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-20T18:22:56.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-20T19:52:05.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Iskierka – programming language for synthetic data generation",
+          "url": "https://github.com/wojfil/iskierka",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-20T20:53:11.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "ファミマのネットプリントから印刷情報36万件漏えいか アプリ関連サーバに不正アクセス",
+          "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004202/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-20T22:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘",
+          "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
+          "sourceName": "Publickey",
+          "publishedAt": "2026-12-20T15:29:42.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+        "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-20T22:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+        "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-20T22:25:27.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "モップを洗って乾かすロボット掃除機が5万9800円 ロボロック、楽天で9万円引き",
+        "url": "https://japan.cnet.com/article/35256662/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-20T21:35:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+        "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+        "sourceName": "Publickey",
+        "publishedAt": "2026-12-20T15:34:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "日本語を正しく読む音声合成って何が難しいの？｜Tomoki Koriyama",
+        "url": "https://note.com/hyama5/n/n59d13682c031",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-20T07:37:23.000Z",
+        "alsoReportedBy": []
+      }
+    ],
+    "roundup": [
+      {
+        "title": "Jason’s Takes on This Week’s 20VC: Catching Up by Q3 Is Too Late, Agents Already Picked Their Tools, and What 0% Growth Does to a Team",
+        "url": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-catching-up-by-q3-is-too-late-agents-already-picked-their-tools-and-what-0-growth-does-to-a-team/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-20T17:00:54.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Your Biggest 2027 Competitor May Be Your Customer’s Own Agent",
+        "url": "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-20T15:00:10.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-20T21:48:42.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "US Senate passes new chip export controls",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-20T21:05:06.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "防御用AI「原価で提供を」--マイクロソフトのナデラCEOが緊急提言 人類史の「火の利用」に例え",
+        "url": "https://japan.cnet.com/article/35256679/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-20T22:15:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Ankerの充電器がセール 65Wが2990円、30Wモデルは1990円 楽天市場で25日まで",
+        "url": "https://japan.cnet.com/article/35256660/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-20T21:43:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+        "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-20T16:10:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "3FS: High Performance Distributed Filesystem",
+        "url": "https://github.com/deepseek-ai/3fs",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-20T18:22:56.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-20T19:52:05.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Iskierka – programming language for synthetic data generation",
+        "url": "https://github.com/wojfil/iskierka",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-20T20:53:11.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "ファミマのネットプリントから印刷情報36万件漏えいか アプリ関連サーバに不正アクセス",
+        "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004202/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-20T22:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "IPA、年末年始の長期休暇期間におけるセキュリティ対策について「対応方針や手順をあらかじめ定めるよう準備を」、企業の経営者らに警鐘",
+        "url": "https://www.publickey1.jp/blog/26/ipa_2.html",
+        "sourceName": "Publickey",
+        "publishedAt": "2026-12-20T15:29:42.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "ai-agent",
+      "term": "AIエージェント",
+      "reading": "エーアイエージェント",
+      "category": "AI",
+      "level": 2,
+      "definition": "質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。",
+      "interview": "2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。"
+    },
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    },
+    {
+      "id": "mrr",
+      "term": "MRR",
+      "reading": "エムアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。",
+      "interview": "ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。"
+    },
+    {
+      "id": "churn",
+      "term": "チャーンレート",
+      "reading": "チャーンレート",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。",
+      "interview": "「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 718
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 170
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 830
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 978
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 723
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 303
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1907
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 899
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 513
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 577
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 787
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 803
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 10,
+    "fetched": 205,
+    "unique": 193,
+    "eligible": 72
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": [
+    {
+      "segmentId": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "startSec": 0,
+      "endSec": 53.05
+    },
+    {
+      "segmentId": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+      "startSec": 53.05,
+      "endSec": 96.27
+    },
+    {
+      "segmentId": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+      "startSec": 96.27,
+      "endSec": 140.44
+    },
+    {
+      "segmentId": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "モップを洗って乾かすロボット掃除機が5万9800円 ロボロック、楽天で9万円引き",
+      "startSec": 140.44,
+      "endSec": 174.72
+    },
+    {
+      "segmentId": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+      "startSec": 174.72,
+      "endSec": 209.86
+    },
+    {
+      "segmentId": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "日本語を正しく読む音声合成って何が難しいの？｜Tomoki Koriyama",
+      "startSec": 209.86,
+      "endSec": 249.49
+    },
+    {
+      "segmentId": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "startSec": 249.49,
+      "endSec": 362.82
+    },
+    {
+      "segmentId": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "startSec": 362.82,
+      "endSec": 376.09
+    },
+    {
+      "segmentId": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "startSec": 376.09,
+      "endSec": 502.09
+    },
+    {
+      "segmentId": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "startSec": 502.09,
+      "endSec": 512.57
+    }
+  ],
+  "audio": {
+    "file": "audio.wav",
+    "contentType": "audio/wav",
+    "bytes": 24603180,
+    "durationSec": 512.57
+  }
+}

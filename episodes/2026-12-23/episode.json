@@ -1,0 +1,615 @@
+{
+  "id": "2026-12-23",
+  "createdAt": "2026-12-23T23:48:24.914Z",
+  "dateLabel": "12月23日（水）",
+  "durationMin": 10,
+  "estimatedMinutes": 10.6,
+  "generator": "template",
+  "title": "12月23日（水） 細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく…… ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月23日（水）のテックニュースをお届けします。今日の見出しは5本です。1つ目、細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……。2つ目、“生成AIで資料作成”……で大失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】。3つ目、国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所。4つ目、ChatGPT、会議中のやり取りを聞いて自ら仕事に着手 「dot」に新機能。5つ目、SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+      "body": "1本目。ITmedia AI+から、細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……。「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は人手不足でAI活用が進む一方、AIに対する観客の嫌悪感や米アカデミー賞での議論も続く。国内の動きは、実際に面接で話題に出しやすいという実用的な利点があります。",
+      "refs": [
+        {
+          "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-23T22:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "“生成AIで資料作成”……で大失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】",
+      "body": "2本目。ITmedia NEWSから、“生成AIで資料作成”……で大失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】。とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。このニュースはITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "“生成AIで資料作成”……で大失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】",
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004310/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-23T23:00:00.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+      "body": "3本目。Publickeyから、国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所。調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して...AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+          "url": "https://www.publickey1.jp/blog/26/ai3040.html",
+          "sourceName": "Publickey",
+          "publishedAt": "2026-12-23T15:37:03.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "ChatGPT、会議中のやり取りを聞いて自ら仕事に着手 「dot」に新機能",
+      "body": "4本目。CNET Japanから、ChatGPT、会議中のやり取りを聞いて自ら仕事に着手 「dot」に新機能。会議で「資料を送ります」と約束すると、ChatGPTが先回りしてメールを下書きできるようになった。米OpenAIは12月22日（現地時間）、AIアシスタント「dot」が会議のやり取りを聞き、利用者が引き受けた仕事を手伝う機能の提供を始めたと発表した。AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "ChatGPT、会議中のやり取りを聞いて自ら仕事に着手 「dot」に新機能",
+          "url": "https://japan.cnet.com/article/35256871/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-23T22:15:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由",
+      "body": "5本目。はてなブックマーク テクノロジーから、SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由。米SpaceXは12月23日（現地時間）、ウクライナにおける衛星通信サービス「Starlink」と米政府向けの「Starshield」の運用について声明を発表した。同社は公式Xアカウントで「ウクライナでのStarlinkとStarshieldを巡る誤情報に直接対処することが重要だ。世界でSpaceXほどウクライナを支援してきた企業はない」と主張した...このニュースはITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。新機能のニュースは、競合がどこを脅威だと思っているかの裏返しでもあります。",
+      "refs": [
+        {
+          "title": "SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由",
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004358/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-23T22:43:50.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。AIエージェント、読み方はエーアイエージェント。質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。次に、TAM、SAM、SOM、読み方はタム、サム、ソム。市場規模を3段階で見る枠組みです。TAMは理論上の最大市場、SAMはそのうち自社が狙える範囲、SOMは現実的に取れる範囲を指します。「この会社はどこまで伸びうるか」を自分で見積もる道具になります。次に、ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。最後に、MRR、読み方はエムアールアール。月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。求人票を見るときは、事業フェーズを先に確認してみてください。資金調達直後なのか、黒字化を目指している段階なのかで、求められる動き方がまるで違います。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。ITmedia AI+から、日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに。生成AIを導入しても検索や文書作成の補助にとどまり、業務全体の自動化に至らない企業は多い。ITmedia AI+から、フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった。SaaStrから、SaaStr AI’s Agents Graded 1,635 B2B Products. The Toughest Would Buy Just 3.5%.TechCrunchから、Palo Alto Networks to acquire Terra Security to tackle AI security threats。TechCrunchから、Inside Anthropic, AI agents run the show and humans try to catch up。TechCrunchから、Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’。CNET Japanから、サントリー、約3000人の個人情報流出 従業員や家族約13万人分も流出の恐れ。SaaStrから、We Went From 30 AI Agents to 21, and 6 Do Most of the Work. Our Top 10 Learnings From a Full Year: The Agents #021。Hacker News フロントページから、Firecracker vs. GVisor for AI Agent Sandboxes。ITmedia NEWSから、ケンタッキー、最大1745万人分の会員情報流出か 外部データ分析サービスに不正アクセス。KFCアプリでの注文、ネット予約、クリスマス予約の店頭受け取りには影響はない。Hacker News フロントページから、Perplexity for Engineering。CNET Japanから、GMO「お名前.com」で再び不正アクセス 認証情報流出の恐れ、一部パスワードを無効化。以上です。",
+      "refs": [
+        {
+          "title": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-23T22:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-23T23:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "SaaStr AI’s Agents Graded 1,635 B2B Products. The Toughest Would Buy Just 3.5%.",
+          "url": "https://www.saastr.com/saastr-ais-agents-graded-1635-b2b-products-the-toughest-would-buy-just-3-5/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-23T15:00:37.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-23T18:12:10.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-23T18:51:10.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-23T22:19:38.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "サントリー、約3000人の個人情報流出 従業員や家族約13万人分も流出の恐れ",
+          "url": "https://japan.cnet.com/article/35256905/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-23T23:06:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "We Went From 30 AI Agents to 21, and 6 Do Most of the Work. Our Top 10 Learnings From a Full Year: The Agents #021",
+          "url": "https://www.saastr.com/we-went-from-30-ai-agents-to-21-and-6-do-most-of-the-work-our-top-10-learnings-from-a-full-year-the-agents-021/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-23T17:00:08.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-23T19:56:25.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "ケンタッキー、最大1745万人分の会員情報流出か 外部データ分析サービスに不正アクセス",
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-23T22:43:19.000Z",
+          "alsoReportedBy": [
+            "CNET Japan"
+          ]
+        },
+        {
+          "title": "Perplexity for Engineering",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-23T20:41:53.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "GMO「お名前.com」で再び不正アクセス 認証情報流出の恐れ、一部パスワードを無効化",
+          "url": "https://japan.cnet.com/article/35256909/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-23T22:47:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-23T22:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "“生成AIで資料作成”……で大失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】",
+        "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004310/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-23T23:00:00.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+        "url": "https://www.publickey1.jp/blog/26/ai3040.html",
+        "sourceName": "Publickey",
+        "publishedAt": "2026-12-23T15:37:03.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "ChatGPT、会議中のやり取りを聞いて自ら仕事に着手 「dot」に新機能",
+        "url": "https://japan.cnet.com/article/35256871/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-23T22:15:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由",
+        "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004358/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-23T22:43:50.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      }
+    ],
+    "roundup": [
+      {
+        "title": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
+        "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-23T22:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "フィジカルAIが「どうせPoCだけ」と言われる理由 成否を分けるのはロボットだけではなかった",
+        "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-23T23:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "SaaStr AI’s Agents Graded 1,635 B2B Products. The Toughest Would Buy Just 3.5%.",
+        "url": "https://www.saastr.com/saastr-ais-agents-graded-1635-b2b-products-the-toughest-would-buy-just-3-5/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-23T15:00:37.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+        "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-23T18:12:10.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-23T18:51:10.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-23T22:19:38.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "サントリー、約3000人の個人情報流出 従業員や家族約13万人分も流出の恐れ",
+        "url": "https://japan.cnet.com/article/35256905/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-23T23:06:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "We Went From 30 AI Agents to 21, and 6 Do Most of the Work. Our Top 10 Learnings From a Full Year: The Agents #021",
+        "url": "https://www.saastr.com/we-went-from-30-ai-agents-to-21-and-6-do-most-of-the-work-our-top-10-learnings-from-a-full-year-the-agents-021/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-23T17:00:08.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-23T19:56:25.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "ケンタッキー、最大1745万人分の会員情報流出か 外部データ分析サービスに不正アクセス",
+        "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-23T22:43:19.000Z",
+        "alsoReportedBy": [
+          "CNET Japan"
+        ]
+      },
+      {
+        "title": "Perplexity for Engineering",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-23T20:41:53.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "GMO「お名前.com」で再び不正アクセス 認証情報流出の恐れ、一部パスワードを無効化",
+        "url": "https://japan.cnet.com/article/35256909/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-23T22:47:00.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "ai-agent",
+      "term": "AIエージェント",
+      "reading": "エーアイエージェント",
+      "category": "AI",
+      "level": 2,
+      "definition": "質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。",
+      "interview": "2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。"
+    },
+    {
+      "id": "tam",
+      "term": "TAM / SAM / SOM",
+      "reading": "タム、サム、ソム",
+      "category": "事業モデル",
+      "level": 3,
+      "definition": "市場規模を3段階で見る枠組みです。TAMは理論上の最大市場、SAMはそのうち自社が狙える範囲、SOMは現実的に取れる範囲を指します。",
+      "interview": "「この会社はどこまで伸びうるか」を自分で見積もる道具になります。"
+    },
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    },
+    {
+      "id": "mrr",
+      "term": "MRR",
+      "reading": "エムアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。",
+      "interview": "ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 749
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 161
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 600
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 584
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 778
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 275
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 2070
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 575
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 406
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 437
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 488
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 547
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 10,
+    "fetched": 205,
+    "unique": 197,
+    "eligible": 115
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": [
+    {
+      "segmentId": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "startSec": 0,
+      "endSec": 57.54
+    },
+    {
+      "segmentId": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "細田守監督が語る「なぜ、AIの企画は面白くないのか」 アイデアの質が悪いのではなく……",
+      "startSec": 57.54,
+      "endSec": 102.66
+    },
+    {
+      "segmentId": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "“生成AIで資料作成”……で大失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り4日】",
+      "startSec": 102.66,
+      "endSec": 143.13
+    },
+    {
+      "segmentId": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+      "startSec": 143.13,
+      "endSec": 188.1
+    },
+    {
+      "segmentId": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "ChatGPT、会議中のやり取りを聞いて自ら仕事に着手 「dot」に新機能",
+      "startSec": 188.1,
+      "endSec": 228.74
+    },
+    {
+      "segmentId": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "SpaceX、ウクライナでのStarlink利用制限を認める 契約外の軍事利用が理由",
+      "startSec": 228.74,
+      "endSec": 280.57
+    },
+    {
+      "segmentId": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "startSec": 280.57,
+      "endSec": 391.32
+    },
+    {
+      "segmentId": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "startSec": 391.32,
+      "endSec": 405.5
+    },
+    {
+      "segmentId": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "startSec": 405.5,
+      "endSec": 548.91
+    },
+    {
+      "segmentId": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "startSec": 548.91,
+      "endSec": 559.38
+    }
+  ],
+  "audio": {
+    "file": "audio.wav",
+    "contentType": "audio/wav",
+    "bytes": 26850348,
+    "durationSec": 559.38
+  }
+}
