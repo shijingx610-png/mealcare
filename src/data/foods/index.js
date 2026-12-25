@@ -94,3 +94,26 @@ export function scaleFood(food, grams) {
     c: round1(food.c)
   };
 }
+
+// The label describes how many units the database's base weight represents.
+const servingPattern = /^(?:茶碗|葉|卵|もも)?(\d+(?:\.\d+)?)(?:\/([1-9]\d*))?(人前|皿分|個分|切れ|ピース|パック|セット|かけ|個|枚|本|杯|皿|袋|缶|粒|貫|房|玉|食|尾|片|束|株|丁|腹|合)(?=\s|入$|$)/;
+
+export function getFoodServing(food) {
+  const match = food?.s?.match(servingPattern);
+  if (!match || !Number.isFinite(food.g) || food.g <= 0) return null;
+  const [, numerator, denominator = 1, unit] = match;
+  const amount = Number(numerator) / Number(denominator);
+  return amount > 0 ? { amount, unit } : null;
+}
+
+export function scaleFoodAmount(food, amount, serving) {
+  const quantity = Number(amount);
+  const grams = serving ? food.g * (quantity / serving.amount) : quantity;
+  if (!Number.isFinite(grams) || grams <= 0) return null;
+
+  const scaled = scaleFood(food, grams);
+  if (![scaled.cal, scaled.p, scaled.f, scaled.c].every(Number.isFinite)) return null;
+  if (serving) scaled.s = Number(quantity.toPrecision(8)) + serving.unit;
+  else if (grams === food.g && !getFoodServing(food)) scaled.s = food.s;
+  return scaled;
+}

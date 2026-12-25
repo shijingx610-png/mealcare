@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo, useRef } from "react";
 import { RECIPES } from "./data/recipes";
-import { searchFoods, scaleFood } from "./data/foods/index.js";
+import { getFoodServing, scaleFoodAmount, searchFoods } from "./data/foods/index.js";
 
 import { GroupPanel } from "./components/GroupPanel.jsx";
 import { groupRequest, groupDraft, storeGroupDraft, currentInvite } from "./lib/groups.js";
@@ -406,7 +406,7 @@ function Cd(props){
 function Btn(props){
   var color=props.color||G,outline=props.outline||false,sm=props.sm||false,full=props.full||false;
   return (
-    <button onClick={props.onClick} style={Object.assign({
+    <button onClick={props.onClick} disabled={props.disabled} style={Object.assign({
       background:outline?'transparent':color,color:outline?color:'#000',
       fontWeight:700,border:outline?'1.5px solid '+color:'none',
       borderRadius:10,padding:sm?'6px 14px':'10px 20px',
@@ -889,7 +889,8 @@ function LogScreen(props){
   var mm=getMacros(items);
   var results=search.trim()?searchFoods(search,null,40):[];
   var [picked,setPicked]=useState(null);
-  var [pickGrams,setPickGrams]=useState('');
+  const [pickAmount, setPickAmount] = useState('');
+  const [useServing, setUseServing] = useState(false);
   var [hint,setHint]=useState('');
   const recentKey = props.memberId ? 'mc2_recent_foods:'+props.memberId : 'mc2_recent_foods';
   var [recent,setRecent]=useState(function(){return loadJSON(recentKey,[]);});
@@ -901,12 +902,29 @@ function LogScreen(props){
       return nr;
     });
   }
-  function pickFood(food){setPicked(food);setPickGrams(String(food.g||100));}
-  var pickedScaled=picked&&+pickGrams>0?scaleFood(picked,+pickGrams):null;
+  function pickFood(food) {
+    const serving = getFoodServing(food);
+    setPicked(food);
+    setUseServing(Boolean(serving));
+    setPickAmount(String(serving?.amount ?? (food.g || 100)));
+  }
+  const pickedServing = getFoodServing(picked);
+  const activeServing = useServing ? pickedServing : null;
+  const pickedScaled = picked ? scaleFoodAmount(picked, pickAmount, activeServing) : null;
+
+  function selectPortionUnit(nextUseServing) {
+    if (nextUseServing === useServing) return;
+    const grams = pickedScaled?.g;
+    const amount = nextUseServing && grams
+      ? (grams / picked.g) * pickedServing.amount
+      : grams;
+    setUseServing(nextUseServing);
+    setPickAmount(amount ? String(Number(amount.toPrecision(12))) : '');
+  }
+
   function addPicked(){
     if(!pickedScaled) return;
-    var label=+pickGrams===picked.g?picked.s:pickGrams+'g';
-    var item=Object.assign({},pickedScaled,{id:'f'+mkId(),s:label});
+    var item=Object.assign({},pickedScaled,{id:'f'+mkId()});
     rememberFood(item);
     setPicked(null);
     addFood(item);
@@ -1196,17 +1214,27 @@ function LogScreen(props){
               <div style={{textAlign:'left'}}>
                 <button onClick={function(){setPicked(null);}} style={{background:'none',border:'none',color:S,marginBottom:8,cursor:'pointer'}}>← 検索に戻る</button>
                 <div style={{color:'#fff',fontSize:16,fontWeight:800}}>{picked.n}</div>
-                <div style={{color:S,fontSize:12,marginBottom:12}}>基準：{picked.s}（{picked.g}g）＝ {picked.cal} kcal</div>
-                <div style={{display:'flex',gap:6,marginBottom:10}}>
-                  {[0.5,1,1.5,2].map(function(r){
-                    var gv=Math.round(picked.g*r);
-                    var on=+pickGrams===gv;
-                    return <button key={r} onClick={function(){setPickGrams(String(gv));}} style={{flex:1,background:on?G:N3,color:on?'#000':'#fff',border:'none',borderRadius:8,padding:'8px 4px',cursor:'pointer',fontWeight:700,fontSize:12}}>×{r}</button>;
+                <div style={{color:S,fontSize:12,marginBottom:12}}>基準：{picked.s} ／ {picked.cal} kcal</div>
+                {pickedServing && (
+                  <div className="mc-tool-tabs" role="group" aria-label="記録する単位">
+                    <button type="button" className="mc-tool-tab" aria-pressed={useServing} onClick={() => selectPortionUnit(true)}>{pickedServing.unit}で入力</button>
+                    <button type="button" className="mc-tool-tab" aria-pressed={!useServing} onClick={() => selectPortionUnit(false)}>グラムで入力</button>
+                  </div>
+                )}
+                <div className="mc-tool-tabs" role="group" aria-label="量の目安">
+                  {[0.5, 1, 1.5, 2].map(ratio => {
+                    const amount = activeServing ? activeServing.amount * ratio : Math.round(picked.g * ratio);
+                    const label = activeServing
+                      ? `${Number(amount.toPrecision(4))}${activeServing.unit}`
+                      : `×${ratio}`;
+                    return <button type="button" key={ratio} className="mc-tool-tab" aria-pressed={Number(pickAmount) === amount}
+                      onClick={() => setPickAmount(String(amount))}>{label}</button>;
                   })}
                 </div>
                 <div style={{display:'flex',alignItems:'center',gap:8,marginBottom:12}}>
-                  <input aria-label="量（g）" type="number" inputMode="numeric" value={pickGrams} onChange={function(e){setPickGrams(e.target.value);}} style={Object.assign({},inpS,{flex:1})}/>
-                  <span style={{color:S,fontSize:13}}>g</span>
+                  <input aria-label={`量（${activeServing?.unit ?? 'g'}）`} type="number" min="0" step="any" inputMode="decimal"
+                    value={pickAmount} onChange={event => setPickAmount(event.target.value)} style={{...inpS,flex:1,minWidth:0}}/>
+                  <span style={{color:S,fontSize:13}}>{activeServing?.unit ?? 'g'}</span>
                 </div>
                 {pickedScaled&&(
                   <Cd bg={N} style={{marginBottom:12,padding:12}}>
@@ -1214,7 +1242,7 @@ function LogScreen(props){
                     <div style={{color:S2,fontSize:12}}>P {pickedScaled.p}g / F {pickedScaled.f}g / C {pickedScaled.c}g</div>
                   </Cd>
                 )}
-                <Btn onClick={addPicked} full>この量で追加</Btn>
+                <Btn onClick={addPicked} disabled={!pickedScaled} full style={!pickedScaled ? {opacity:0.5,cursor:'default'} : undefined}>この量で追加</Btn>
               </div>
             )}
             {mode==='manual'&&(

@@ -1,7 +1,7 @@
 // node --test src/data/foods/foods.test.mjs
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { FOODS, searchFoods, normalize, scaleFood } from './index.js';
+import { FOODS, getFoodServing, searchFoods, normalize, scaleFood, scaleFoodAmount } from './index.js';
 
 test('データは十分な件数があり、すべての数値が正しい', function () {
   assert.ok(FOODS.length >= 900, '件数: ' + FOODS.length);
@@ -45,4 +45,39 @@ test('グラムを変えると比例して計算される', function () {
   var s = scaleFood(rice, 300);
   assert.equal(s.cal, rice.cal * 2);
   assert.equal(s.s, '300g');
+});
+
+test('食パンは枚数、おにぎりは個数で記録できる', function () {
+  const bread = FOODS.find(food => food.n === '食パン 8枚切り');
+  const riceBall = FOODS.find(food => food.n === 'ローソン おにぎり 鮭');
+  const breadServing = getFoodServing(bread);
+  const riceBallServing = getFoodServing(riceBall);
+  assert.deepEqual(breadServing, { amount: 1, unit: '枚' });
+  assert.deepEqual(riceBallServing, { amount: 1, unit: '個' });
+  assert.deepEqual(scaleFoodAmount(bread, '0.5', breadServing), {
+    ...scaleFood(bread, 22.5), s: '0.5枚',
+  });
+  assert.deepEqual(scaleFoodAmount(riceBall, '2', riceBallServing), {
+    ...scaleFood(riceBall, 210), s: '2個',
+  });
+  assert.equal(scaleFoodAmount(bread, '45').s, '45g');
+});
+
+test('基準が複数個や半分の食品でも基準量から換算する', function () {
+  const dumplings = FOODS.find(food => food.n === '冷凍餃子');
+  const tofu = FOODS.find(food => food.n === '木綿豆腐');
+  assert.deepEqual(getFoodServing(dumplings), { amount: 6, unit: '個' });
+  assert.deepEqual(getFoodServing(tofu), { amount: 0.5, unit: '丁' });
+  assert.equal(scaleFoodAmount(dumplings, '3', getFoodServing(dumplings)).g, 60);
+  assert.equal(scaleFoodAmount(tofu, '1', getFoodServing(tofu)).g, 300);
+});
+
+test('食品に個数の基準がなければグラムで記録し、不正な量は追加しない', function () {
+  const chicken = FOODS.find(food => food.n === '鶏むね肉 皮なし');
+  assert.equal(getFoodServing(chicken), null);
+  assert.deepEqual(scaleFoodAmount(chicken, '150'), scaleFood(chicken, 150));
+  assert.equal(scaleFoodAmount(chicken, ''), null);
+  assert.equal(scaleFoodAmount(chicken, '0'), null);
+  assert.equal(scaleFoodAmount(chicken, '-1'), null);
+  assert.equal(scaleFoodAmount(chicken, 'Infinity'), null);
 });
