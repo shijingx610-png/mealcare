@@ -1,0 +1,605 @@
+{
+  "id": "2026-12-06",
+  "createdAt": "2026-12-06T01:05:31.796Z",
+  "dateLabel": "12月6日（日）",
+  "durationMin": 10,
+  "estimatedMinutes": 10.8,
+  "generator": "template",
+  "title": "12月6日（日） AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月6日（日）のテックニュースをお届けします。今日の見出しは5本です。1つ目、AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し。2つ目、OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し 未公開AIの試験で暗号に弱点。3つ目、Joint statement from Anthropic and OpenAI on recent advances in cryptography。4つ目、OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’。5つ目、Joint statement from OpenAI and Anthropic on recent advances in cryptography。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "body": "1本目。ITmedia AI+から、AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し。AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。このニュースははてなブックマーク テクノロジーとITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+          "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-05T22:42:25.000Z",
+          "alsoReportedBy": [
+            "はてなブックマーク テクノロジー",
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し 未公開AIの試験で暗号に弱点",
+      "body": "2本目。CNET Japanから、OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し 未公開AIの試験で暗号に弱点。OpenAIとAnthropicは12月5日、将来の量子コンピューターでも解読が難しいとされる「耐量子暗号」への自社システムの移行を、数年先の予定から2027年上期に前倒しすると発表した。重要なシステムはさらに早く移行を終えるとしている。AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し 未公開AIの試験で暗号に弱点",
+          "url": "https://japan.cnet.com/article/35255897/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-06T00:44:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "body": "3本目。はてなブックマーク テクノロジーから、Joint statement from Anthropic and OpenAI on recent advances in cryptography。In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.このニュースはHacker News フロントページでも同時に取り上げられています。それだけ注目度が高い話題です。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-05T17:58:29.000Z",
+          "alsoReportedBy": [
+            "Hacker News フロントページ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "body": "4本目。TechCrunchから、OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’。AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。英語の記事です。見出しだけ先に押さえておいて、日本語の続報が出たら詳しく確認するのがおすすめです。",
+      "refs": [
+        {
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-05T20:22:40.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "body": "5本目。OpenAI Newsから、Joint statement from OpenAI and Anthropic on recent advances in cryptography。このニュースはOpenAI Newsとはてなブックマーク テクノロジーでも同時に取り上げられています。それだけ注目度が高い話題です。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。英語の記事です。見出しだけ先に押さえておいて、日本語の続報が出たら詳しく確認するのがおすすめです。",
+      "refs": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "sourceName": "OpenAI News",
+          "publishedAt": "2026-12-05T09:00:00.000Z",
+          "alsoReportedBy": [
+            "OpenAI News",
+            "はてなブックマーク テクノロジー"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。次に、MRR、読み方はエムアールアール。月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。次に、チャーンレート、読み方はチャーンレート。解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。最後に、LTV、読み方はエルティーブイ。顧客生涯価値。1人の顧客が取引を始めてから終わるまでに、合計でいくら払ってくれるかの見込み額です。LTVは「長く使ってもらえるか」の裏返し。プロダクトの良さを金額に翻訳した数字だと考えると腹落ちします。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。志望動機は「業界が伸びているから」だけだと弱くなります。どのニュースを見て何を面白いと思ったのか、具体的な一本があると説得力が変わります。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。Hacker News フロントページから、The bitter lesson for agent memory。TechCrunchから、YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts。Hacker News フロントページから、Brazil Sends Google the Bill for YouTube's Fake AI Doctors。Hacker News フロントページから、\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models。はてなブックマーク テクノロジーから、AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法。TechCrunchから、Jensen Huang does not recall。はてなブックマーク テクノロジーから、【速報】ユーチューブ、AI生成楽曲を収益対象外に。SaaStrから、SaaStr AI App of the Week: Avature Cortex Runs Your Recruiting Agents. And Shows IT What Each One Actually Costs。CNET Japanから、109シネマズ、不正アクセスで12月7日は原則休館 4館で羽生結弦さんの公演映像のみ上映。CNET Japanから、約20億個の星が描く天の川の新地図 宇宙望遠鏡「ガイア」で観測。ITmedia AI+から、ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定。ローソンはロボットを使用して調理したラーメンを販売する。以上です。",
+      "refs": [
+        {
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-06T00:06:28.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-05T18:51:03.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-05T21:20:56.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-05T22:28:18.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
+          "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-05T13:14:41.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Jensen Huang does not recall",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-05T16:45:11.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "【速報】ユーチューブ、AI生成楽曲を収益対象外に",
+          "url": "https://www.47news.jp/15335759.html",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-05T15:04:19.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "SaaStr AI App of the Week: Avature Cortex Runs Your Recruiting Agents. And Shows IT What Each One Actually Costs",
+          "url": "https://www.saastr.com/saastr-ai-app-of-the-week-avature-cortex-runs-your-recruiting-agents-and-shows-it-what-each-one-actually-costs/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-05T12:00:28.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "109シネマズ、不正アクセスで12月7日は原則休館 4館で羽生結弦さんの公演映像のみ上映",
+          "url": "https://japan.cnet.com/article/35255871/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-05T02:10:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "約20億個の星が描く天の川の新地図 宇宙望遠鏡「ガイア」で観測",
+          "url": "https://japan.cnet.com/article/35255874/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-05T01:10:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-04T23:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+        "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-05T22:42:25.000Z",
+        "alsoReportedBy": [
+          "はてなブックマーク テクノロジー",
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し 未公開AIの試験で暗号に弱点",
+        "url": "https://japan.cnet.com/article/35255897/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-06T00:44:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-05T17:58:29.000Z",
+        "alsoReportedBy": [
+          "Hacker News フロントページ"
+        ]
+      },
+      {
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-05T20:22:40.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "sourceName": "OpenAI News",
+        "publishedAt": "2026-12-05T09:00:00.000Z",
+        "alsoReportedBy": [
+          "OpenAI News",
+          "はてなブックマーク テクノロジー"
+        ]
+      }
+    ],
+    "roundup": [
+      {
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-06T00:06:28.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+        "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-05T18:51:03.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-05T21:20:56.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides – 15 Models",
+        "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-05T22:28:18.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
+        "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-05T13:14:41.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Jensen Huang does not recall",
+        "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-05T16:45:11.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "【速報】ユーチューブ、AI生成楽曲を収益対象外に",
+        "url": "https://www.47news.jp/15335759.html",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-05T15:04:19.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "SaaStr AI App of the Week: Avature Cortex Runs Your Recruiting Agents. And Shows IT What Each One Actually Costs",
+        "url": "https://www.saastr.com/saastr-ai-app-of-the-week-avature-cortex-runs-your-recruiting-agents-and-shows-it-what-each-one-actually-costs/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-05T12:00:28.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "109シネマズ、不正アクセスで12月7日は原則休館 4館で羽生結弦さんの公演映像のみ上映",
+        "url": "https://japan.cnet.com/article/35255871/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-05T02:10:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "約20億個の星が描く天の川の新地図 宇宙望遠鏡「ガイア」で観測",
+        "url": "https://japan.cnet.com/article/35255874/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-05T01:10:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+        "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-04T23:00:00.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    },
+    {
+      "id": "mrr",
+      "term": "MRR",
+      "reading": "エムアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。",
+      "interview": "ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。"
+    },
+    {
+      "id": "churn",
+      "term": "チャーンレート",
+      "reading": "チャーンレート",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。",
+      "interview": "「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。"
+    },
+    {
+      "id": "ltv",
+      "term": "LTV",
+      "reading": "エルティーブイ",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "顧客生涯価値。1人の顧客が取引を始めてから終わるまでに、合計でいくら払ってくれるかの見込み額です。",
+      "interview": "LTVは「長く使ってもらえるか」の裏返し。プロダクトの良さを金額に翻訳した数字だと考えると腹落ちします。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 611
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 158
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 989
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 954
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 617
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 480
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1581
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 937
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 645
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 672
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1060
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 940
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 10,
+    "fetched": 205,
+    "unique": 190,
+    "eligible": 60
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": [
+    {
+      "segmentId": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "startSec": 0,
+      "endSec": 57.86
+    },
+    {
+      "segmentId": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "startSec": 57.86,
+      "endSec": 117.48
+    },
+    {
+      "segmentId": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し 未公開AIの試験で暗号に弱点",
+      "startSec": 117.48,
+      "endSec": 158.31
+    },
+    {
+      "segmentId": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "startSec": 158.31,
+      "endSec": 199.79
+    },
+    {
+      "segmentId": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "startSec": 199.79,
+      "endSec": 226.85
+    },
+    {
+      "segmentId": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "startSec": 226.85,
+      "endSec": 262.49
+    },
+    {
+      "segmentId": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "startSec": 262.49,
+      "endSec": 370.07
+    },
+    {
+      "segmentId": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "startSec": 370.07,
+      "endSec": 383.35
+    },
+    {
+      "segmentId": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "startSec": 383.35,
+      "endSec": 492.97
+    },
+    {
+      "segmentId": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "startSec": 492.97,
+      "endSec": 503.45
+    }
+  ],
+  "audio": {
+    "file": "audio.wav",
+    "contentType": "audio/wav",
+    "bytes": 24165420,
+    "durationSec": 503.45
+  }
+}

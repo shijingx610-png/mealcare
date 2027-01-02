@@ -1,0 +1,621 @@
+{
+  "id": "2026-12-30",
+  "createdAt": "2026-12-30T00:53:17.683Z",
+  "dateLabel": "12月30日（水）",
+  "durationMin": 10,
+  "estimatedMinutes": 10.7,
+  "generator": "template",
+  "title": "12月30日（水） Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出 ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月30日（水）のテックニュースをお届けします。今日の見出しは5本です。1つ目、Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出。2つ目、Unauthorized exfiltration from a testing environment。3つ目、OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能。4つ目、「マイナポータル」不正アクセス、死角はどこにあったのか。5つ目、The 18 top logistics and industrial startups from Disrupt Startup Battlefield。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "body": "1本目。ITmedia AI+から、Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出。Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。このニュースははてなブックマーク テクノロジーとITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-29T22:29:31.000Z",
+          "alsoReportedBy": [
+            "はてなブックマーク テクノロジー",
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "Unauthorized exfiltration from a testing environment",
+      "body": "2本目。はてなブックマーク テクノロジーから、Unauthorized exfiltration from a testing environment。Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemin…このニュースはHacker News フロントページでも同時に取り上げられています。それだけ注目度が高い話題です。インフラのニュースは、コスト構造の変化として効いてくることが多い領域です。",
+      "refs": [
+        {
+          "title": "Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-29T14:54:12.000Z",
+          "alsoReportedBy": [
+            "Hacker News フロントページ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能",
+      "body": "3本目。CNET Japanから、OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能。米OpenAIは、AI開発ツール「Codex」を使ってiPhoneだけでiPhone向けアプリを作り、ブラウザー上で動作を試せる機能を発表した。動作確認のためにMacの開発環境「Xcode」を用意する必要はない。ただし、実際に端末にインストールできるアプリにするには引き続きMacが必要だ。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能",
+          "url": "https://japan.cnet.com/article/35257138/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-29T21:51:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "「マイナポータル」不正アクセス、死角はどこにあったのか",
+      "body": "4本目。ITmedia NEWSから、「マイナポータル」不正アクセス、死角はどこにあったのか。マイナポータルから利用する申請システムが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性がある。侵入経路や手法は明かされていないが、マイナンバー制度やマイナンバーカードの仕組みとは分けて考える必要がありそうだ。どこに死角があったのか。デジタル庁の公表内容を手掛かりに考える。事故のニュースは、裏返すと「何を備えていれば防げたか」の教材になります。",
+      "refs": [
+        {
+          "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
+          "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-29T08:12:13.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "body": "5本目。TechCrunchから、The 18 top logistics and industrial startups from Disrupt Startup Battlefield。このニュースはTechCrunchでも同時に取り上げられています。それだけ注目度が高い話題です。スタートアップの動きは、業界がこれから向かう方向の先行指標になります。英語の記事です。見出しだけ先に押さえておいて、日本語の続報が出たら詳しく確認するのがおすすめです。",
+      "refs": [
+        {
+          "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-29T16:00:00.000Z",
+          "alsoReportedBy": [
+            "TechCrunch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。次に、MRR、読み方はエムアールアール。月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。次に、チャーンレート、読み方はチャーンレート。解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。最後に、LTV、読み方はエルティーブイ。顧客生涯価値。1人の顧客が取引を始めてから終わるまでに、合計でいくら払ってくれるかの見込み額です。LTVは「長く使ってもらえるか」の裏返し。プロダクトの良さを金額に翻訳した数字だと考えると腹落ちします。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。志望動機は「業界が伸びているから」だけだと弱くなります。どのニュースを見て何を面白いと思ったのか、具体的な一本があると説得力が変わります。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。ITmedia AI+から、米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で。ITmedia AI+から、【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説。2026年は「AI」が大きな話題となった。はてなブックマーク テクノロジーから、Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査 - 日本経済新聞。TechCrunchから、We dug, we pestered, we published: our favorite scoops of 2026。TechCrunchから、Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture。Google AI ブログから、60 of our biggest announcements in 2026。CNET Japanから、AIが会社を経営し、自ら稼いだお金で動き続ける Microsoft AIのCEOが2027年の15の予測。はてなブックマーク テクノロジーから、グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表（ビジネス＋IT） - Yahoo!ニュース。Hacker News フロントページから、How Postgres Gets Developed。Hacker News フロントページから、Why is everyone making the same game?SaaStrから、We Grew Revenue 60% This Year With 3 Humans and 21 Agents. What Worked, What Didn’t, and What Changed.Hacker News フロントページから、ConfusedTCP: Linux remote kernel memory corruption on default configuration。以上です。",
+      "refs": [
+        {
+          "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-30T00:00:20.000Z",
+          "alsoReportedBy": [
+            "CNET Japan"
+          ]
+        },
+        {
+          "title": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-29T23:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査 - 日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-29T16:55:56.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-29T23:23:56.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-30T00:02:26.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "60 of our biggest announcements in 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "sourceName": "Google AI ブログ",
+          "publishedAt": "2026-12-29T15:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "AIが会社を経営し、自ら稼いだお金で動き続ける Microsoft AIのCEOが2027年の15の予測",
+          "url": "https://japan.cnet.com/article/35257141/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-30T00:32:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表（ビジネス＋IT） - Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-29T16:45:14.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "How Postgres Gets Developed",
+          "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-29T20:16:18.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Why is everyone making the same game?",
+          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-29T22:09:08.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "We Grew Revenue 60% This Year With 3 Humans and 21 Agents. What Worked, What Didn’t, and What Changed.",
+          "url": "https://www.saastr.com/we-grew-revenue-60-this-year-with-3-humans-and-21-agents-what-worked-what-didnt-and-what-changed/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-29T15:00:48.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-29T20:17:47.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+        "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-29T22:29:31.000Z",
+        "alsoReportedBy": [
+          "はてなブックマーク テクノロジー",
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "Unauthorized exfiltration from a testing environment",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-29T14:54:12.000Z",
+        "alsoReportedBy": [
+          "Hacker News フロントページ"
+        ]
+      },
+      {
+        "title": "OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能",
+        "url": "https://japan.cnet.com/article/35257138/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-29T21:51:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "「マイナポータル」不正アクセス、死角はどこにあったのか",
+        "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-29T08:12:13.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-29T16:00:00.000Z",
+        "alsoReportedBy": [
+          "TechCrunch"
+        ]
+      }
+    ],
+    "roundup": [
+      {
+        "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+        "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-30T00:00:20.000Z",
+        "alsoReportedBy": [
+          "CNET Japan"
+        ]
+      },
+      {
+        "title": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-29T23:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出 FBIは捜査 - 日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-29T16:55:56.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-29T23:23:56.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-30T00:02:26.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "60 of our biggest announcements in 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+        "sourceName": "Google AI ブログ",
+        "publishedAt": "2026-12-29T15:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "AIが会社を経営し、自ら稼いだお金で動き続ける Microsoft AIのCEOが2027年の15の予測",
+        "url": "https://japan.cnet.com/article/35257141/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-30T00:32:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表（ビジネス＋IT） - Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-29T16:45:14.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "How Postgres Gets Developed",
+        "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-29T20:16:18.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Why is everyone making the same game?",
+        "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-29T22:09:08.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "We Grew Revenue 60% This Year With 3 Humans and 21 Agents. What Worked, What Didn’t, and What Changed.",
+        "url": "https://www.saastr.com/we-grew-revenue-60-this-year-with-3-humans-and-21-agents-what-worked-what-didnt-and-what-changed/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-29T15:00:48.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-29T20:17:47.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    },
+    {
+      "id": "mrr",
+      "term": "MRR",
+      "reading": "エムアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。",
+      "interview": "ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。"
+    },
+    {
+      "id": "churn",
+      "term": "チャーンレート",
+      "reading": "チャーンレート",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。",
+      "interview": "「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。"
+    },
+    {
+      "id": "ltv",
+      "term": "LTV",
+      "reading": "エルティーブイ",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "顧客生涯価値。1人の顧客が取引を始めてから終わるまでに、合計でいくら払ってくれるかの見込み額です。",
+      "interview": "LTVは「長く使ってもらえるか」の裏返し。プロダクトの良さを金額に翻訳した数字だと考えると腹落ちします。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 660
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 204
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 666
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 739
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 660
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 458
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1419
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 706
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 429
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 454
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 4729
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 627
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 10,
+    "fetched": 205,
+    "unique": 193,
+    "eligible": 84
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": [
+    {
+      "segmentId": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "startSec": 0,
+      "endSec": 44.16
+    },
+    {
+      "segmentId": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
+      "startSec": 44.16,
+      "endSec": 101.57
+    },
+    {
+      "segmentId": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "Unauthorized exfiltration from a testing environment",
+      "startSec": 101.57,
+      "endSec": 141.14
+    },
+    {
+      "segmentId": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能",
+      "startSec": 141.14,
+      "endSec": 182.36
+    },
+    {
+      "segmentId": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "「マイナポータル」不正アクセス、死角はどこにあったのか",
+      "startSec": 182.36,
+      "endSec": 218.27
+    },
+    {
+      "segmentId": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "startSec": 218.27,
+      "endSec": 248.67
+    },
+    {
+      "segmentId": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "startSec": 248.67,
+      "endSec": 356.26
+    },
+    {
+      "segmentId": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "startSec": 356.26,
+      "endSec": 369.54
+    },
+    {
+      "segmentId": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "startSec": 369.54,
+      "endSec": 505.09
+    },
+    {
+      "segmentId": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "startSec": 505.09,
+      "endSec": 515.56
+    }
+  ],
+  "audio": {
+    "file": "audio.wav",
+    "contentType": "audio/wav",
+    "bytes": 24747052,
+    "durationSec": 515.56
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "id": "2026-12-13",
+  "createdAt": "2026-12-13T08:03:20.624Z",
+  "dateLabel": "12月13日（日）",
+  "durationMin": 10,
+  "estimatedMinutes": 10.5,
+  "generator": "template",
+  "title": "12月13日（日） Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開 ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月13日（日）のテックニュースをお届けします。今日の見出しは5本です。1つ目、Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開。2つ目、令和バブルと「好きなことで生きていく」時代の終焉｜Vege。3つ目、ANA、不正アクセスの試みを確認 特典航空券の予約やANA Payへのチャージ停止。4つ目、Premiereのカラーモードに込められたカラリストの矜持 プロダクト マネージャーに聞く、直感的グレーディングとは。5つ目、Google may have paused its work with data labeling startup Mercor。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "body": "1本目。ITmedia AI+から、Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開。Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。このニュースははてなブックマーク テクノロジーとITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+          "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-12T22:57:07.000Z",
+          "alsoReportedBy": [
+            "はてなブックマーク テクノロジー",
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "令和バブルと「好きなことで生きていく」時代の終焉｜Vege",
+      "body": "2本目。はてなブックマーク テクノロジーから、令和バブルと「好きなことで生きていく」時代の終焉｜Vege。実にここ20年近くだ。世界経済は2008年のリーマンショック以降、本格的で長期的な景気後退を経験していない。2020年のコロナショックは空前の金融緩和と財政出動によって数ヶ月でV字回復し、その後はAIバブルにかけてとてつもない流動性が何度も市場に供給された。金利はようやく上がってきたものの、企業業績も雇用も強...AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "令和バブルと「好きなことで生きていく」時代の終焉｜Vege",
+          "url": "https://note.com/clever_toucan166/n/nabf0bf954881",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-13T06:29:27.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "ANA、不正アクセスの試みを確認 特典航空券の予約やANA Payへのチャージ停止",
+      "body": "3本目。CNET Japanから、ANA、不正アクセスの試みを確認 特典航空券の予約やANA Payへのチャージ停止。全日本空輸（ANA）は12月13日、一部のシステムで不正アクセスの試みを検知したため、「ANAマイレージクラブ」の会員向けサービスを一時停止していると発表した。12日から、マイルで交換する特典航空券の予約や、スマートフォン決済サービス「ANA Pay」へのチャージができなくなっている。国内の動きは、実際に面接で話題に出しやすいという実用的な利点があります。",
+      "refs": [
+        {
+          "title": "ANA、不正アクセスの試みを確認 特典航空券の予約やANA Payへのチャージ停止",
+          "url": "https://japan.cnet.com/article/35256277/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-13T05:08:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "Premiereのカラーモードに込められたカラリストの矜持 プロダクト マネージャーに聞く、直感的グレーディングとは",
+      "body": "4本目。ITmedia NEWSから、Premiereのカラーモードに込められたカラリストの矜持 プロダクト マネージャーに聞く、直感的グレーディングとは。映像のプロは、3つのパラメータを同時に動かす色調整に慣れている。だがPremiere 27.0で正式搭載されたカラーモードは、マウスの2軸で操る独特の作りだ。一見シンプルすぎて、どう使えば効率的なのかも見えにくい。来日したAdobeのハークマン氏に聞くと、多くの人が慣れた手順とは逆の使い方を勧めるという。目盛りのない波形表示にも、明確な目的があった。巨大企業の判断は、取引先や下流のサービスにそのまま波及します。",
+      "refs": [
+        {
+          "title": "Premiereのカラーモードに込められたカラリストの矜持 プロダクト マネージャーに聞く、直感的グレーディングとは",
+          "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-12T14:58:14.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "Google may have paused its work with data labeling startup Mercor",
+      "body": "5本目。TechCrunchから、Google may have paused its work with data labeling startup Mercor。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。スタートアップの動きは、業界がこれから向かう方向の先行指標になります。英語の記事です。見出しだけ先に押さえておいて、日本語の続報が出たら詳しく確認するのがおすすめです。",
+      "refs": [
+        {
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-12T20:50:56.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。次に、MRR、読み方はエムアールアール。月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。次に、チャーンレート、読み方はチャーンレート。解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。最後に、LTV、読み方はエルティーブイ。顧客生涯価値。1人の顧客が取引を始めてから終わるまでに、合計でいくら払ってくれるかの見込み額です。LTVは「長く使ってもらえるか」の裏返し。プロダクトの良さを金額に翻訳した数字だと考えると腹落ちします。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。知らない用語が出てきたら、その場で調べるより一度メモして夜にまとめて潰すほうが続きます。完璧に理解しようとしないことが、続けるコツです。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。はてなブックマーク テクノロジーから、GitHub - google/mecari: Japanese pronunciation and pitch-accent predictor。Hacker News フロントページから、Memory safe C and C++, checked at compile time。Hacker News フロントページから、Extracting Smart Home Device Firmware with Electromagnetic Fault Injection。Hacker News フロントページから、Ask HN: What Are You Optimistic About?CNET Japanから、AIがAIを改良する「再帰的自己改善」に現実味 Anthropic、次期モデルの学習延期。はてなブックマーク テクノロジーから、データセンターの存在を感じに行く - 層の狭間で。これはウェブサステナビリティAdvent Calendarの13日目の記事です。TechCrunchから、OpenAI reportedly sees major revenue slowdown。TechCrunchから、Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers。CNET Japanから、大刷新「iPhone 20 Pro」、外観維持「iPhone 19 Pro」が同時登場か 10年前と同じ戦略。SaaStrから、It Took Us 1,600 Hours to Build Our AI VP of Revenue. Who on Your Team Has 1,600 Hours?SaaStrから、SaaStr AI App of the Week: Zamp. One Tax Professional Now Does the Work of 12, and Zamp Pays the Penalty If It Gets a Filing Wrong。以上です。",
+      "refs": [
+        {
+          "title": "GitHub - google/mecari: Japanese pronunciation and pitch-accent predictor",
+          "url": "https://github.com/google/mecari",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-13T01:49:29.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Memory safe C and C++, checked at compile time",
+          "url": "https://safe-c-project.github.io/",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-13T05:21:47.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+          "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-13T04:34:55.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Ask HN: What Are You Optimistic About?",
+          "url": "https://news.ycombinator.com/item?id=50872798",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-13T04:16:47.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "AIがAIを改良する「再帰的自己改善」に現実味 Anthropic、次期モデルの学習延期",
+          "url": "https://japan.cnet.com/article/35256267/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-12T22:20:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "データセンターの存在を感じに行く - 層の狭間で",
+          "url": "https://ymrl-dev.hateblo.jp/entry/2026/12/13/100000",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-13T01:36:45.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-12T17:27:55.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-12T18:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "大刷新「iPhone 20 Pro」、外観維持「iPhone 19 Pro」が同時登場か 10年前と同じ戦略",
+          "url": "https://japan.cnet.com/article/35256268/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-12T22:10:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "It Took Us 1,600 Hours to Build Our AI VP of Revenue. Who on Your Team Has 1,600 Hours?",
+          "url": "https://www.saastr.com/it-took-us-1600-hours-to-build-our-ai-vp-of-revenue-who-on-your-team-has-1600-hours/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-12T15:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "SaaStr AI App of the Week: Zamp. One Tax Professional Now Does the Work of 12, and Zamp Pays the Penalty If It Gets a Filing Wrong",
+          "url": "https://www.saastr.com/saastr-ai-app-of-the-week-zamp-one-tax-professional-now-does-the-work-of-12-and-zamp-pays-the-penalty-if-it-gets-a-filing-wrong/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-12T12:00:50.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+        "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-12T22:57:07.000Z",
+        "alsoReportedBy": [
+          "はてなブックマーク テクノロジー",
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "令和バブルと「好きなことで生きていく」時代の終焉｜Vege",
+        "url": "https://note.com/clever_toucan166/n/nabf0bf954881",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-13T06:29:27.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "ANA、不正アクセスの試みを確認 特典航空券の予約やANA Payへのチャージ停止",
+        "url": "https://japan.cnet.com/article/35256277/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-13T05:08:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Premiereのカラーモードに込められたカラリストの矜持 プロダクト マネージャーに聞く、直感的グレーディングとは",
+        "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003957/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-12T14:58:14.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-12T20:50:56.000Z",
+        "alsoReportedBy": []
+      }
+    ],
+    "roundup": [
+      {
+        "title": "GitHub - google/mecari: Japanese pronunciation and pitch-accent predictor",
+        "url": "https://github.com/google/mecari",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-13T01:49:29.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Memory safe C and C++, checked at compile time",
+        "url": "https://safe-c-project.github.io/",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-13T05:21:47.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+        "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-13T04:34:55.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Ask HN: What Are You Optimistic About?",
+        "url": "https://news.ycombinator.com/item?id=50872798",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-13T04:16:47.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "AIがAIを改良する「再帰的自己改善」に現実味 Anthropic、次期モデルの学習延期",
+        "url": "https://japan.cnet.com/article/35256267/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-12T22:20:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "データセンターの存在を感じに行く - 層の狭間で",
+        "url": "https://ymrl-dev.hateblo.jp/entry/2026/12/13/100000",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-13T01:36:45.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-12T17:27:55.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-12T18:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "大刷新「iPhone 20 Pro」、外観維持「iPhone 19 Pro」が同時登場か 10年前と同じ戦略",
+        "url": "https://japan.cnet.com/article/35256268/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-12T22:10:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "It Took Us 1,600 Hours to Build Our AI VP of Revenue. Who on Your Team Has 1,600 Hours?",
+        "url": "https://www.saastr.com/it-took-us-1600-hours-to-build-our-ai-vp-of-revenue-who-on-your-team-has-1600-hours/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-12T15:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "SaaStr AI App of the Week: Zamp. One Tax Professional Now Does the Work of 12, and Zamp Pays the Penalty If It Gets a Filing Wrong",
+        "url": "https://www.saastr.com/saastr-ai-app-of-the-week-zamp-one-tax-professional-now-does-the-work-of-12-and-zamp-pays-the-penalty-if-it-gets-a-filing-wrong/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-12T12:00:50.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    },
+    {
+      "id": "mrr",
+      "term": "MRR",
+      "reading": "エムアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。",
+      "interview": "ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。"
+    },
+    {
+      "id": "churn",
+      "term": "チャーンレート",
+      "reading": "チャーンレート",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。",
+      "interview": "「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。"
+    },
+    {
+      "id": "ltv",
+      "term": "LTV",
+      "reading": "エルティーブイ",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "顧客生涯価値。1人の顧客が取引を始めてから終わるまでに、合計でいくら払ってくれるかの見込み額です。",
+      "interview": "LTVは「長く使ってもらえるか」の裏返し。プロダクトの良さを金額に翻訳した数字だと考えると腹落ちします。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 673
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 141
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 199
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 93
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 591
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 227
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1401
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://thebridge.jp/feed",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 84
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 63
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 77
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 7351
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 82
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 11,
+    "fetched": 225,
+    "unique": 211,
+    "eligible": 59
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": [
+    {
+      "segmentId": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "startSec": 0,
+      "endSec": 50.17
+    },
+    {
+      "segmentId": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "startSec": 50.17,
+      "endSec": 110.57
+    },
+    {
+      "segmentId": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "令和バブルと「好きなことで生きていく」時代の終焉｜Vege",
+      "startSec": 110.57,
+      "endSec": 155.25
+    },
+    {
+      "segmentId": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "ANA、不正アクセスの試みを確認 特典航空券の予約やANA Payへのチャージ停止",
+      "startSec": 155.25,
+      "endSec": 197.98
+    },
+    {
+      "segmentId": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "Premiereのカラーモードに込められたカラリストの矜持 プロダクト マネージャーに聞く、直感的グレーディングとは",
+      "startSec": 197.98,
+      "endSec": 243.36
+    },
+    {
+      "segmentId": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "Google may have paused its work with data labeling startup Mercor",
+      "startSec": 243.36,
+      "endSec": 273.41
+    },
+    {
+      "segmentId": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "startSec": 273.41,
+      "endSec": 380.99
+    },
+    {
+      "segmentId": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "startSec": 380.99,
+      "endSec": 393.33
+    },
+    {
+      "segmentId": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "startSec": 393.33,
+      "endSec": 510.3
+    },
+    {
+      "segmentId": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "startSec": 510.3,
+      "endSec": 520.78
+    }
+  ],
+  "audio": {
+    "file": "audio.wav",
+    "contentType": "audio/wav",
+    "bytes": 24997420,
+    "durationSec": 520.78
+  }
+}

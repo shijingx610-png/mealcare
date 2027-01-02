@@ -1,0 +1,543 @@
+{
+  "id": "2026-12-22",
+  "createdAt": "2026-12-22T23:55:40.005Z",
+  "dateLabel": "12月22日（火）",
+  "durationMin": 10,
+  "estimatedMinutes": 10.6,
+  "generator": "template",
+  "title": "12月22日（火） Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月22日（火）のテックニュースをお届けします。今日の見出しは5本です。1つ目、Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず。2つ目、「Claude」、別のプロジェクトに質問できるように 回答をその場で表示。3つ目、”こっそり持ち込みAI”のリスク 漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】。4つ目、AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も。5つ目、Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+      "body": "1本目。ITmedia AI+から、Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず。Anthropicは、AIの再帰的自己改善（RSI）への“速度制限”として、新モデル「Model 8」を14日間、能力向上研究に使わなかった試行結果を発表した。該当利用は約0.3％にとどまり、前モデルの約12％から大幅に減った。一方、開発減速の実効性を疑問視する報道や研究者の指摘もある。このニュースはITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+          "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-22T22:01:37.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "「Claude」、別のプロジェクトに質問できるように 回答をその場で表示",
+      "body": "2本目。CNET Japanから、「Claude」、別のプロジェクトに質問できるように 回答をその場で表示。米Anthropicは12月22日（現地時間）、AI「Claude」で自分の別のプロジェクトに質問し、作業中のチャットで回答を受け取れるようになったと発表した。個人向けの有料プラン「Pro」「Max」「Ultra」の利用者を対象に、Claudeアプリでベータ版を提供している。AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "「Claude」、別のプロジェクトに質問できるように 回答をその場で表示",
+          "url": "https://japan.cnet.com/article/35256819/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-22T23:01:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "”こっそり持ち込みAI”のリスク 漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
+      "body": "3本目。ITmedia NEWSから、”こっそり持ち込みAI”のリスク 漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】。とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。このニュースはITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "”こっそり持ち込みAI”のリスク 漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
+          "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-22T23:00:00.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
+      "body": "4本目。はてなブックマーク テクノロジーから、AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も。スマートバンク（東京都品川区）は12月22日、AIエージェント専用のプリペイドカード「ワンバンク AIカード」の提供開始から約2週間の利用実態を発表した。日用品や食品などの購入をAIに任せる使い方が目立つ一方、AIが決済を終えられないケースも見えてきた。このニュースはITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
+          "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-22T10:32:05.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+      "body": "5本目。Publickeyから、Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に。Amazon Web Services（AWS）は、事実上制限のないスケーラブルなPostgreSQL互換の大規模分散データベースをサーバレスで提供する「Amazon Aurora DSQL」の新機能として、ナノ秒単位で時刻を指定できるポイ...クラウド基盤の話は、その上で動くサービス全部に影響します。地味ですが土台の話です。",
+      "refs": [
+        {
+          "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+          "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+          "sourceName": "Publickey",
+          "publishedAt": "2026-12-22T15:27:01.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。AIエージェント、読み方はエーアイエージェント。質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。次に、ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。次に、MRR、読み方はエムアールアール。月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。最後に、チャーンレート、読み方はチャーンレート。解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。未経験からの転職で効くのは、知識の量より「業界の話題に自分の言葉で反応できること」です。毎朝5分の積み重ねが、そのまま面接の地力になります。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。SaaStrから、20VC x SaaStr: The 2026 Startup Awards. Karp vs. Dario, Snowflake’s Comeback, and Why the Best B2B Agent We Used Is One We Built。TechCrunchから、Friend’s AI pendant now does errands — for a whopping $999 a month。ITmedia AI+から、データセンターのために「人工太陽」をつくるのか？ 細田守監督と核融合ベンチャーCEOが描く、人類の次章。ITmedia AI+から、“AI覆面調査員”が探るサイバー犯罪者取引 横浜国大セキュリティ研究で見えた闇市場の実態。CNET Japanから、Claude、推論の記録から情報を省こうとした事例328件 規則違反を隠そうとしたケースも。Hacker News フロントページから、Google got Gemini back to the frontier。CNET Japanから、OpenAI、ナビエ・ストークスを解いた「AIエージェント1万体」の実験を6週間停止 制御しきれない懸念で。SaaStrから、We Graded 1,436 B2B Apps With 5 AI Agents. Most Are Not Built for the Buyer That Is Coming.Hacker News フロントページから、Mistral launching new Max-Tier: $1.8k in Vibe usage。Hacker News フロントページから、Anthropic is speedrunning the \"trust\" problem。TechCrunchから、Have your Muse talk to my Muse, and we’ll get something on the calendar。ITmedia NEWSから、NHK ONEに不正アクセス、個人情報1871件流出 パスワードが不正に再設定される。以上です。",
+      "refs": [
+        {
+          "title": "20VC x SaaStr: The 2026 Startup Awards. Karp vs. Dario, Snowflake’s Comeback, and Why the Best B2B Agent We Used Is One We Built",
+          "url": "https://www.saastr.com/20vc-x-saastr-the-2026-startup-awards-karp-vs-dario-snowflakes-comeback-and-why-the-best-b2b-agent-we-used-is-one-we-built/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-22T15:35:27.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-22T21:13:30.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "データセンターのために「人工太陽」をつくるのか？ 細田守監督と核融合ベンチャーCEOが描く、人類の次章",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-22T22:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "“AI覆面調査員”が探るサイバー犯罪者取引 横浜国大セキュリティ研究で見えた闇市場の実態",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-22T22:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Claude、推論の記録から情報を省こうとした事例328件 規則違反を隠そうとしたケースも",
+          "url": "https://japan.cnet.com/article/35256825/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-22T23:30:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Google got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-22T19:47:35.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "OpenAI、ナビエ・ストークスを解いた「AIエージェント1万体」の実験を6週間停止 制御しきれない懸念で",
+          "url": "https://japan.cnet.com/article/35256818/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-22T23:20:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "We Graded 1,436 B2B Apps With 5 AI Agents. Most Are Not Built for the Buyer That Is Coming.",
+          "url": "https://www.saastr.com/we-graded-1436-b2b-apps-with-5-ai-agents-most-are-not-built-for-the-buyer-that-is-coming/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-22T15:00:57.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+          "url": "https://mistral.ai/pricing/",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-22T22:02:33.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Anthropic is speedrunning the \"trust\" problem",
+          "url": "https://news.ycombinator.com/item?id=51010557",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-22T18:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-22T15:45:15.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "NHK ONEに不正アクセス、個人情報1871件流出 パスワードが不正に再設定される",
+          "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-22T22:58:03.000Z",
+          "alsoReportedBy": [
+            "CNET Japan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+        "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-22T22:01:37.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "「Claude」、別のプロジェクトに質問できるように 回答をその場で表示",
+        "url": "https://japan.cnet.com/article/35256819/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-22T23:01:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "”こっそり持ち込みAI”のリスク 漫画「1週間後に生成AIで恥をかく新入社員」【残り5日】",
+        "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004309/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-22T23:00:00.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "AIに買い物を頼む人、何を買っている？ 最多は「日用品」──“AI専用カード”の提供2週間で見えた課題も",
+        "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-22T10:32:05.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+        "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+        "sourceName": "Publickey",
+        "publishedAt": "2026-12-22T15:27:01.000Z",
+        "alsoReportedBy": []
+      }
+    ],
+    "roundup": [
+      {
+        "title": "20VC x SaaStr: The 2026 Startup Awards. Karp vs. Dario, Snowflake’s Comeback, and Why the Best B2B Agent We Used Is One We Built",
+        "url": "https://www.saastr.com/20vc-x-saastr-the-2026-startup-awards-karp-vs-dario-snowflakes-comeback-and-why-the-best-b2b-agent-we-used-is-one-we-built/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-22T15:35:27.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-22T21:13:30.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "データセンターのために「人工太陽」をつくるのか？ 細田守監督と核融合ベンチャーCEOが描く、人類の次章",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-22T22:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "“AI覆面調査員”が探るサイバー犯罪者取引 横浜国大セキュリティ研究で見えた闇市場の実態",
+        "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-22T22:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Claude、推論の記録から情報を省こうとした事例328件 規則違反を隠そうとしたケースも",
+        "url": "https://japan.cnet.com/article/35256825/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-22T23:30:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Google got Gemini back to the frontier",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-22T19:47:35.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "OpenAI、ナビエ・ストークスを解いた「AIエージェント1万体」の実験を6週間停止 制御しきれない懸念で",
+        "url": "https://japan.cnet.com/article/35256818/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-22T23:20:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "We Graded 1,436 B2B Apps With 5 AI Agents. Most Are Not Built for the Buyer That Is Coming.",
+        "url": "https://www.saastr.com/we-graded-1436-b2b-apps-with-5-ai-agents-most-are-not-built-for-the-buyer-that-is-coming/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-22T15:00:57.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+        "url": "https://mistral.ai/pricing/",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-22T22:02:33.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Anthropic is speedrunning the \"trust\" problem",
+        "url": "https://news.ycombinator.com/item?id=51010557",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-22T18:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-22T15:45:15.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "NHK ONEに不正アクセス、個人情報1871件流出 パスワードが不正に再設定される",
+        "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004318/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-22T22:58:03.000Z",
+        "alsoReportedBy": [
+          "CNET Japan"
+        ]
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "ai-agent",
+      "term": "AIエージェント",
+      "reading": "エーアイエージェント",
+      "category": "AI",
+      "level": 2,
+      "definition": "質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。",
+      "interview": "2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。"
+    },
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    },
+    {
+      "id": "mrr",
+      "term": "MRR",
+      "reading": "エムアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。",
+      "interview": "ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。"
+    },
+    {
+      "id": "churn",
+      "term": "チャーンレート",
+      "reading": "チャーンレート",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。",
+      "interview": "「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 856
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 185
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 556
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 625
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 823
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 347
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1685
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 624
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 442
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 459
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1557
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 508
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 10,
+    "fetched": 205,
+    "unique": 193,
+    "eligible": 126
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": null,
+  "audio": null
+}

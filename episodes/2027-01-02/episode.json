@@ -1,0 +1,603 @@
+{
+  "id": "2027-01-02",
+  "createdAt": "2027-01-02T00:51:05.469Z",
+  "dateLabel": "1月2日（土）",
+  "durationMin": 10,
+  "estimatedMinutes": 9.9,
+  "generator": "template",
+  "title": "1月2日（土） 膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。1月2日（土）のテックニュースをお届けします。今日の見出しは5本です。1つ目、膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは。2つ目、プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫。3つ目、手のひらサイズでメモリー96GB 小型AI PC「Mind Pro」をCESで披露へ。4つ目、たった一週間でAIだらけ50体の会社ができるまで｜shi3z。5つ目、How to regain control of your feed if you’re sticking with social media。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "body": "1本目。ITmedia AI+から、膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは。ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+          "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2027-01-01T23:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
+      "body": "2本目。ITmedia NEWSから、プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫。東京六大学野球で長く最下位に甘んじている、東京大学野球部。首脳陣や選手たちとは別に、2020年からアナリスト組織を立ち上げ、AIなどを駆使しながらデータ分析や戦略の立案を行っている。2027年度のチームから新設された役職「チーフアナリスト」に就いた、3年生の榎 祥吾さんに組織運営の裏側を聞いた。日本市場特有の事情は、海外事例をそのまま持ち込めない理由として語られがちです。",
+      "refs": [
+        {
+          "title": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
+          "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2027-01-01T23:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "手のひらサイズでメモリー96GB 小型AI PC「Mind Pro」をCESで披露へ",
+      "body": "3本目。CNET Japanから、手のひらサイズでメモリー96GB 小型AI PC「Mind Pro」をCESで披露へ。小型PCを手掛けるKhadasは12月31日、96GBのメモリーを搭載した小型PC「Mind Pro」を、2027年1月6〜9日に米ラスベガスで開かれるテクノロジー見本市「CES 2027」で披露すると発表した。容積はわずか0.43リットルで、クラウドに頼らず大規模言語モデルを端末上で動かす用途を想定する。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "手のひらサイズでメモリー96GB 小型AI PC「Mind Pro」をCESで披露へ",
+          "url": "https://japan.cnet.com/article/35257207/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2027-01-01T22:43:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "たった一週間でAIだらけ50体の会社ができるまで｜shi3z",
+      "body": "4本目。はてなブックマーク テクノロジーから、たった一週間でAIだらけ50体の会社ができるまで｜shi3z。まえがき最初に断っておくがこの「まえがき」と最後の「あとがき」は100%僕自身が書いている。「僕自身」というのは生身の人間である清水亮(shi3z)のことである。最近、「軍都を歩く」がベストセラーになってしまった別の同姓同名の人と区別をするためにわざわざ(shi3z)とつけなくてはならなくなってしまった。 それにし...AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "たった一週間でAIだらけ50体の会社ができるまで｜shi3z",
+          "url": "https://note.com/shi3zblog/n/n62d2d5989d0c",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2027-01-01T22:31:33.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "How to regain control of your feed if you’re sticking with social media",
+      "body": "5本目。TechCrunchから、How to regain control of your feed if you’re sticking with social media。大手の動きは、業界全体のルールが変わる合図になることがあります。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。英語の記事です。見出しだけ先に押さえておいて、日本語の続報が出たら詳しく確認するのがおすすめです。",
+      "refs": [
+        {
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2027-01-01T18:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。AIエージェント、読み方はエーアイエージェント。質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。次に、LLM、大規模言語モデル、読み方はエルエルエム。大量の文章を学習して、次に来る言葉を予測するモデルです。ChatGPTやClaudeの中身にあたります。「AIを使っています」だけでは差別化になりません。何の業務のどこに効いたかまで話せると強いです。次に、ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。最後に、MRR、読み方はエムアールアール。月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。カジュアル面談では、今日のニュースを一つ持っていくだけで会話が動きます。「これ見たんですが、御社ではどう捉えていますか」は、準備している人にしか出せない質問です。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。ITmedia AI+から、2027年を“AI実装元年”にできるか否かの分かれ道とは。Hacker News フロントページから、Helios (YC F26) Is Hiring a Founding Engineer in Boston。CNET Japanから、Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信。Hacker News フロントページから、Outperforming Rust's HashMap with 300 Lines of C。CNET Japanから、AIボイスレコーダー「Plaud」、録音データや文字起こしに不正アクセスを確認。SaaStrから、The SaaSpocalypse of 2026 Was Real. Cybersecurity Hid It.Hacker News フロントページから、Detecting speech without AI in just 18 KiB of C。SaaStrから、4 Things I Won’t Do With Vendors in 2027: No Logins, No Annual Contracts, No Trust Until You Prove It, and No “Get on the Phone”。TechCrunchから、SPACs are back, and robot makers are lining up to use them。はてなブックマーク テクノロジーから、宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 - 新一の「心の一票」：楽天ブログ。SaaStrから、25 Startups in the Top 100 B2B Apps, Graded by AI Agents。はてなブックマーク テクノロジーから、「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ。以上です。",
+      "refs": [
+        {
+          "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2027-01-01T20:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+          "url": "https://www.heliosinc.ai/engineer",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2027-01-01T21:00:50.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信",
+          "url": "https://japan.cnet.com/article/35257203/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2027-01-01T21:08:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Outperforming Rust's HashMap with 300 Lines of C",
+          "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2027-01-01T23:40:58.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "AIボイスレコーダー「Plaud」、録音データや文字起こしに不正アクセスを確認",
+          "url": "https://japan.cnet.com/article/35257204/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2027-01-01T22:21:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "The SaaSpocalypse of 2026 Was Real. Cybersecurity Hid It.",
+          "url": "https://www.saastr.com/the-saaspocalypse-of-2026-was-real-cybersecurity-hid-it/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2027-01-01T16:00:23.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Detecting speech without AI in just 18 KiB of C",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2027-01-01T20:54:03.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "4 Things I Won’t Do With Vendors in 2027: No Logins, No Annual Contracts, No Trust Until You Prove It, and No “Get on the Phone”",
+          "url": "https://www.saastr.com/4-things-i-wont-do-with-vendors-in-2027-no-logins-no-annual-contracts-no-trust-until-you-prove-it-and-no-get-on-the-phone/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2027-01-01T15:00:01.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "SPACs are back, and robot makers are lining up to use them",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2027-01-01T17:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 - 新一の「心の一票」：楽天ブログ",
+          "url": "https://plaza.rakuten.co.jp/shinichi0329/diary/202701010001/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2027-01-01T14:16:53.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "25 Startups in the Top 100 B2B Apps, Graded by AI Agents",
+          "url": "https://www.saastr.com/25-startups-in-the-top-100-b2b-apps-graded-by-ai-agents/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2027-01-01T13:00:58.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ",
+          "url": "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2027-01-01T14:48:35.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+        "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2027-01-01T23:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
+        "url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2027-01-01T23:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "手のひらサイズでメモリー96GB 小型AI PC「Mind Pro」をCESで披露へ",
+        "url": "https://japan.cnet.com/article/35257207/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2027-01-01T22:43:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "たった一週間でAIだらけ50体の会社ができるまで｜shi3z",
+        "url": "https://note.com/shi3zblog/n/n62d2d5989d0c",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2027-01-01T22:31:33.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2027-01-01T18:00:00.000Z",
+        "alsoReportedBy": []
+      }
+    ],
+    "roundup": [
+      {
+        "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2027-01-01T20:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+        "url": "https://www.heliosinc.ai/engineer",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2027-01-01T21:00:50.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信",
+        "url": "https://japan.cnet.com/article/35257203/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2027-01-01T21:08:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Outperforming Rust's HashMap with 300 Lines of C",
+        "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2027-01-01T23:40:58.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "AIボイスレコーダー「Plaud」、録音データや文字起こしに不正アクセスを確認",
+        "url": "https://japan.cnet.com/article/35257204/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2027-01-01T22:21:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "The SaaSpocalypse of 2026 Was Real. Cybersecurity Hid It.",
+        "url": "https://www.saastr.com/the-saaspocalypse-of-2026-was-real-cybersecurity-hid-it/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2027-01-01T16:00:23.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Detecting speech without AI in just 18 KiB of C",
+        "url": "https://arxiv.org/abs/2612.49265",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2027-01-01T20:54:03.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "4 Things I Won’t Do With Vendors in 2027: No Logins, No Annual Contracts, No Trust Until You Prove It, and No “Get on the Phone”",
+        "url": "https://www.saastr.com/4-things-i-wont-do-with-vendors-in-2027-no-logins-no-annual-contracts-no-trust-until-you-prove-it-and-no-get-on-the-phone/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2027-01-01T15:00:01.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "SPACs are back, and robot makers are lining up to use them",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2027-01-01T17:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 - 新一の「心の一票」：楽天ブログ",
+        "url": "https://plaza.rakuten.co.jp/shinichi0329/diary/202701010001/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2027-01-01T14:16:53.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "25 Startups in the Top 100 B2B Apps, Graded by AI Agents",
+        "url": "https://www.saastr.com/25-startups-in-the-top-100-b2b-apps-graded-by-ai-agents/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2027-01-01T13:00:58.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ",
+        "url": "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2027-01-01T14:48:35.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "ai-agent",
+      "term": "AIエージェント",
+      "reading": "エーアイエージェント",
+      "category": "AI",
+      "level": 2,
+      "definition": "質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。",
+      "interview": "2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。"
+    },
+    {
+      "id": "llm",
+      "term": "LLM（大規模言語モデル）",
+      "reading": "エルエルエム",
+      "category": "AI",
+      "level": 1,
+      "definition": "大量の文章を学習して、次に来る言葉を予測するモデルです。ChatGPTやClaudeの中身にあたります。",
+      "interview": "「AIを使っています」だけでは差別化になりません。何の業務のどこに効いたかまで話せると強いです。"
+    },
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    },
+    {
+      "id": "mrr",
+      "term": "MRR",
+      "reading": "エムアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。",
+      "interview": "ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 675
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 226
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 861
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 943
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 636
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 362
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1229
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 890
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 682
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 683
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1025
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 925
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 10,
+    "fetched": 205,
+    "unique": 199,
+    "eligible": 62
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": [
+    {
+      "segmentId": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "startSec": 0,
+      "endSec": 49.85
+    },
+    {
+      "segmentId": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "startSec": 49.85,
+      "endSec": 82.15
+    },
+    {
+      "segmentId": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫",
+      "startSec": 82.15,
+      "endSec": 127.39
+    },
+    {
+      "segmentId": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "手のひらサイズでメモリー96GB 小型AI PC「Mind Pro」をCESで披露へ",
+      "startSec": 127.39,
+      "endSec": 176.6
+    },
+    {
+      "segmentId": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "たった一週間でAIだらけ50体の会社ができるまで｜shi3z",
+      "startSec": 176.6,
+      "endSec": 221.28
+    },
+    {
+      "segmentId": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "How to regain control of your feed if you’re sticking with social media",
+      "startSec": 221.28,
+      "endSec": 251.77
+    },
+    {
+      "segmentId": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "startSec": 251.77,
+      "endSec": 361.48
+    },
+    {
+      "segmentId": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "startSec": 361.48,
+      "endSec": 375.84
+    },
+    {
+      "segmentId": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "startSec": 375.84,
+      "endSec": 496.35
+    },
+    {
+      "segmentId": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "startSec": 496.35,
+      "endSec": 506.83
+    }
+  ],
+  "audio": {
+    "file": "audio.wav",
+    "contentType": "audio/wav",
+    "bytes": 24327724,
+    "durationSec": 506.83
+  }
+}

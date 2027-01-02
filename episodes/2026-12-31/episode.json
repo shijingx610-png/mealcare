@@ -1,0 +1,616 @@
+{
+  "id": "2026-12-31",
+  "createdAt": "2026-12-31T00:33:51.079Z",
+  "dateLabel": "12月31日（木）",
+  "durationMin": 10,
+  "estimatedMinutes": 10.1,
+  "generator": "template",
+  "title": "12月31日（木） 生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月31日（木）のテックニュースをお届けします。今日の見出しは5本です。1つ目、生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み。2つ目、SpaceX、Claudeを「蒸留」してGrokを学習させていたと米報道 マスク氏は反論。3つ目、無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」。4つ目、パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査。5つ目、The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+      "body": "1本目。ITmedia AI+から、生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み。一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-30T23:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "SpaceX、Claudeを「蒸留」してGrokを学習させていたと米報道 マスク氏は反論",
+      "body": "2本目。CNET Japanから、SpaceX、Claudeを「蒸留」してGrokを学習させていたと米報道 マスク氏は反論。米紙ニューヨーク・タイムズは12月30日、米SpaceXが自社の対話型AI「Grok」の学習に、競合する米AnthropicのAI「Claude」の回答を秘密裏に使っていたと報じた。SpaceXを率いるイーロン・マスク氏は同日、報道に反論したが、Claudeの回答をGrokの学習に使ったこと自体は明確に否定しなかった。AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "SpaceX、Claudeを「蒸留」してGrokを学習させていたと米報道 マスク氏は反論",
+          "url": "https://japan.cnet.com/article/35257159/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-30T21:09:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+      "body": "3本目。はてなブックマーク テクノロジーから、無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」。2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど2...AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+          "url": "https://gigazine.net/news/20261230-open-notebook/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-30T14:08:33.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+      "body": "4本目。ITmedia NEWSから、パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査。ドイツのルール大学ボーフムなどに所属する研究者らが発表した論文「The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web」は、公開されているサイトのパスキーの普及状況と安全性を調査した研究報告だ。プロダクトの変化は、ユーザーの不満がどこにあったかを教えてくれます。",
+      "refs": [
+        {
+          "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-30T03:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "body": "5本目。TechCrunchから、The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield。このニュースはTechCrunchでも同時に取り上げられています。それだけ注目度が高い話題です。スタートアップの動きは、業界がこれから向かう方向の先行指標になります。英語の記事です。見出しだけ先に押さえておいて、日本語の続報が出たら詳しく確認するのがおすすめです。",
+      "refs": [
+        {
+          "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-30T15:00:00.000Z",
+          "alsoReportedBy": [
+            "TechCrunch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。LLM、大規模言語モデル、読み方はエルエルエム。大量の文章を学習して、次に来る言葉を予測するモデルです。ChatGPTやClaudeの中身にあたります。「AIを使っています」だけでは差別化になりません。何の業務のどこに効いたかまで話せると強いです。次に、ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。次に、MRR、読み方はエムアールアール。月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。最後に、チャーンレート、読み方はチャーンレート。解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。知らない用語が出てきたら、その場で調べるより一度メモして夜にまとめて潰すほうが続きます。完璧に理解しようとしないことが、続けるコツです。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。ITmedia AI+から、生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます。「ChatGPT」の登場によって一気に普及した生成AI。はてなブックマーク テクノロジーから、26年の成果ご報告 今年累計340万冊以上 きんどうは成長メディアでした。こんばんは、きんどうです。ITmedia AI+から、池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは。TechCrunchから、The worst hacks, breaches, and cyberattacks of 2026。TechCrunchから、How to get the AI pop-ups in your Google Docs to go away。SaaStrから、Your Agents Will Pick Your Next Vendors. Most Vendors Aren’t Ready.CNET Japanから、Google、PixelのAI撮影支援「カメラコーチ」を1月31日に終了 利用少なく。はてなブックマーク テクノロジーから、メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる。CNET Japanから、知的障害者への侮蔑語で人間を揶揄 MetaのAI責任者が謝罪。SaaStrから、Cyber Was the B2B Story of the Year: The Average Stock Is Up 66%. Software Is Down 9%.SaaStrから、We Had 8 AI Agents Grade 2,135 B2B Apps. Only 23 Got a “Buy.”。Hacker News フロントページから、How to install Anubis on SteamOS。以上です。",
+      "refs": [
+        {
+          "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-30T23:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "26年の成果ご報告 今年累計340万冊以上 きんどうは成長メディアでした",
+          "url": "https://kindou.info/28030.html",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-30T19:59:39.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-31T00:23:52.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "The worst hacks, breaches, and cyberattacks of 2026",
+          "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-30T17:05:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-30T15:27:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Your Agents Will Pick Your Next Vendors. Most Vendors Aren’t Ready.",
+          "url": "https://www.saastr.com/your-agents-will-pick-your-next-vendors-most-vendors-arent-ready/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-30T16:10:08.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Google、PixelのAI撮影支援「カメラコーチ」を1月31日に終了 利用少なく",
+          "url": "https://japan.cnet.com/article/35257161/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-30T23:09:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる",
+          "url": "https://www.cnn.co.jp/business/35257154.html",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-30T09:00:34.000Z",
+          "alsoReportedBy": [
+            "はてなブックマーク テクノロジー"
+          ]
+        },
+        {
+          "title": "知的障害者への侮蔑語で人間を揶揄 MetaのAI責任者が謝罪",
+          "url": "https://japan.cnet.com/article/35257162/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-30T21:42:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Cyber Was the B2B Story of the Year: The Average Stock Is Up 66%. Software Is Down 9%.",
+          "url": "https://www.saastr.com/cyber-was-the-b2b-story-of-the-year-the-average-stock-is-up-66-software-is-down-9/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-30T15:00:44.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "We Had 8 AI Agents Grade 2,135 B2B Apps. Only 23 Got a “Buy.”",
+          "url": "https://www.saastr.com/we-had-8-ai-agents-grade-2135-b2b-apps-only-23-got-a-buy/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-30T13:00:53.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "How to install Anubis on SteamOS",
+          "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-30T23:00:52.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-30T23:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "SpaceX、Claudeを「蒸留」してGrokを学習させていたと米報道 マスク氏は反論",
+        "url": "https://japan.cnet.com/article/35257159/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-30T21:09:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+        "url": "https://gigazine.net/news/20261230-open-notebook/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-30T14:08:33.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+        "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004460/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-30T03:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-30T15:00:00.000Z",
+        "alsoReportedBy": [
+          "TechCrunch"
+        ]
+      }
+    ],
+    "roundup": [
+      {
+        "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-30T23:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "26年の成果ご報告 今年累計340万冊以上 きんどうは成長メディアでした",
+        "url": "https://kindou.info/28030.html",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-30T19:59:39.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+        "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-31T00:23:52.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "The worst hacks, breaches, and cyberattacks of 2026",
+        "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-30T17:05:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "How to get the AI pop-ups in your Google Docs to go away",
+        "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-30T15:27:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Your Agents Will Pick Your Next Vendors. Most Vendors Aren’t Ready.",
+        "url": "https://www.saastr.com/your-agents-will-pick-your-next-vendors-most-vendors-arent-ready/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-30T16:10:08.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Google、PixelのAI撮影支援「カメラコーチ」を1月31日に終了 利用少なく",
+        "url": "https://japan.cnet.com/article/35257161/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-30T23:09:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる",
+        "url": "https://www.cnn.co.jp/business/35257154.html",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-30T09:00:34.000Z",
+        "alsoReportedBy": [
+          "はてなブックマーク テクノロジー"
+        ]
+      },
+      {
+        "title": "知的障害者への侮蔑語で人間を揶揄 MetaのAI責任者が謝罪",
+        "url": "https://japan.cnet.com/article/35257162/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-30T21:42:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Cyber Was the B2B Story of the Year: The Average Stock Is Up 66%. Software Is Down 9%.",
+        "url": "https://www.saastr.com/cyber-was-the-b2b-story-of-the-year-the-average-stock-is-up-66-software-is-down-9/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-30T15:00:44.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "We Had 8 AI Agents Grade 2,135 B2B Apps. Only 23 Got a “Buy.”",
+        "url": "https://www.saastr.com/we-had-8-ai-agents-grade-2135-b2b-apps-only-23-got-a-buy/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-30T13:00:53.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "How to install Anubis on SteamOS",
+        "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-30T23:00:52.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "llm",
+      "term": "LLM（大規模言語モデル）",
+      "reading": "エルエルエム",
+      "category": "AI",
+      "level": 1,
+      "definition": "大量の文章を学習して、次に来る言葉を予測するモデルです。ChatGPTやClaudeの中身にあたります。",
+      "interview": "「AIを使っています」だけでは差別化になりません。何の業務のどこに効いたかまで話せると強いです。"
+    },
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    },
+    {
+      "id": "mrr",
+      "term": "MRR",
+      "reading": "エムアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。",
+      "interview": "ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。"
+    },
+    {
+      "id": "churn",
+      "term": "チャーンレート",
+      "reading": "チャーンレート",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。",
+      "interview": "「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 564
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 203
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 576
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 479
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 629
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 334
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 992
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 480
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 313
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 350
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://news.ycombinator.com/rss",
+      "movedFrom": "https://hnrss.org/frontpage",
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://hnrss.org/frontpage",
+          "error": "fetch failed"
+        }
+      ],
+      "elapsedMs": 10603
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 422
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 10,
+    "fetched": 210,
+    "unique": 199,
+    "eligible": 77
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": [
+    {
+      "segmentId": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "startSec": 0,
+      "endSec": 59.37
+    },
+    {
+      "segmentId": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+      "startSec": 59.37,
+      "endSec": 92.32
+    },
+    {
+      "segmentId": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "SpaceX、Claudeを「蒸留」してGrokを学習させていたと米報道 マスク氏は反論",
+      "startSec": 92.32,
+      "endSec": 137.79
+    },
+    {
+      "segmentId": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+      "startSec": 137.79,
+      "endSec": 185.87
+    },
+    {
+      "segmentId": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」 原因はサイト側の実装 独大学が調査",
+      "startSec": 185.87,
+      "endSec": 221.67
+    },
+    {
+      "segmentId": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "startSec": 221.67,
+      "endSec": 253.45
+    },
+    {
+      "segmentId": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "startSec": 253.45,
+      "endSec": 361.23
+    },
+    {
+      "segmentId": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "startSec": 361.23,
+      "endSec": 373.57
+    },
+    {
+      "segmentId": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "startSec": 373.57,
+      "endSec": 495.83
+    },
+    {
+      "segmentId": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "startSec": 495.83,
+      "endSec": 506.3
+    }
+  ],
+  "audio": {
+    "file": "audio.wav",
+    "contentType": "audio/wav",
+    "bytes": 24302636,
+    "durationSec": 506.3
+  }
+}

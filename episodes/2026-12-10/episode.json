@@ -1,0 +1,555 @@
+{
+  "id": "2026-12-10",
+  "createdAt": "2026-12-10T08:27:08.674Z",
+  "dateLabel": "12月10日（木）",
+  "durationMin": 10,
+  "estimatedMinutes": 11.4,
+  "generator": "template",
+  "title": "12月10日（木） Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月10日（木）のテックニュースをお届けします。今日の見出しは5本です。1つ目、Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も。2つ目、NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く。3つ目、Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」。4つ目、人気の整備済みスマホ、2万円切る「iPhone SE」が2年連続首位 Back Market。5つ目、「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
+      "body": "1本目。ITmedia AI+から、Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も。Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。中小企業向けの割引や非Workspace企業向けプランも用意する。このニュースはITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
+          "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-10T00:05:07.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く",
+      "body": "2本目。はてなブックマーク テクノロジーから、NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く。企業向けITインフラサービスなどを提供するNHNテコラスの管理サーバが不正アクセスを受け、顧客への影響が広がっている。 同社は12月9日、メール配信サービス「MMDS」について、契約者と配信先ユーザーの個人情報が漏えいした可能性が高いと発表した。調査が完了していないため、MMDSの全顧客の登録情報が閲覧された可能...このニュースはITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。事故のニュースは、裏返すと「何を備えていれば防げたか」の教材になります。",
+      "refs": [
+        {
+          "title": "NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く",
+          "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-10T05:30:35.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
+      "body": "3本目。ITmedia NEWSから、Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」。EVメーカーのRivianは、Uber向けの無人ロボタクシー「D2」を2028年に投入すると発表した。SUV「R2」をベースに無人運用向けに設計し、後部座席画面でのAI操作にも対応する。また、監視付きハンズフリー運転「Point to Point」の提供開始や、車載AIへの「Claude」「GPT-Live」統合も明らかにした。このニュースはCNET Japanでも同時に取り上げられています。それだけ注目度が高い話題です。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
+          "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003903/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-10T02:58:04.000Z",
+          "alsoReportedBy": [
+            "CNET Japan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "人気の整備済みスマホ、2万円切る「iPhone SE」が2年連続首位 Back Market",
+      "body": "4本目。CNET Japanから、人気の整備済みスマホ、2万円切る「iPhone SE」が2年連続首位 Back Market。Back Market Japanは12月9日、同社の通販サイトで2026年に国内で最も売れた整備済みスマートフォンは、2年連続で「iPhone SE（第3世代）」の64GBモデルだったと発表した。発表時点の最低販売価格は1万8905円で、前年発表時の2万3063円から約4000円下がった。日本市場特有の事情は、海外事例をそのまま持ち込めない理由として語られがちです。",
+      "refs": [
+        {
+          "title": "人気の整備済みスマホ、2万円切る「iPhone SE」が2年連続首位 Back Market",
+          "url": "https://japan.cnet.com/article/35256116/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-10T05:10:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
+      "body": "5本目。Publickeyから、「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想。米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in ...このニュースははてなブックマーク テクノロジーでも同時に取り上げられています。それだけ注目度が高い話題です。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
+          "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+          "sourceName": "Publickey",
+          "publishedAt": "2026-12-09T15:50:49.000Z",
+          "alsoReportedBy": [
+            "はてなブックマーク テクノロジー"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。AIエージェント、読み方はエーアイエージェント。質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。次に、シード、シリーズA・B・C、読み方はシード、シリーズエー。スタートアップの資金調達の段階です。シードは製品を作り始める頃、シリーズAはPMFが見え始めた頃、BやCは営業や採用で一気に広げる段階を指します。段階ごとに社内の整い具合が全く違います。「整っていない環境を面白がれるか」は自己分析の材料になります。次に、バリュエーション、読み方はバリュエーション。企業の値段のことです。調達時に「時価総額いくらとして、何%の株を渡すか」で決まります。調達額そのものより、バリュエーションと調達額の比率のほうが、その会社の勢いを表します。最後に、ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。未経験からの転職で効くのは、知識の量より「業界の話題に自分の言葉で反応できること」です。毎朝5分の積み重ねが、そのまま面接の地力になります。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。ITmedia AI+から、「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用。ITmedia AI+から、マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開。はてなブックマーク テクノロジーから、米NotionでAIチャット流出 国内上場20社に波及、キリンは採用情報漏洩 - 日本経済新聞。はてなブックマーク テクノロジーから、「ウマ娘」「グラブル」などAWSに移行へ 再開は21日以降 Cygames、一部データの漏えい確認。ITmedia NEWSから、DeNA、スポーツ・スマートシティ事業を5年で倍増へ eスポーツ大会運営に本格参入。CNET Japanから、「Gemini Notebook」がGemini 4に刷新、誤回答が93％減少 Google発表。TechCrunchから、AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z。TechCrunchから、As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger。CNET Japanから、Yahoo!ショッピング、最大21％還元 18日から「超PayPay祭」。Google AI ブログから、Try your Google AI Ultra plan in eligible coding agents。Hacker News フロントページから、Simplefold2: Efficient Biomolecular Co-Folding with Transformers。TechCrunchから、Former product chief at X launches trust infrastructure startup called Foil。以上です。",
+      "refs": [
+        {
+          "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-09T21:50:24.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        },
+        {
+          "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-10T00:47:46.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "米NotionでAIチャット流出 国内上場20社に波及、キリンは採用情報漏洩 - 日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUC087LV0Y6A201C2000000/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-09T22:26:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "「ウマ娘」「グラブル」などAWSに移行へ 再開は21日以降 Cygames、一部データの漏えい確認",
+          "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-10T06:57:20.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        },
+        {
+          "title": "DeNA、スポーツ・スマートシティ事業を5年で倍増へ eスポーツ大会運営に本格参入",
+          "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003917/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-10T05:58:43.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "「Gemini Notebook」がGemini 4に刷新、誤回答が93％減少 Google発表",
+          "url": "https://japan.cnet.com/article/35256146/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-10T06:50:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-09T22:19:32.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-09T17:50:19.000Z",
+          "alsoReportedBy": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "title": "Yahoo!ショッピング、最大21％還元 18日から「超PayPay祭」",
+          "url": "https://japan.cnet.com/article/35256114/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-10T08:05:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "sourceName": "Google AI ブログ",
+          "publishedAt": "2026-12-09T22:30:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+          "url": "https://github.com/apple-aiml-research/ml-simplefold",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-10T06:20:01.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Former product chief at X launches trust infrastructure startup called Foil",
+          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-09T22:26:39.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も",
+        "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-10T00:05:07.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか 「ウマ娘」などは停止続く",
+        "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-10T05:30:35.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
+        "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003903/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-10T02:58:04.000Z",
+        "alsoReportedBy": [
+          "CNET Japan"
+        ]
+      },
+      {
+        "title": "人気の整備済みスマホ、2万円切る「iPhone SE」が2年連続首位 Back Market",
+        "url": "https://japan.cnet.com/article/35256116/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-10T05:10:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
+        "url": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+        "sourceName": "Publickey",
+        "publishedAt": "2026-12-09T15:50:49.000Z",
+        "alsoReportedBy": [
+          "はてなブックマーク テクノロジー"
+        ]
+      }
+    ],
+    "roundup": [
+      {
+        "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+        "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-09T21:50:24.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開",
+        "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-10T00:47:46.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "米NotionでAIチャット流出 国内上場20社に波及、キリンは採用情報漏洩 - 日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOUC087LV0Y6A201C2000000/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-09T22:26:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "「ウマ娘」「グラブル」などAWSに移行へ 再開は21日以降 Cygames、一部データの漏えい確認",
+        "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003921/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-10T06:57:20.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "DeNA、スポーツ・スマートシティ事業を5年で倍増へ eスポーツ大会運営に本格参入",
+        "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003917/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-10T05:58:43.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "「Gemini Notebook」がGemini 4に刷新、誤回答が93％減少 Google発表",
+        "url": "https://japan.cnet.com/article/35256146/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-10T06:50:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-09T22:19:32.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-09T17:50:19.000Z",
+        "alsoReportedBy": [
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "Yahoo!ショッピング、最大21％還元 18日から「超PayPay祭」",
+        "url": "https://japan.cnet.com/article/35256114/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-10T08:05:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Try your Google AI Ultra plan in eligible coding agents",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "sourceName": "Google AI ブログ",
+        "publishedAt": "2026-12-09T22:30:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+        "url": "https://github.com/apple-aiml-research/ml-simplefold",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-10T06:20:01.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Former product chief at X launches trust infrastructure startup called Foil",
+        "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-09T22:26:39.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "ai-agent",
+      "term": "AIエージェント",
+      "reading": "エーアイエージェント",
+      "category": "AI",
+      "level": 2,
+      "definition": "質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。",
+      "interview": "2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。"
+    },
+    {
+      "id": "series",
+      "term": "シード / シリーズA・B・C",
+      "reading": "シード、シリーズエー",
+      "category": "スタートアップ",
+      "level": 1,
+      "definition": "スタートアップの資金調達の段階です。シードは製品を作り始める頃、シリーズAはPMFが見え始めた頃、BやCは営業や採用で一気に広げる段階を指します。",
+      "interview": "段階ごとに社内の整い具合が全く違います。「整っていない環境を面白がれるか」は自己分析の材料になります。"
+    },
+    {
+      "id": "valuation",
+      "term": "バリュエーション",
+      "reading": "バリュエーション",
+      "category": "スタートアップ",
+      "level": 2,
+      "definition": "企業の値段のことです。調達時に「時価総額いくらとして、何%の株を渡すか」で決まります。",
+      "interview": "調達額そのものより、バリュエーションと調達額の比率のほうが、その会社の勢いを表します。"
+    },
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 689
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 210
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 644
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 691
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 670
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 409
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1680
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 664
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 336
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 347
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1541
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 613
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 10,
+    "fetched": 205,
+    "unique": 193,
+    "eligible": 129
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": null,
+  "audio": null
+}

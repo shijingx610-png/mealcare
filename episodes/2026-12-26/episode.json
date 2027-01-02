@@ -1,0 +1,521 @@
+{
+  "id": "2026-12-26",
+  "createdAt": "2026-12-26T22:55:20.224Z",
+  "dateLabel": "12月26日（土）",
+  "durationMin": 10,
+  "estimatedMinutes": 10.8,
+  "generator": "template",
+  "title": "12月26日（土） ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン） ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月26日（土）のテックニュースをお届けします。今日の見出しは5本です。1つ目、ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）。2つ目、「冬休みなのに勉強ができない」--ベネッセ、全デジタルサービス停止で保護者困惑 不正アクセス影響。3つ目、AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】。4つ目、37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.。5つ目、Study finds AI chatbots abandon safe medical advice when users push back。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+      "body": "1本目。はてなブックマーク テクノロジーから、ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）。あなたはLinkedInの専門家やキャリアコーチが勧めることを文字通りすべて実践してきた。 人工知能（AI）の応用スキルを習得し、仕事でChatGPTやClaudeを使いこなせるようになった。自分が眠っている間も働いてくれるAIエージェントのチームを管理する方法を知っている。自分の職務に関連するAIの認定資格も取得した。さ...AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+          "url": "https://forbesjapan.com/articles/detail/109990",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-26T07:39:03.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "「冬休みなのに勉強ができない」--ベネッセ、全デジタルサービス停止で保護者困惑 不正アクセス影響",
+      "body": "2本目。CNET Japanから、「冬休みなのに勉強ができない」--ベネッセ、全デジタルサービス停止で保護者困惑 不正アクセス影響。既報のとおり、ベネッセコーポレーションは12月24日、一部の会員向けサイトで不正アクセスを検知し、安全を確認するために個人・学校向けの全デジタルサービスを停止すると発表した。冬休みに入った子どもたちが進研ゼミのタブレット教材「チャレンジタッチ」を利用できず、SNSでは保護者から困惑の声が上がっている。プロダクトの変化は、ユーザーの不満がどこにあったかを教えてくれます。",
+      "refs": [
+        {
+          "title": "「冬休みなのに勉強ができない」--ベネッセ、全デジタルサービス停止で保護者困惑 不正アクセス影響",
+          "url": "https://japan.cnet.com/article/35257061/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-26T21:04:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
+      "body": "3本目。ITmedia NEWSから、AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】。とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。このニュースはITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
+          "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-26T00:30:00.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.",
+      "body": "4本目。SaaStrから、37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。英語の記事です。見出しだけ先に押さえておいて、日本語の続報が出たら詳しく確認するのがおすすめです。",
+      "refs": [
+        {
+          "title": "37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.",
+          "url": "https://www.saastr.com/37-b2b-apps-rank-top-3-in-chatgpt-or-claude-our-ai-agent-wouldnt-shortlist-any-of-them/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-26T15:00:26.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "body": "5本目。TechCrunchから、Study finds AI chatbots abandon safe medical advice when users push back。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。大手の動きは、業界全体のルールが変わる合図になることがあります。英語の記事です。見出しだけ先に押さえておいて、日本語の続報が出たら詳しく確認するのがおすすめです。",
+      "refs": [
+        {
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-26T18:25:12.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。AIエージェント、読み方はエーアイエージェント。質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。次に、クラウドネイティブ、コンテナ、読み方はクラウドネイティブ、コンテナ。クラウド上で動かす前提で作られたシステムのことです。アプリを「コンテナ」という持ち運びやすい箱に入れ、必要な数だけ自動で増減させます。その箱を束ねる仕組みがKubernetesです。「オンプレからクラウドへ」という移行案件は国内にまだ大量にあります。DX文脈で必ず出てきます。次に、ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。最後に、MRR、読み方はエムアールアール。月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。職務経歴書は、前職の業務をそのまま書くより「どの課題を、どう測って、どう改善したか」に翻訳すると、業界が違っても伝わります。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。TechCrunchから、The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield。TechCrunchから、North Korean crypto hacks are reportedly powered by AI and social engineering。SaaStrから、SaaStr AI App of the Week: Clarify. The AI CRM With Unlimited Seats That Took One Sales Team From 10 Hours of Data Entry a Week to 5 Minutes。Hacker News フロントページから、Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes。Hacker News フロントページから、Proxmox VE flaw lets container console users run commands as root on the host。Hacker News フロントページから、If using Opus 5.6, check your projects and skills with a different provider。はてなブックマーク テクノロジーから、「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge。CNET Japanから、台湾TSMCの世界シェアが75%に拡大 半導体受託製造 AI需要で一極集中。はてなブックマーク テクノロジーから、さよならローカルCLI、Claude Projectsへようこそ。CNET Japanから、ベネッセに不正アクセス、進研ゼミなど停止続く 学校向けの一部は1月5日ごろまで。ITmedia NEWSから、手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり。炎天下の草取りを減らしたい。以上です。",
+      "refs": [
+        {
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-26T16:00:00.000Z",
+          "alsoReportedBy": [
+            "TechCrunch"
+          ]
+        },
+        {
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-26T21:30:32.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "SaaStr AI App of the Week: Clarify. The AI CRM With Unlimited Seats That Took One Sales Team From 10 Hours of Data Entry a Week to 5 Minutes",
+          "url": "https://www.saastr.com/saastr-ai-app-of-the-week-clarify-the-ai-crm-with-unlimited-seats-that-took-one-sales-team-from-10-hours-of-data-entry-a-week-to-5-minutes/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-26T12:00:44.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+          "url": "https://github.com/RavenscarAI/WholeChip",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-26T21:03:07.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+          "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-26T17:35:31.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "If using Opus 5.6, check your projects and skills with a different provider",
+          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-26T15:33:02.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge",
+          "url": "https://www.techno-edge.net/article/2026/12/26/6177.html",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-26T10:11:30.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "台湾TSMCの世界シェアが75%に拡大 半導体受託製造 AI需要で一極集中",
+          "url": "https://japan.cnet.com/article/35257057/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-26T12:11:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "さよならローカルCLI、Claude Projectsへようこそ",
+          "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-26T10:29:39.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "ベネッセに不正アクセス、進研ゼミなど停止続く 学校向けの一部は1月5日ごろまで",
+          "url": "https://japan.cnet.com/article/35257058/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-26T12:52:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり",
+          "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-26T07:22:44.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」 リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+        "url": "https://forbesjapan.com/articles/detail/109990",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-26T07:39:03.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "「冬休みなのに勉強ができない」--ベネッセ、全デジタルサービス停止で保護者困惑 不正アクセス影響",
+        "url": "https://japan.cnet.com/article/35257061/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-26T21:04:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】",
+        "url": "https://www.itmedia.co.jp/news/article/2612/26/2000004313/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-26T00:30:00.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "37 B2B Apps Rank Top 3 in ChatGPT or Claude. Our AI Agent Wouldn’t Shortlist Any of Them.",
+        "url": "https://www.saastr.com/37-b2b-apps-rank-top-3-in-chatgpt-or-claude-our-ai-agent-wouldnt-shortlist-any-of-them/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-26T15:00:26.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-26T18:25:12.000Z",
+        "alsoReportedBy": []
+      }
+    ],
+    "roundup": [
+      {
+        "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-26T16:00:00.000Z",
+        "alsoReportedBy": [
+          "TechCrunch"
+        ]
+      },
+      {
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-26T21:30:32.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "SaaStr AI App of the Week: Clarify. The AI CRM With Unlimited Seats That Took One Sales Team From 10 Hours of Data Entry a Week to 5 Minutes",
+        "url": "https://www.saastr.com/saastr-ai-app-of-the-week-clarify-the-ai-crm-with-unlimited-seats-that-took-one-sales-team-from-10-hours-of-data-entry-a-week-to-5-minutes/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-26T12:00:44.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+        "url": "https://github.com/RavenscarAI/WholeChip",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-26T21:03:07.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-26T17:35:31.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "If using Opus 5.6, check your projects and skills with a different provider",
+        "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-26T15:33:02.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge",
+        "url": "https://www.techno-edge.net/article/2026/12/26/6177.html",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-26T10:11:30.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "台湾TSMCの世界シェアが75%に拡大 半導体受託製造 AI需要で一極集中",
+        "url": "https://japan.cnet.com/article/35257057/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-26T12:11:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "さよならローカルCLI、Claude Projectsへようこそ",
+        "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-26T10:29:39.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "ベネッセに不正アクセス、進研ゼミなど停止続く 学校向けの一部は1月5日ごろまで",
+        "url": "https://japan.cnet.com/article/35257058/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-26T12:52:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり",
+        "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-26T07:22:44.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "ai-agent",
+      "term": "AIエージェント",
+      "reading": "エーアイエージェント",
+      "category": "AI",
+      "level": 2,
+      "definition": "質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。",
+      "interview": "2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。"
+    },
+    {
+      "id": "cloud-native",
+      "term": "クラウドネイティブ / コンテナ",
+      "reading": "クラウドネイティブ、コンテナ",
+      "category": "クラウド",
+      "level": 2,
+      "definition": "クラウド上で動かす前提で作られたシステムのことです。アプリを「コンテナ」という持ち運びやすい箱に入れ、必要な数だけ自動で増減させます。その箱を束ねる仕組みがKubernetesです。",
+      "interview": "「オンプレからクラウドへ」という移行案件は国内にまだ大量にあります。DX文脈で必ず出てきます。"
+    },
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    },
+    {
+      "id": "mrr",
+      "term": "MRR",
+      "reading": "エムアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。",
+      "interview": "ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 855
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 237
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 584
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 631
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 825
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 286
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1630
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 603
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 309
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 332
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 492
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 526
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 10,
+    "fetched": 205,
+    "unique": 197,
+    "eligible": 59
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": null,
+  "audio": null
+}

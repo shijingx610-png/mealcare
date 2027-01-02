@@ -1,0 +1,531 @@
+{
+  "id": "2026-12-27",
+  "createdAt": "2026-12-27T23:03:43.329Z",
+  "dateLabel": "12月27日（日）",
+  "durationMin": 10,
+  "estimatedMinutes": 11.3,
+  "generator": "template",
+  "title": "12月27日（日） Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月27日（日）のテックニュースをお届けします。今日の見出しは5本です。1つ目、Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ。2つ目、Google、Gemini 4による暗号解読を制限 AIの進歩でリスク高まる。3つ目、分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月 | CyberAgent Developers Blog | サイバーエージェント デベロッパーズブログ。4つ目、AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ “人が作ったBGM”にこだわる理由を聞いた。5つ目、The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "body": "1本目。ITmedia AI+から、Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ。ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-27T22:00:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "Google、Gemini 4による暗号解読を制限 AIの進歩でリスク高まる",
+      "body": "2本目。CNET Japanから、Google、Gemini 4による暗号解読を制限 AIの進歩でリスク高まる。Google DeepMindは12月27日、生成AI「Gemini」がインターネットなどで広く使われている暗号方式の解読に悪用されないよう、新たな制限を導入し始めたと発表した。AIの活用によって、通信や金融システムなどを守る暗号技術が破られるリスクが急速に高まっているという。AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "Google、Gemini 4による暗号解読を制限 AIの進歩でリスク高まる",
+          "url": "https://japan.cnet.com/article/35257078/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-27T21:56:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月 | CyberAgent Developers Blog | サイバーエージェント デベロッパーズブログ",
+      "body": "3本目。はてなブックマーク テクノロジーから、分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月 | CyberAgent Developers Blog | サイバーエージェント デベロッパーズブログ。はじめに この記事は、CyberAgent 26th Fresh Engineer’s Advent Calendar 2026 25日目の記事です。 こんにちは。株式会社アプリボットでバックエンドエンジニアをしている kenty です。 新卒で入社してすぐ、DB選定のための負荷試験を任されました。現場の人が何に反応したかは、公式発表からは読み取れない温度感を含んでいます。",
+      "refs": [
+        {
+          "title": "分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月 | CyberAgent Developers Blog | サイバーエージェント デベロッパーズブログ",
+          "url": "https://developers.cyberagent.co.jp/blog/archives/67628/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-27T15:58:36.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ “人が作ったBGM”にこだわる理由を聞いた",
+      "body": "4本目。ITmedia NEWSから、AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ “人が作ったBGM”にこだわる理由を聞いた。AIで楽曲を手軽に作れる今も、人が作った音源を扱うフリーBGMサイト「OpenTracks」（旧DOVA-SYNDROME）は動画での利用を伸ばしている。AI生成曲を禁止する理由や今後の方針を、運営会社のTRACKSに聞いた。AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ “人が作ったBGM”にこだわる理由を聞いた",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-27T22:30:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "body": "5本目。TechCrunchから、The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield。このニュースはTechCrunchでも同時に取り上げられています。それだけ注目度が高い話題です。スタートアップの動きは、業界がこれから向かう方向の先行指標になります。英語の記事です。見出しだけ先に押さえておいて、日本語の続報が出たら詳しく確認するのがおすすめです。",
+      "refs": [
+        {
+          "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+          "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-27T16:00:00.000Z",
+          "alsoReportedBy": [
+            "TechCrunch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。AIエージェント、読み方はエーアイエージェント。質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。次に、ARR、読み方はエーアールアール。年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。次に、MRR、読み方はエムアールアール。月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。最後に、チャーンレート、読み方はチャーンレート。解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。カジュアル面談では、今日のニュースを一つ持っていくだけで会話が動きます。「これ見たんですが、御社ではどう捉えていますか」は、準備している人にしか出せない質問です。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。ITmedia AI+から、AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年。ITmedia AI+から、日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？AMDの元幹部が立ち上げたAI新興企業が、日本が主権を持つ「ソブリンAI」に挑んでいる。SaaStrから、Jason’s Takes on This Week’s 20VC: Nobody Rose to the Occasion on AI Unless They Had To, Why Starting Early Beats Being Smartest, and Who Shouldn’t Raise Another Fund。TechCrunchから、Google says it’s adding guardrails to prevent Gemini from weakening cryptography。TechCrunchから、Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’。CNET Japanから、Apple、1月2日から初売り 最大4万8000円分のギフトカード、限定AirTagも。SaaStrから、How Big Should a B2B Leader Be in the AI Era? Cloudflare Says ~$675K Per Employee. Most Are 17–36% Over.Hacker News フロントページから、US AI Compute to More Than Quintuple by 2028。はてなブックマーク テクノロジーから、読者殿にも共有します。Muse経由でChatGPTに「きんどうのリニューアルプラン」を聞いてみたら興味深すぎた。こんばんは、きんどうです。Hacker News フロントページから、AI debt insurance cost surges to record level。Hacker News フロントページから、The anime girl blocking bots from websites。ITmedia NEWSから、しつこく営業→AI顧客「警察呼びますよ」 609人の銀行員が挑んだロープレ大会の結果は 裏側を聞いた。全国の第二地方銀行24行から609人の行員がエントリーしたAI営業ロープレ大会。以上です。",
+      "refs": [
+        {
+          "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-27T22:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-27T22:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Jason’s Takes on This Week’s 20VC: Nobody Rose to the Occasion on AI Unless They Had To, Why Starting Early Beats Being Smartest, and Who Shouldn’t Raise Another Fund",
+          "url": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-nobody-rose-to-the-occasion-on-ai-unless-they-had-to-why-starting-early-beats-being-smartest-and-who-shouldnt-raise-another-fund/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-27T17:00:16.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-27T19:32:22.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-27T22:15:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Apple、1月2日から初売り 最大4万8000円分のギフトカード、限定AirTagも",
+          "url": "https://japan.cnet.com/article/35257076/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-27T21:00:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "How Big Should a B2B Leader Be in the AI Era? Cloudflare Says ~$675K Per Employee. Most Are 17–36% Over.",
+          "url": "https://www.saastr.com/how-big-should-a-b2b-leader-be-in-the-ai-era-cloudflare-says-675k-per-employee-most-are-17-36-over/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-27T15:00:01.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "US AI Compute to More Than Quintuple by 2028",
+          "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-27T21:24:28.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "読者殿にも共有します。Muse経由でChatGPTに「きんどうのリニューアルプラン」を聞いてみたら興味深すぎた",
+          "url": "https://kindou.info/27814.html",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-27T14:24:23.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "AI debt insurance cost surges to record level",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-27T19:28:49.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "The anime girl blocking bots from websites",
+          "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-27T19:34:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "しつこく営業→AI顧客「警察呼びますよ」 609人の銀行員が挑んだロープレ大会の結果は 裏側を聞いた",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-27T22:20:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+        "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-27T22:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Google、Gemini 4による暗号解読を制限 AIの進歩でリスク高まる",
+        "url": "https://japan.cnet.com/article/35257078/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-27T21:56:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "分散DBの選定に向けた負荷試験を、新卒で任された4ヶ月 | CyberAgent Developers Blog | サイバーエージェント デベロッパーズブログ",
+        "url": "https://developers.cyberagent.co.jp/blog/archives/67628/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-27T15:58:36.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ “人が作ったBGM”にこだわる理由を聞いた",
+        "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-27T22:30:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-27T16:00:00.000Z",
+        "alsoReportedBy": [
+          "TechCrunch"
+        ]
+      }
+    ],
+    "roundup": [
+      {
+        "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+        "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-27T22:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？",
+        "url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-27T22:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Jason’s Takes on This Week’s 20VC: Nobody Rose to the Occasion on AI Unless They Had To, Why Starting Early Beats Being Smartest, and Who Shouldn’t Raise Another Fund",
+        "url": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-nobody-rose-to-the-occasion-on-ai-unless-they-had-to-why-starting-early-beats-being-smartest-and-who-shouldnt-raise-another-fund/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-27T17:00:16.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-27T19:32:22.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-27T22:15:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Apple、1月2日から初売り 最大4万8000円分のギフトカード、限定AirTagも",
+        "url": "https://japan.cnet.com/article/35257076/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-27T21:00:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "How Big Should a B2B Leader Be in the AI Era? Cloudflare Says ~$675K Per Employee. Most Are 17–36% Over.",
+        "url": "https://www.saastr.com/how-big-should-a-b2b-leader-be-in-the-ai-era-cloudflare-says-675k-per-employee-most-are-17-36-over/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-27T15:00:01.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "US AI Compute to More Than Quintuple by 2028",
+        "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-27T21:24:28.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "読者殿にも共有します。Muse経由でChatGPTに「きんどうのリニューアルプラン」を聞いてみたら興味深すぎた",
+        "url": "https://kindou.info/27814.html",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-27T14:24:23.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "AI debt insurance cost surges to record level",
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-27T19:28:49.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "The anime girl blocking bots from websites",
+        "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-27T19:34:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "しつこく営業→AI顧客「警察呼びますよ」 609人の銀行員が挑んだロープレ大会の結果は 裏側を聞いた",
+        "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004412/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-27T22:20:00.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "ai-agent",
+      "term": "AIエージェント",
+      "reading": "エーアイエージェント",
+      "category": "AI",
+      "level": 2,
+      "definition": "質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。",
+      "interview": "2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。"
+    },
+    {
+      "id": "arr",
+      "term": "ARR",
+      "reading": "エーアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "年間経常収益。サブスクリプション契約から1年間に繰り返し入ってくる売上のことです。単発の受注ではなく「毎年続く売上」だけを数えるので、SaaS企業の規模はほぼこの数字で語られます。",
+      "interview": "「御社は今ARRどのくらいのフェーズですか」と聞けるだけで、事業の段階を理解しようとしている人だと伝わります。"
+    },
+    {
+      "id": "mrr",
+      "term": "MRR",
+      "reading": "エムアールアール",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "月次経常収益。ARRの月単位版です。月額課金のサービスでは、こちらの増減を毎月追いかけて事業の健康状態を見ます。",
+      "interview": "ARRとMRRは12倍の関係。どちらで語るかで、その会社が年単位契約か月単位契約かが透けて見えます。"
+    },
+    {
+      "id": "churn",
+      "term": "チャーンレート",
+      "reading": "チャーンレート",
+      "category": "SaaS指標",
+      "level": 1,
+      "definition": "解約率。契約してくれた顧客が一定期間でどれだけ離れたかの割合です。SaaSは水を溜めるバケツのようなもので、穴が大きいとどれだけ新規を入れても溜まりません。",
+      "interview": "「新規獲得より解約を減らすほうが効く局面もありますよね」と言えると、数字で事業を見る人という印象になります。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 682
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 197
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 626
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 685
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 642
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 433
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 971
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 624
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 477
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 518
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 793
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 623
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 10,
+    "fetched": 205,
+    "unique": 197,
+    "eligible": 76
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": null,
+  "audio": null
+}

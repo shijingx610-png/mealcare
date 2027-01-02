@@ -1,0 +1,627 @@
+{
+  "id": "2026-12-16",
+  "createdAt": "2026-12-16T08:58:49.373Z",
+  "dateLabel": "12月16日（水）",
+  "durationMin": 10,
+  "estimatedMinutes": 10.6,
+  "generator": "template",
+  "title": "12月16日（水） Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始 ほか",
+  "segments": [
+    {
+      "id": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "body": "おはようございます。12月16日（水）のテックニュースをお届けします。今日の見出しは5本です。1つ目、Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始。2つ目、ChatGPTやGeminiの会話をまとめて自動整理 元マイクロソフト幹部が「Galileo」発表。3つ目、Meta、AIエージェント「Muse」にWindows版 日本でも提供開始。4つ目、漏えいした個人情報はどこへ？ ダークウェブで出回る日本のデータ、攻撃はより悪質に 専門家が警鐘。5つ目、RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される。それでは順番に見ていきます。",
+      "refs": []
+    },
+    {
+      "id": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "body": "1本目。ITmedia AI+から、Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始。Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。このニュースははてなブックマーク テクノロジーとITmedia NEWSでも同時に取り上げられています。それだけ注目度が高い話題です。新機能のニュースは、競合がどこを脅威だと思っているかの裏返しでもあります。",
+      "refs": [
+        {
+          "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-16T02:22:44.000Z",
+          "alsoReportedBy": [
+            "はてなブックマーク テクノロジー",
+            "ITmedia NEWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "ChatGPTやGeminiの会話をまとめて自動整理 元マイクロソフト幹部が「Galileo」発表",
+      "body": "2本目。はてなブックマーク テクノロジーから、ChatGPTやGeminiの会話をまとめて自動整理 元マイクロソフト幹部が「Galileo」発表。Microsoftの元幹部Joe Belfiore氏は米国時間12月15日、息子のAlexander Belfiore氏と開発したAIチャットアプリ「Galileo」を発表した。「ChatGPT」「Gemini」「Claude」「Microsoft Copilot」に散らばった会話を取り込み、話題ごとに要点を1ページにまとめる。このニュースはCNET Japanでも同時に取り上げられています。それだけ注目度が高い話題です。AIの話題は、できるようになったことより「これまで人が何時間かけていたか」に注目すると価値が測れます。",
+      "refs": [
+        {
+          "title": "ChatGPTやGeminiの会話をまとめて自動整理 元マイクロソフト幹部が「Galileo」発表",
+          "url": "https://japan.cnet.com/article/35256445/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-16T03:57:00.000Z",
+          "alsoReportedBy": [
+            "CNET Japan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "Meta、AIエージェント「Muse」にWindows版 日本でも提供開始",
+      "body": "3本目。CNET Japanから、Meta、AIエージェント「Muse」にWindows版 日本でも提供開始。米Metaは12月16日（日本時間）、予定の調整や旅行の予約などを頼めるAIエージェント「Muse」のWindows版の提供を順次始めたと発表した。日本向けのMicrosoft Storeにも「Muse from Meta」の名称で掲載されている。ダウンロードは無料。AI関連は発表の数が多いぶん、「実験段階なのか、もう業務で使われているのか」を見分けるのが大事です。",
+      "refs": [
+        {
+          "title": "Meta、AIエージェント「Muse」にWindows版 日本でも提供開始",
+          "url": "https://japan.cnet.com/article/35256467/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-16T07:30:00.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "漏えいした個人情報はどこへ？ ダークウェブで出回る日本のデータ、攻撃はより悪質に 専門家が警鐘",
+      "body": "4本目。ITmedia NEWSから、漏えいした個人情報はどこへ？ ダークウェブで出回る日本のデータ、攻撃はより悪質に 専門家が警鐘。ノートンライフロックは12月15日、メディア向けセミナーを開き、漏えいした個人情報や企業の内部文書がダークウェブで出回る実態を、米国から来日した専門家のライブデモで示した。日本市場特有の事情は、海外事例をそのまま持ち込めない理由として語られがちです。",
+      "refs": [
+        {
+          "title": "漏えいした個人情報はどこへ？ ダークウェブで出回る日本のデータ、攻撃はより悪質に 専門家が警鐘",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004069/",
+          "sourceName": "ITmedia NEWS",
+          "publishedAt": "2026-12-16T02:02:47.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
+      "body": "5本目。Publickeyから、RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される。オープンなCPUアーキテクチャ「RISC-V」（リスクファイブ）の仕様策定と普及推進のための団体「RISC-V International」は、RISC-Vの命令セットアーキテクチャがISO/IEC国際標準として正式に承認されたことを明らか...開発者向けの話題は、技術職以外でも「現場が何を楽に感じるか」を知る手がかりになります。",
+      "refs": [
+        {
+          "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
+          "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
+          "sourceName": "Publickey",
+          "publishedAt": "2026-12-15T15:09:37.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "body": "続いて、今日の用語です。AIエージェント、読み方はエーアイエージェント。質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。次に、SaaS、PaaS、IaaS、読み方はサース、パース、イアース。クラウドの提供範囲の違いです。SaaSは完成したソフトをそのまま使う形、PaaSはアプリを作る土台まで借りる形、IaaSはサーバーそのものを借りる形を指します。料理に例えるなら、SaaSは出来上がった定食、PaaSはキッチン付きの部屋、IaaSは更地です。次に、API、読み方はエーピーアイ。ソフト同士がやり取りするための窓口です。人間が画面を操作する代わりに、プログラムから機能を呼び出せるようにした入口だと考えてください。「API連携できますか」は、他のツールと繋げられますかという意味。SaaSの商談で最も頻出する質問の一つです。最後に、LLM、大規模言語モデル、読み方はエルエルエム。大量の文章を学習して、次に来る言葉を予測するモデルです。ChatGPTやClaudeの中身にあたります。「AIを使っています」だけでは差別化になりません。何の業務のどこに効いたかまで話せると強いです。一度で覚えなくて大丈夫です。何度か出てくるうちに馴染んできます。",
+      "refs": []
+    },
+    {
+      "id": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "body": "ここで転職メモを一つ。未経験からの転職で効くのは、知識の量より「業界の話題に自分の言葉で反応できること」です。毎朝5分の積み重ねが、そのまま面接の地力になります。",
+      "refs": []
+    },
+    {
+      "id": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "body": "最後に、その他の気になったニュースを短く並べます。ITmedia AI+から、AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？ITmedia AI+から、Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に。Googleは、音楽生成AI「Lyria 4」を発表した。はてなブックマーク テクノロジーから、プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？TechCrunchから、Meta brings Muse to India after forcing Instinct off WhatsApp。はてなブックマーク テクノロジーから、コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type。CNET Japanから、ChatGPT、Plusユーザーの「Dot」にも専用メールアドレス付与。CNET Japanから、Amazon、Vポイントでの支払いに対応 三井住友カードで最大1.6％還元 ただし手続き必須。Hacker News フロントページから、Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server。TechCrunchから、Vanta lays off 16% of staff, CEO says company got more sluggish as it grew。TechCrunchから、Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation。SaaStrから、SaaS May Be “Dead”. But B2B Software Is On Fire.Hacker News フロントページから、Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound。以上です。",
+      "refs": [
+        {
+          "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-16T03:00:00.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        },
+        {
+          "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
+          "sourceName": "ITmedia AI+",
+          "publishedAt": "2026-12-15T23:22:48.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS",
+            "CNET Japan"
+          ]
+        },
+        {
+          "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-16T03:27:51.000Z",
+          "alsoReportedBy": [
+            "ITmedia NEWS"
+          ]
+        },
+        {
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-16T03:42:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
+          "url": "https://type.jp/et/feature/32323/",
+          "sourceName": "はてなブックマーク テクノロジー",
+          "publishedAt": "2026-12-16T05:23:29.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "ChatGPT、Plusユーザーの「Dot」にも専用メールアドレス付与",
+          "url": "https://japan.cnet.com/article/35256466/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-16T07:35:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Amazon、Vポイントでの支払いに対応 三井住友カードで最大1.6％還元 ただし手続き必須",
+          "url": "https://japan.cnet.com/article/35256470/",
+          "sourceName": "CNET Japan",
+          "publishedAt": "2026-12-16T08:45:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+          "url": "https://github.com/yazinsai/localgpt",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-16T04:35:52.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+          "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-16T06:45:18.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "sourceName": "TechCrunch",
+          "publishedAt": "2026-12-15T23:35:00.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "SaaS May Be “Dead”. But B2B Software Is On Fire.",
+          "url": "https://www.saastr.com/saas-may-be-dead-but-b2b-software-is-on-fire/",
+          "sourceName": "SaaStr",
+          "publishedAt": "2026-12-15T15:00:14.000Z",
+          "alsoReportedBy": []
+        },
+        {
+          "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+          "url": "https://sparkyniner.github.io/undertone/",
+          "sourceName": "Hacker News フロントページ",
+          "publishedAt": "2026-12-16T04:43:43.000Z",
+          "alsoReportedBy": []
+        }
+      ]
+    },
+    {
+      "id": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "body": "今日は以上です。全部覚えようとしなくて大丈夫です。一つでも引っかかった話があれば、あとで記事を開いてみてください。それではまた明日。",
+      "refs": []
+    }
+  ],
+  "items": {
+    "deepDive": [
+      {
+        "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+        "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-16T02:22:44.000Z",
+        "alsoReportedBy": [
+          "はてなブックマーク テクノロジー",
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "ChatGPTやGeminiの会話をまとめて自動整理 元マイクロソフト幹部が「Galileo」発表",
+        "url": "https://japan.cnet.com/article/35256445/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-16T03:57:00.000Z",
+        "alsoReportedBy": [
+          "CNET Japan"
+        ]
+      },
+      {
+        "title": "Meta、AIエージェント「Muse」にWindows版 日本でも提供開始",
+        "url": "https://japan.cnet.com/article/35256467/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-16T07:30:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "漏えいした個人情報はどこへ？ ダークウェブで出回る日本のデータ、攻撃はより悪質に 専門家が警鐘",
+        "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004069/",
+        "sourceName": "ITmedia NEWS",
+        "publishedAt": "2026-12-16T02:02:47.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
+        "url": "https://www.publickey1.jp/blog/26/risc-visoiec.html",
+        "sourceName": "Publickey",
+        "publishedAt": "2026-12-15T15:09:37.000Z",
+        "alsoReportedBy": []
+      }
+    ],
+    "roundup": [
+      {
+        "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営 支出は1社平均80万円弱、利益は？",
+        "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-16T03:00:00.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
+        "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
+        "sourceName": "ITmedia AI+",
+        "publishedAt": "2026-12-15T23:22:48.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS",
+          "CNET Japan"
+        ]
+      },
+      {
+        "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作 待っていたのは月100時間の“保守地獄” ……一体何が起きた？",
+        "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-16T03:27:51.000Z",
+        "alsoReportedBy": [
+          "ITmedia NEWS"
+        ]
+      },
+      {
+        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-16T03:42:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
+        "url": "https://type.jp/et/feature/32323/",
+        "sourceName": "はてなブックマーク テクノロジー",
+        "publishedAt": "2026-12-16T05:23:29.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "ChatGPT、Plusユーザーの「Dot」にも専用メールアドレス付与",
+        "url": "https://japan.cnet.com/article/35256466/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-16T07:35:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Amazon、Vポイントでの支払いに対応 三井住友カードで最大1.6％還元 ただし手続き必須",
+        "url": "https://japan.cnet.com/article/35256470/",
+        "sourceName": "CNET Japan",
+        "publishedAt": "2026-12-16T08:45:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+        "url": "https://github.com/yazinsai/localgpt",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-16T04:35:52.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+        "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-16T06:45:18.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+        "sourceName": "TechCrunch",
+        "publishedAt": "2026-12-15T23:35:00.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "SaaS May Be “Dead”. But B2B Software Is On Fire.",
+        "url": "https://www.saastr.com/saas-may-be-dead-but-b2b-software-is-on-fire/",
+        "sourceName": "SaaStr",
+        "publishedAt": "2026-12-15T15:00:14.000Z",
+        "alsoReportedBy": []
+      },
+      {
+        "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+        "url": "https://sparkyniner.github.io/undertone/",
+        "sourceName": "Hacker News フロントページ",
+        "publishedAt": "2026-12-16T04:43:43.000Z",
+        "alsoReportedBy": []
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "ai-agent",
+      "term": "AIエージェント",
+      "reading": "エーアイエージェント",
+      "category": "AI",
+      "level": 2,
+      "definition": "質問に答えるだけでなく、自分で手順を考えて道具を使い、作業を最後までやり切るAIです。調べる、書く、送るまでを任せる方向に進んでいます。",
+      "interview": "2025年以降のSaaSの主戦場。「人が使う道具」から「人の代わりに働く同僚」への移行と捉えると流れが掴めます。"
+    },
+    {
+      "id": "saas-paas-iaas",
+      "term": "SaaS / PaaS / IaaS",
+      "reading": "サース、パース、イアース",
+      "category": "クラウド",
+      "level": 1,
+      "definition": "クラウドの提供範囲の違いです。SaaSは完成したソフトをそのまま使う形、PaaSはアプリを作る土台まで借りる形、IaaSはサーバーそのものを借りる形を指します。",
+      "interview": "料理に例えるなら、SaaSは出来上がった定食、PaaSはキッチン付きの部屋、IaaSは更地です。"
+    },
+    {
+      "id": "api",
+      "term": "API",
+      "reading": "エーピーアイ",
+      "category": "技術",
+      "level": 1,
+      "definition": "ソフト同士がやり取りするための窓口です。人間が画面を操作する代わりに、プログラムから機能を呼び出せるようにした入口だと考えてください。",
+      "interview": "「API連携できますか」は、他のツールと繋げられますかという意味。SaaSの商談で最も頻出する質問の一つです。"
+    },
+    {
+      "id": "llm",
+      "term": "LLM（大規模言語モデル）",
+      "reading": "エルエルエム",
+      "category": "AI",
+      "level": 1,
+      "definition": "大量の文章を学習して、次に来る言葉を予測するモデルです。ChatGPTやClaudeの中身にあたります。",
+      "interview": "「AIを使っています」だけでは差別化になりません。何の業務のどこに効いたかまで話せると強いです。"
+    }
+  ],
+  "health": [
+    {
+      "sourceId": "itmedia-ai",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 679
+    },
+    {
+      "sourceId": "openai-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://openai.com/news/rss.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 159
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://blog.google/technology/ai/rss/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 448
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "ok": false,
+      "error": "HTTP 429",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://venturebeat.com/category/ai/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/feed/",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://venturebeat.com/category/ai/",
+          "error": "HTTP 429"
+        }
+      ],
+      "elapsedMs": 513
+    },
+    {
+      "sourceId": "itmedia-news",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 664
+    },
+    {
+      "sourceId": "publickey",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.publickey1.jp/atom.xml",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 411
+    },
+    {
+      "sourceId": "cnet-japan",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://feeds.japan.cnet.com/rss/cnet/all.rdf",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1630
+    },
+    {
+      "sourceId": "thebridge",
+      "ok": false,
+      "error": "HTTP 403",
+      "resolvedUrl": null,
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [
+        {
+          "url": "https://thebridge.jp/feed",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/rss",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://thebridge.jp/",
+          "error": "HTTP 403"
+        }
+      ],
+      "elapsedMs": 459
+    },
+    {
+      "sourceId": "hatena-it",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://b.hatena.ne.jp/hotentry/it.rss",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 278
+    },
+    {
+      "sourceId": "techcrunch",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://techcrunch.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 318
+    },
+    {
+      "sourceId": "hackernews",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://hnrss.org/frontpage",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 1376
+    },
+    {
+      "sourceId": "saastr",
+      "ok": true,
+      "error": null,
+      "resolvedUrl": "https://www.saastr.com/feed/",
+      "movedFrom": null,
+      "discovered": false,
+      "tried": [],
+      "elapsedMs": 405
+    }
+  ],
+  "stats": {
+    "sources": 12,
+    "sourcesOk": 10,
+    "fetched": 205,
+    "unique": 194,
+    "eligible": 127
+  },
+  "fallbackReason": "ANTHROPIC_API_KEY が未設定のため、テンプレートで生成しました",
+  "chapters": [
+    {
+      "segmentId": "opening-0",
+      "kind": "opening",
+      "heading": "オープニング",
+      "startSec": 0,
+      "endSec": 54.84
+    },
+    {
+      "segmentId": "deepDive-1",
+      "kind": "deepDive",
+      "heading": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "startSec": 54.84,
+      "endSec": 106.81
+    },
+    {
+      "segmentId": "deepDive-2",
+      "kind": "deepDive",
+      "heading": "ChatGPTやGeminiの会話をまとめて自動整理 元マイクロソフト幹部が「Galileo」発表",
+      "startSec": 106.81,
+      "endSec": 155.74
+    },
+    {
+      "segmentId": "deepDive-3",
+      "kind": "deepDive",
+      "heading": "Meta、AIエージェント「Muse」にWindows版 日本でも提供開始",
+      "startSec": 155.74,
+      "endSec": 195.67
+    },
+    {
+      "segmentId": "deepDive-4",
+      "kind": "deepDive",
+      "heading": "漏えいした個人情報はどこへ？ ダークウェブで出回る日本のデータ、攻撃はより悪質に 専門家が警鐘",
+      "startSec": 195.67,
+      "endSec": 227.33
+    },
+    {
+      "segmentId": "deepDive-5",
+      "kind": "deepDive",
+      "heading": "RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される",
+      "startSec": 227.33,
+      "endSec": 266.25
+    },
+    {
+      "segmentId": "glossary-6",
+      "kind": "glossary",
+      "heading": "今日の用語",
+      "startSec": 266.25,
+      "endSec": 374.31
+    },
+    {
+      "segmentId": "career-7",
+      "kind": "career",
+      "heading": "転職メモ",
+      "startSec": 374.31,
+      "endSec": 388.96
+    },
+    {
+      "segmentId": "roundup-8",
+      "kind": "roundup",
+      "heading": "早耳ラウンドアップ",
+      "startSec": 388.96,
+      "endSec": 531.94
+    },
+    {
+      "segmentId": "closing-9",
+      "kind": "closing",
+      "heading": "クロージング",
+      "startSec": 531.94,
+      "endSec": 542.41
+    }
+  ],
+  "audio": {
+    "file": "audio.wav",
+    "contentType": "audio/wav",
+    "bytes": 26035756,
+    "durationSec": 542.41
+  }
+}
